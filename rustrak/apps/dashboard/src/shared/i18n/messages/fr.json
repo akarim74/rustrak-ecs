@@ -1,0 +1,3847 @@
+{
+  "locale": {
+    "en": "English",
+    "zh": "简体中文",
+    "fr": "Français",
+    "es": "Español",
+    "ro": "Română",
+    "ja": "日本語",
+    "label": "Langue",
+    "storedOnAccount": "Enregistré sur votre compte.",
+    "saveFailed": "Impossible d’enregistrer votre langue.",
+    "timeZoneLabel": "Fuseau horaire",
+    "timeZonePlaceholder": "Rechercher un fuseau horaire...",
+    "timeZoneNoResults": "Aucun fuseau horaire trouvé.",
+    "timeZoneHint": "Toutes les dates et heures sont affichées dans ce fuseau. Choisissez UTC pour les lire telles que les événements les enregistrent.",
+    "timeZoneSaveFailed": "Impossible d’enregistrer votre fuseau horaire.",
+    "clockLabel": "Horloge sur 24 heures",
+    "clockHint": "Afficher l’heure sous la forme 14:30 plutôt que 2:30 PM.",
+    "clockSaveFailed": "Impossible d’enregistrer le format de l’heure."
+  },
+  "app": {
+    "title": "Rustrak - Système de suivi d’erreurs",
+    "description": "Suivi d’erreurs léger et auto-hébergé, compatible avec les SDK Sentry"
+  },
+  "common": {
+    "reload": "Recharger",
+    "copyAs": "Copier en tant que",
+    "clipboardUnavailable": "Presse-papiers indisponible",
+    "clipboardUnavailableHint": "Sélectionnez le contenu et copiez-le manuellement, ou accédez à Rustrak en HTTPS.",
+    "clipboardLabelHint": "Sélectionnez le contenu ({label}) et copiez-le manuellement, ou accédez à Rustrak en HTTPS.",
+    "openSidebar": "Ouvrir le panneau latéral",
+    "showSidebar": "Afficher le panneau latéral",
+    "closeSidebar": "Fermer le panneau latéral",
+    "hideSidebar": "Masquer le panneau latéral",
+    "close": "Fermer",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe",
+    "loading": "Chargement",
+    "copyLabel": "Copier {label}",
+    "unfinished": "inachevé",
+    "noSpans": "Aucun span",
+    "noSpansHint": "Cette trace ne contient aucun temps à afficher.",
+    "resizeNameColumn": "Redimensionner la colonne des noms",
+    "mainNavigation": "Navigation principale",
+    "breadcrumb": "Fil d'Ariane",
+    "notifications": "Notifications",
+    "collapseSidebar": "Réduire la barre latérale",
+    "expandSidebar": "Développer la barre latérale",
+    "account": "Compte : {name}",
+    "openNavigation": "Ouvrir la navigation",
+    "closeNavigation": "Fermer la navigation",
+    "attributes": "Attributs",
+    "ownAttributes": "personnalisés",
+    "filterByValue": "Filtrer sur cette valeur"
+  },
+  "theme": {
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système",
+    "label": "Thème"
+  },
+  "update": {
+    "srAvailable": "Rustrak {version} est disponible.",
+    "shapeTitle": "Forme de l’avis de mise à jour",
+    "available": "disponible",
+    "dismiss": "Ignorer l’avis de mise à jour pour la version {version}",
+    "viewChangelog": "Voir le journal des modifications"
+  },
+  "platforms": {
+    "searchPlaceholder": "Rechercher parmi toutes les plateformes",
+    "searchAria": "Rechercher des plateformes",
+    "categoriesAria": "Catégories de plateformes",
+    "noSdkFor": "Pas encore de SDK pour « {query} »",
+    "tryGeneric": "Essayez un SDK plus générique tel que JavaScript, Python ou Node, ou créez un projet générique avec <other>Autre</other>.",
+    "otherPlatform": "Autre plateforme",
+    "otherPlatformDescription": "Votre plateforme n’est pas dans la liste, ou vous préférez choisir plus tard. Fonctionne avec n’importe quel SDK Sentry.",
+    "matchingCount": "{count, plural, =1 {# plateforme correspondante} other {# plateformes correspondantes}}",
+    "footerCount": "{count} plateformes · lancez une recherche pour parcourir chaque catégorie",
+    "pickerPlaceholder": "Rechercher des plateformes...",
+    "pickerAria": "Plateforme",
+    "noResults": "Aucune plateforme trouvée.",
+    "categories": {
+      "popular": "Populaires",
+      "browser": "Navigateur",
+      "server": "Serveur",
+      "mobile": "Mobile",
+      "desktop": "Bureau",
+      "serverless": "Serverless",
+      "gaming": "Jeux",
+      "all": "Toutes"
+    }
+  },
+  "statTile": {
+    "noPriorPeriod": "Aucune période antérieure",
+    "noPriorActivity": "Aucune activité antérieure",
+    "vsPrev": "vs préc."
+  },
+  "table": {
+    "showingRange": "Affichage de {start}-{end} sur {total}",
+    "noResults": "Aucun résultat",
+    "previousPage": "Page précédente",
+    "nextPage": "Page suivante",
+    "pageOf": "Page {current} sur {total}",
+    "ofTotal": "sur {total}",
+    "firstPage": "Première page",
+    "lastPage": "Dernière page",
+    "selectAllPageRows": "Sélectionner toutes les lignes de cette page",
+    "selectRow": "Sélectionner la ligne",
+    "expand": "Développer",
+    "selected": "{count, plural, one {# sélectionné} other {# sélectionnés}}",
+    "clearSelection": "Effacer",
+    "selectionToolbar": "Actions pour les lignes sélectionnées",
+    "noMatches": "Rien ne correspond aux filtres actuels.",
+    "nothingYet": "Rien ici pour le moment.",
+    "clearFilters": "Effacer les filtres",
+    "actions": "Actions",
+    "rowActions": "Actions de la ligne",
+    "columns": "Colonnes",
+    "chooseColumns": "Choisir les colonnes",
+    "resizeColumn": "Redimensionner la colonne",
+    "filterValues": "Filtrer les valeurs",
+    "filterValuesPlaceholder": "Filtrer les valeurs…",
+    "nothingMatches": "Aucune correspondance",
+    "contains": "Contient…",
+    "filterText": "Filtrer le texte",
+    "min": "Min",
+    "max": "Max",
+    "lowestFirst": "Le plus bas d’abord",
+    "highestFirst": "Le plus haut d’abord",
+    "aToZ": "A à Z",
+    "zToA": "Z à A",
+    "sortBy": "Trier",
+    "clearFilter": "Effacer le filtre",
+    "hideColumn": "Masquer la colonne",
+    "range": "{first}–{last} sur {total}",
+    "rowsPerPage": "{size} lignes",
+    "rowsOption": "{size} lignes",
+    "filterBy": "Filtrer par",
+    "suggestions": "Suggestions",
+    "filterAndSearch": "Filtrez avec clé:valeur, ou recherchez…",
+    "addFilter": "Ajouter un filtre…",
+    "clearAll": "Effacer filtres et recherche",
+    "hintNavigate": "naviguer",
+    "hintSelect": "sélectionner",
+    "hintClose": "échap ferme",
+    "typeValueThen": "Saisissez une valeur, puis",
+    "removeFilter": "Retirer le filtre {name}",
+    "searchFor": "Rechercher « {text} »"
+  },
+  "commands": {
+    "overviewDescription": "Santé, volume et derniers problèmes en un coup d’œil.",
+    "issuesDescription": "Erreurs et exceptions, regroupées par fingerprint.",
+    "releasesDescription": "Déploiements et santé de chaque version.",
+    "performanceDescription": "Durées des transactions et cascades de spans.",
+    "webVitalsDescription": "La vitesse de chargement et de réponse de chaque page pour de vrais utilisateurs.",
+    "agentsDescription": "Traces d’agents IA et spans qu’elles contiennent.",
+    "logsDescription": "Le flux brut des journaux au fil de leur arrivée.",
+    "metricsDescription": "Les compteurs, jauges et distributions envoyés par votre app.",
+    "generalDescription": "Nom, slug, plateforme et zone de danger.",
+    "alertsDescription": "Règles qui se déclenchent quand quelque chose casse.",
+    "membersDescription": "Qui a accès à ce projet, et avec quel rôle.",
+    "clientKeysDescription": "Le DSN et l’extrait de configuration du SDK.",
+    "allProjects": "Tous les projets",
+    "allProjectsDescription": "Chaque projet de cette instance que vous pouvez voir.",
+    "newProject": "Nouveau projet",
+    "newProjectDescription": "Choisissez une plateforme et créez-en un.",
+    "apiTokensDescription": "Jetons bearer pour l’API et pour l’ingestion par les SDK.",
+    "integrationsDescription": "Où les alertes sont envoyées.",
+    "teamDescription": "Membres de cette instance et invitations en attente.",
+    "storageDescription": "Fenêtres de rétention et nettoyage des source maps.",
+    "accountDescription": "Votre profil et votre mot de passe.",
+    "appearanceDescription": "Clair, sombre ou ce que le système indique.",
+    "aboutDescription": "La version de Rustrak en cours d’exécution.",
+    "noResultsFor": "Aucun résultat pour « {query} »",
+    "resultsHeading": "Résultats",
+    "projectsHeading": "Projets",
+    "settingsHeading": "Paramètres",
+    "generalBadge": "Général",
+    "settingsBadge": "Paramètres",
+    "noPlatform": "Aucune plateforme",
+    "noPlatformSet": "Aucune plateforme définie",
+    "pages": "pages",
+    "dialogTitle": "Barre de commandes",
+    "dialogDescription": "Recherchez projets, pages et paramètres, puis appuyez sur Entrée pour ouvrir.",
+    "searchPlaceholder": "Rechercher projets, pages et paramètres...",
+    "triggerSearch": "Rechercher",
+    "navigate": "naviguer",
+    "open": "ouvrir",
+    "close": "fermer",
+    "hidePages": "masquer les pages",
+    "cronsDescription": "Les tâches planifiées et le déroulement de leurs exécutions.",
+    "uptimeDescription": "Les URL que le serveur interroge et si elles répondent.",
+    "feedbackDescription": "Ce que vos utilisateurs ont signalé depuis l’app.",
+    "rolesDescription": "Définir ce que chaque rôle peut faire",
+    "mcpDescription": "Connecter des assistants IA via MCP",
+    "dataDescription": "Limites d’événements et données conservées par le projet",
+    "githubDescription": "Lier un dépôt GitHub",
+    "pluginsDescription": "Installer des plugins et choisir où ils s’exécutent"
+  },
+  "charts": {
+    "errors": "Erreurs",
+    "warnings": "Avertissements",
+    "info": "Infos",
+    "total": "Total",
+    "ofWhichFatal": "dont fatales",
+    "noEvents": "Aucun événement sur cette période",
+    "dashedLine": "Pointillés : moyenne de {count} par intervalle",
+    "eventCount": "{count, plural, =1 {# événement} other {# événements}}",
+    "bucketDays": "{count, plural, =1 {intervalle de #j} other {intervalle de #j}}",
+    "bucketHours": "{count, plural, =1 {intervalle de #h} other {intervalle de #h}}",
+    "bucketMinutes": "{count, plural, =1 {intervalle de #m} other {intervalle de #m}}"
+  },
+  "errorScreen": {
+    "brandStatement": "Vos données sont en sécurité",
+    "brandDescription": "Rien n’a été perdu et votre session est intacte. Cet écran concerne l’accès à Rustrak, pas ce qui y est stocké."
+  },
+  "formErrors": {
+    "required": "{subject} est obligatoire.",
+    "invalid": "{subject} n’est pas valide.",
+    "alreadyExists": "{subject} existe déjà.",
+    "tooShort": "{subject} n’atteint pas la longueur minimale.",
+    "tooLong": "{subject} dépasse la longueur maximale.",
+    "incorrect": "{subject} est incorrect.",
+    "rejected": "Cette valeur a été refusée.",
+    "defaultSubject": "Cette valeur"
+  },
+  "error": {
+    "describe": {
+      "networkTimeout": "L’API Rustrak a mis trop de temps à répondre.",
+      "networkUnreachable": "L’API Rustrak est injoignable.",
+      "serverError": "L’API Rustrak a échoué pendant la réponse. Réessayez dans un instant.",
+      "forbidden": "Votre compte n’est pas autorisé à faire cela.",
+      "rateLimited": "Trop de requêtes. Réessayez {window}.",
+      "invalidResponse": "L’API Rustrak a répondu avec des données que ce tableau de bord n’a pas pu lire."
+    },
+    "guidance": {
+      "network": "Vous êtes toujours connecté. Rechargez la page une fois l’API rétablie.",
+      "rateLimited": "Cette limite vient généralement d’un proxy placé devant Rustrak plutôt que de Rustrak lui-même.",
+      "forbidden": "Demandez à un administrateur si vous pensez devoir y avoir accès.",
+      "invalidResponse": "Le tableau de bord et l’API tournent probablement sur des versions différentes. Recharger ne servira à rien.",
+      "notFound": "Le serveur a répondu normalement ; il n’avait simplement rien à cette adresse."
+    },
+    "headline": {
+      "network": "Rustrak ne répond pas",
+      "forbidden": "Vous n’avez pas accès",
+      "rateLimited": "Trop de requêtes",
+      "invalidResponse": "Ce tableau de bord n’a pas pu lire l’API",
+      "notFound": "Rien ici",
+      "other": "Cela n’a pas fonctionné"
+    },
+    "retry": {
+      "moments": "dans un instant",
+      "seconds": "dans {count} secondes",
+      "minutes": "dans environ {count} minutes",
+      "hours": "dans environ {count} heures"
+    }
+  },
+  "logs": {
+    "emptyValue": "(vide)",
+    "volumeFailed": "Impossible de charger le graphique de volume",
+    "lineFailed": "Impossible d’ouvrir cette ligne. Elle a peut-être été supprimée.",
+    "empty": {
+      "title": "Aucun journal ne correspond à cette recherche sur cette période"
+    },
+    "lines": "Lignes de journal",
+    "pageOf": "Page {page} sur {total}",
+    "newer": "Journaux plus récents",
+    "older": "Journaux plus anciens",
+    "close": "Fermer",
+    "time": "Heure",
+    "severity": "Sévérité",
+    "trace": "Trace",
+    "span": "Span",
+    "sameTrace": "Journaux de cette trace",
+    "level": "Niveau",
+    "search": "Rechercher dans les messages, ou filtrer par level:, trace: ou attribut:valeur",
+    "attributeTypes": {
+      "string": "Texte",
+      "number": "Nombre",
+      "boolean": "Booléen"
+    },
+    "volume": "Journaux dans le temps par niveau",
+    "count": "{count, plural, one {# journal} other {# journaux}}",
+    "levels": {
+      "trace": "Trace",
+      "debug": "Debug",
+      "info": "Info",
+      "warn": "Avertissement",
+      "error": "Erreur",
+      "fatal": "Fatal"
+    },
+    "environment": "Environnement",
+    "sameEnvironment": "Logs de cet environnement",
+    "copyJson": "Copier le JSON",
+    "message": "Message",
+    "attributes": "Attributs"
+  },
+  "metrics": {
+    "count": "{count, plural, =1 {# métrique} other {# métriques}}",
+    "groupBy": "Grouper par",
+    "noGroup": "Sans regroupement",
+    "noValue": "(aucune valeur)",
+    "search": "Filtrer par agrégat, groupe ou attribut",
+    "chartFailed": "Impossible de charger le graphique",
+    "chartOf": "{aggregate} de {name}",
+    "emptyWindow": "Aucun échantillon sur cette période",
+    "traceLogs": "Logs de cette trace",
+    "types": {
+      "counter": "compteur",
+      "gauge": "jauge",
+      "distribution": "distribution"
+    },
+    "columns": {
+      "time": "Heure",
+      "value": "Valeur",
+      "trace": "Trace",
+      "attributes": "Attributs",
+      "metric": "Métrique",
+      "unit": "Unité",
+      "samples": "Échantillons",
+      "lastSeen": "Vu pour la dernière fois",
+      "type": "Type",
+      "activity": "Activité"
+    },
+    "aggregates": {
+      "sum": "Somme",
+      "per_second": "Par seconde",
+      "per_minute": "Par minute",
+      "min": "Min",
+      "max": "Max",
+      "avg": "Moyenne",
+      "count": "Nombre",
+      "p50": "p50",
+      "p75": "p75",
+      "p90": "p90",
+      "p95": "p95",
+      "p99": "p99"
+    },
+    "fields": {
+      "metric": "Métrique",
+      "aggregate": "Agrégation"
+    },
+    "monitors": {
+      "create": "Créer un moniteur",
+      "emptyTitle": "Aucun moniteur de métrique pour l’instant",
+      "emptyDescription": "Ouvrez une métrique sur la page <link>Métriques</link> et créez un moniteur de ce que vous voyez.",
+      "loadFailed": "Impossible de charger les moniteurs de métriques",
+      "status": {
+        "ok": "OK",
+        "triggered": "Au-delà du seuil"
+      },
+      "comparison": {
+        "above": "au-dessus de",
+        "below": "en dessous de"
+      },
+      "rule": "{comparison} {threshold} sur {window}",
+      "table": {
+        "monitor": "Moniteur",
+        "reads": "Lit",
+        "rule": "Règle",
+        "filters": "Filtres",
+        "lastValue": "Dernière valeur",
+        "lastRun": "Dernière lecture",
+        "noFilters": "Tous les échantillons",
+        "notYet": "Pas encore"
+      },
+      "form": {
+        "title": "Créer un moniteur de métrique",
+        "editTitle": "Modifier le moniteur de métrique",
+        "description": "Lu sur sa fenêtre, d’autant plus souvent qu’elle est courte. Franchir le seuil ouvre un problème ; revenir à la normale le résout.",
+        "name": "Nom",
+        "namePlaceholder": "Paiement lent",
+        "when": "Quand elle est",
+        "threshold": "Seuil",
+        "window": "Sur les dernières",
+        "issueHint": "L’issue passe par vos règles d’alerte comme les autres : nouvelle issue la première fois, régression après un rétablissement.",
+        "saveFailed": "Impossible d’enregistrer le moniteur",
+        "saved": "Moniteur enregistré",
+        "created": "Moniteur créé",
+        "delete": "Supprimer",
+        "deleted": "Moniteur supprimé",
+        "deleteFailed": "Impossible de supprimer le moniteur",
+        "cancel": "Annuler",
+        "save": "Enregistrer",
+        "create": "Créer le moniteur",
+        "metric": "Métrique",
+        "metricHint": "Ce qui est lu, et comment ses échantillons sont agrégés.",
+        "metricPlaceholder": "Choisissez une métrique",
+        "aggregate": "Agrégation",
+        "filters": "Filtres",
+        "filtersHint": "Seulement les échantillons dont les attributs correspondent, comme sur la page des métriques.",
+        "environment": "Environnement",
+        "allEnvironments": "Tous les environnements",
+        "condition": "Condition",
+        "conditionHint": "Lu sur la fenêtre qui vient de se terminer : chaque minute sous 30 minutes, toutes les 15 pour une journée.",
+        "over": "sur les dernières",
+        "summary": "Résumé",
+        "summaryEmpty": "Choisissez une métrique et un seuil."
+      },
+      "validation": {
+        "nameRequired": "Donnez un nom au moniteur",
+        "nameTooLong": "{max} caractères au plus",
+        "threshold": "Saisissez un nombre",
+        "window": "Choisissez une fenêtre",
+        "metric": "Choisissez une métrique",
+        "aggregate": "Choisissez une agrégation de cette métrique",
+        "query": "Écrivez les filtres en clé:valeur"
+      },
+      "window": "{minutes, select, 60 {1 heure} 120 {2 heures} 180 {3 heures} 240 {4 heures} 360 {6 heures} 720 {12 heures} 1440 {1 jour} other {{minutes} min}}",
+      "sentence": "Ouvre une issue quand {aggregate} de {name} est {comparison} {threshold} sur {window}."
+    },
+    "chartKind": "Type de graphique",
+    "chartKinds": {
+      "area": "Aire",
+      "bars": "Barres"
+    },
+    "samples": "Échantillons",
+    "sortBy": "Trier par {column}",
+    "pageOf": "Page {page} sur {total}",
+    "previousPage": "Page précédente",
+    "nextPage": "Page suivante",
+    "aggregatesFailed": "Impossible de charger les agrégats",
+    "detail": {
+      "time": "Heure",
+      "environment": "Environnement",
+      "trace": "Trace",
+      "span": "Span",
+      "sameEnvironment": "Afficher seulement cet environnement",
+      "inTrace": "Dans cette trace",
+      "errors": "{count, plural, =1 {# erreur} other {# erreurs}}",
+      "logs": "{count, plural, =1 {# log} other {# logs}}",
+      "spans": "{count, plural, =1 {# span} other {# spans}}",
+      "metrics": "{count, plural, =1 {# métrique} other {# métriques}}",
+      "summaryFailed": "Impossible de charger le résumé de la trace",
+      "allEnvironments": "Tous les environnements",
+      "noKeys": "Ses échantillons ne portent aucun attribut",
+      "groupByKey": "Répartir le graphique par {key}",
+      "grouped": "réparti",
+      "figures": "Chiffres",
+      "splitBy": "Réparti par {group}, les valeurs les plus fréquentes",
+      "byGroup": "Par {group}",
+      "byGroupHint": "Sur toute la période, les valeurs les plus fréquentes en premier",
+      "samplesHint": "Chaque valeur envoyée par le SDK ; une ligne l’ouvre",
+      "details": "Détails",
+      "noSamples": "Aucun échantillon sur cette période"
+    },
+    "searchList": "Rechercher des métriques par nom, type ou environnement",
+    "overview": {
+      "title": "Vue d’ensemble",
+      "metrics": "Métriques",
+      "samplesPerMinute": "Échantillons par minute",
+      "samples": "Échantillons",
+      "lastSample": "Dernier échantillon",
+      "vsPrevious": "{change} par rapport à la période précédente",
+      "noPrevious": "Rien à comparer pour l’instant",
+      "samplesChart": "Échantillons",
+      "samplesHint": "Échantillons reçus, par type de métrique",
+      "topMetrics": "Métriques les plus actives",
+      "topMetricsHint": "Les métriques qui ont envoyé le plus d’échantillons, par leur part du total",
+      "all": "Toutes les métriques"
+    }
+  },
+  "issues": {
+    "columns": {
+      "issue": "Problème",
+      "trend": "Tendance",
+      "age": "Âge",
+      "events": "Événements",
+      "users": "Utilisateurs",
+      "lastSeen": "Dernière apparition",
+      "lastSeenShort": "Dernière fois",
+      "level": "Niveau",
+      "assignee": "Assigné",
+      "firstSeen": "Vu pour la première fois"
+    },
+    "actionsTitle": "Actions",
+    "actionsFor": "Actions pour {title}",
+    "actions": {
+      "resolve": "Résoudre",
+      "unresolve": "Rouvrir",
+      "mute": "Mettre en sourdine",
+      "unmute": "Réactiver",
+      "delete": "Supprimer",
+      "archive": "Archiver",
+      "unarchive": "Désarchiver",
+      "resolveInNextRelease": "Résoudre dans la prochaine version",
+      "bookmark": "Ajouter aux signets",
+      "removeBookmark": "Retirer des signets",
+      "subscribe": "S’abonner",
+      "unsubscribe": "Se désabonner",
+      "deleteIssue": "Supprimer le problème",
+      "markSpam": "Marquer comme spam",
+      "moveToInbox": "Remettre dans la boîte de réception",
+      "resolveInCurrentRelease": "Résoudre dans la version actuelle",
+      "resolveInAnotherRelease": "Résoudre dans une autre version…"
+    },
+    "toasts": {
+      "updateFailed": "Échec de la mise à jour des problèmes",
+      "deleteOneFailed": "Échec de la suppression du problème",
+      "deleteManyFailed": "Échec de la suppression des problèmes",
+      "bookmarkFailed": "Échec de la mise à jour du signet",
+      "subscriptionFailed": "Échec de la mise à jour de l’abonnement",
+      "priorityFailed": "Échec de la mise à jour de la priorité"
+    },
+    "selectedCount": "{count, plural, =1 {# sélectionné} other {# sélectionnés}}",
+    "clearSelection": "Effacer la sélection",
+    "empty": {
+      "title": "Aucun problème trouvé",
+      "allResolved": "Tous les problèmes sont résolus ou archivés",
+      "noFiltered": "Aucun problème ({filter})"
+    },
+    "filters": {
+      "open": "Ouvert",
+      "resolved": "Résolu",
+      "muted": "Archivés",
+      "all": "Tous"
+    },
+    "deleteDialog": {
+      "cancel": "Annuler",
+      "deleting": "Suppression...",
+      "confirm": "Supprimer",
+      "title": "{count, plural, =1 {Supprimer ce problème ?} other {Supprimer # problèmes ?}}",
+      "description": "{count, plural, =1 {Cette action supprimera définitivement ce problème et tous les événements associés. Elle est irréversible.} other {Cette action supprimera définitivement # problèmes et tous les événements associés. Elle est irréversible.}}"
+    },
+    "statusTitle": "Statut : {label}",
+    "priorityTitle": "Priorité : {label}",
+    "levelTitle": "Niveau : {level}",
+    "priority": "Priorité",
+    "set": "Définir",
+    "moreResolveOptions": "Plus d’options de résolution",
+    "issueActionsLabel": "Actions sur le problème",
+    "activity": {
+      "title": "Activité",
+      "placeholder": "Laisser un commentaire...",
+      "comment": "Commenter",
+      "empty": "Aucune activité pour le moment.",
+      "commentFailed": "Échec de l’ajout du commentaire",
+      "statusResolved": "a marqué ce problème comme résolu",
+      "statusReopened": "a rouvert ce problème",
+      "statusMuted": "a archivé ce problème ou l'a marqué comme spam",
+      "statusChanged": "a changé le statut en {status}",
+      "priorityChanged": "a défini la priorité à {priority}",
+      "regression": "a détecté une régression",
+      "firstSeen": "a vu ce problème pour la première fois",
+      "resolvedByCommit": "a résolu ce ticket dans le commit {sha}",
+      "closedOnGitHub": "a fermé le ticket lié sur GitHub",
+      "reopenedOnGitHub": "a rouvert le ticket lié sur GitHub",
+      "githubCreated": "a créé {ref} sur GitHub",
+      "githubLinked": "a lié {ref}",
+      "githubUnlinked": "a délié {ref}",
+      "resolvedInNextRelease": "a marqué ce problème comme résolu dans la prochaine version",
+      "resolvedInRelease": "a marqué ce problème comme résolu dans {version}",
+      "resolvedAfterRelease": "a marqué ce problème comme résolu dans les versions supérieures à {version}",
+      "regressionInRelease": "a détecté une régression dans {version}",
+      "resolvedByAge": "a résolu ce problème pour inactivité",
+      "resolvedByAgeHours": "a résolu ce problème après {count, plural, one {# heure} other {# heures}} d'inactivité",
+      "resolvedByAgeDays": "a résolu ce problème après {count, plural, one {# jour} other {# jours}} d'inactivité"
+    },
+    "issueStatus": {
+      "new": "Nouveau",
+      "ongoing": "En cours",
+      "escalating": "Escalade",
+      "regressed": "En régression",
+      "archived": "Archivé",
+      "resolved": "Résolu",
+      "ignored": "Ignoré",
+      "unresolved": "Non résolu",
+      "high": "Haute",
+      "medium": "Moyenne",
+      "low": "Basse"
+    },
+    "card": {
+      "usersAffected": "{count, plural, =1 {# utilisateur affecté} other {# utilisateurs affectés}}",
+      "eventCount": "{count, plural, =1 {# événement} other {# événements}}"
+    },
+    "table": {
+      "windows": {
+        "1h": "Dernière heure",
+        "24h": "Dernières 24 heures",
+        "7d": "7 derniers jours",
+        "14d": "14 derniers jours",
+        "30d": "30 derniers jours"
+      },
+      "levels": {
+        "fatal": "Fatal",
+        "error": "Erreur",
+        "warning": "Avertissement",
+        "info": "Info"
+      },
+      "fewest": "Moins d’événements",
+      "most": "Plus d’événements",
+      "lowestPriority": "Priorité la plus basse d’abord",
+      "highestPriority": "Priorité la plus haute d’abord",
+      "me": "Moi",
+      "unassigned": "Non assigné",
+      "assigned": "Assigné",
+      "oldest": "Plus anciens d’abord",
+      "newest": "Plus récents d’abord",
+      "environment": "Environnement",
+      "release": "Release",
+      "assign": "Assigner",
+      "assignToMe": "M’assigner",
+      "unassign": "Désassigner",
+      "copyId": "Copier l’ID",
+      "copied": "ID copié",
+      "count": "{count, plural, one {{display} problème} other {{display} problèmes}}",
+      "views": {
+        "open": "Ouvert",
+        "resolved": "Résolu",
+        "muted": "Archivés",
+        "all": "Tous"
+      },
+      "project": "Projet"
+    },
+    "detail": {
+      "linkCopied": "Lien copié",
+      "copyLink": "Copier le lien",
+      "status": "Statut",
+      "firstSeen": "Vu pour la première fois {when}",
+      "lastSeen": "Vu pour la dernière fois {when}",
+      "activity30d": "Événements, 30 derniers jours",
+      "activity30dHint": "Chaque événement regroupé dans cette issue, par jour",
+      "noActivity": "Aucun événement ces 30 derniers jours",
+      "eventPosition": "Événement {current} sur {total}",
+      "copyEventId": "Copier l’ID de l’événement",
+      "jumpTo": "Aller à",
+      "properties": "Propriétés",
+      "tags": "Tags",
+      "code": "Code",
+      "activity": "Activité",
+      "resolvedInNextRelease": "Dans la prochaine version",
+      "resolvedInRelease": "Dans {version}"
+    },
+    "resolveInRelease": {
+      "title": "Résoudre dans une version",
+      "description": "Les événements de cette version ou d’une version ultérieure rouvriront le problème. Ceux des versions antérieures, non.",
+      "label": "Version",
+      "placeholder": "Choisissez une version",
+      "empty": "Ce projet n’a encore aucune version.",
+      "confirm": "Résoudre",
+      "cancel": "Annuler",
+      "search": "Rechercher",
+      "searchPlaceholder": "Filtrer par version",
+      "loadFailed": "Impossible de charger les versions",
+      "noMatch": "Aucune version ne correspond."
+    }
+  },
+  "roles": {
+    "viewer": "Observateur",
+    "editor": "Éditeur",
+    "admin": "Admin",
+    "member": "Membre"
+  },
+  "user": {
+    "header": {
+      "openMenu": "Ouvrir le menu utilisateur",
+      "userMenuFor": "Menu utilisateur de {email}",
+      "settings": "Paramètres",
+      "signingOut": "Déconnexion...",
+      "signOut": "Se déconnecter"
+    },
+    "invite": {
+      "title": "Inviter un membre",
+      "description": "Le lien d'invitation est copié dans le presse-papiers à la création. Lorsque l'envoi d'e-mails est configuré, l'e-mail d'invitation part directement vers le nouveau membre ; sinon, partagez le lien vous-même.",
+      "emailLabel": "E-mail",
+      "roleLabel": "Rôle",
+      "roleAria": "Rôle de l’invitation",
+      "fieldEmail": "Cet e-mail",
+      "inviting": "Invitation en cours...",
+      "submit": "Inviter",
+      "sendEmailLabel": "Envoyer l'invitation par e-mail",
+      "sendEmailAria": "Envoyer l'invitation par e-mail",
+      "sendEmailUnavailable": "Ajoutez une intégration e-mail dans Paramètres → Intégrations (ou définissez SMTP_HOST), ainsi que DASHBOARD_URL ou PUBLIC_URL, pour envoyer des e-mails d'invitation",
+      "accessHint": "Permissions accordées une fois l’invitation acceptée.",
+      "noRole": "Aucun accès",
+      "ownerHint": "Accès illimité à tous les projets et réglages, y compris la gestion des autres propriétaires.",
+      "whereLabel": "Portée",
+      "allProjects": "Tous les projets"
+    },
+    "toast": {
+      "createFailed": "Échec de la création de l’invitation",
+      "created": "Invitation créée",
+      "createdHint": "Lien d’invitation copié dans le presse-papiers — partagez-le avec le nouveau membre.",
+      "copyInviteLink": "Copier le lien d’invitation : {link}",
+      "updated": "Membre mis à jour",
+      "updateFailed": "Échec de la mise à jour du membre",
+      "removed": "Membre supprimé",
+      "removeFailed": "Échec de la suppression du membre",
+      "added": "Membre ajouté",
+      "addFailed": "Échec de l’ajout du membre",
+      "linkCopied": "Lien d’invitation copié dans le presse-papiers",
+      "copyLink": "Copier le lien d’invitation",
+      "revoked": "Invitation révoquée",
+      "revokeFailed": "Échec de la révocation de l’invitation",
+      "roleUpdated": "Rôle mis à jour",
+      "roleUpdateFailed": "Échec de la mise à jour du rôle",
+      "emailSent": "E-mail d'invitation envoyé",
+      "emailSentHint": "Le lien d'invitation est en route vers {email}.",
+      "emailFailed": "Invitation créée, mais l'e-mail a échoué",
+      "emailFailedHint": "L'envoi a échoué — copiez le lien d'invitation et partagez-le vous-même.",
+      "resendSent": "E-mail d'invitation renvoyé",
+      "resendSentHint": "Un nouvel e-mail d'invitation part vers {email}.",
+      "resendFailed": "Échec du renvoi de l'e-mail d'invitation",
+      "twoFactorReset": "Double authentification réinitialisée",
+      "twoFactorResetFailed": "Impossible de réinitialiser la double authentification"
+    },
+    "member": {
+      "updatedDescription": "{email} est maintenant {role}."
+    },
+    "members": {
+      "title": "Membres du projet",
+      "manageDescription": "Gérez qui peut accéder à ce projet et avec quel rôle.",
+      "readOnlyDescription": "Les personnes ayant accès à ce projet.",
+      "addMember": "Ajouter un membre",
+      "empty": "Aucun membre pour le moment",
+      "save": "Enregistrer"
+    },
+    "remove": {
+      "title": "Supprimer le membre",
+      "description": "Supprimer {email} de ce projet ? Cette personne perdra l’accès jusqu’à ce qu’elle soit ajoutée à nouveau.",
+      "keepsInherited": "Retirer les rôles de {email} sur ce projet ? Cette personne conserve les rôles qu’elle détient sur tous les projets.",
+      "removing": "Suppression...",
+      "confirm": "Supprimer"
+    },
+    "cancel": "Annuler",
+    "addMember": {
+      "title": "Ajouter un membre",
+      "description": "Donnez à un coéquipier l’accès à ce projet.",
+      "userLabel": "Utilisateur",
+      "userAria": "Sélectionner un utilisateur à ajouter",
+      "roleLabel": "Rôle",
+      "teamFailed": "Impossible de charger la liste de l’équipe",
+      "noUsers": "Aucun utilisateur disponible",
+      "selectUser": "Sélectionner un utilisateur",
+      "roleAria": "Rôle du nouveau membre",
+      "submit": "Ajouter",
+      "selectRole": "Choisir un rôle"
+    },
+    "pending": {
+      "title": "Invitations en attente",
+      "description": "Invitations qui n’ont pas encore été acceptées",
+      "empty": "Aucune invitation en attente",
+      "expires": "Expire le {date}",
+      "copyAria": "Copier le lien d’invitation de {email}",
+      "revokeAria": "Révoquer l’invitation de {email}",
+      "emailSent": "E-mail envoyé",
+      "emailNotSent": "Aucun e-mail envoyé",
+      "resendAria": "Renvoyer l'e-mail d'invitation à {email}",
+      "resend": "Renvoyer l'e-mail d'invitation",
+      "copy": "Copier le lien d'invitation",
+      "revoke": "Révoquer l'invitation"
+    },
+    "table": {
+      "email": "E-mail",
+      "you": "(vous)",
+      "role": "Rôle",
+      "changeRoleAria": "Changer le rôle de {email}",
+      "actionsAria": "Actions",
+      "removeAria": "Supprimer {email}",
+      "status": "Statut",
+      "active": "Actif",
+      "inactive": "Inactif",
+      "lastLoginAt": "Dernière connexion {date}",
+      "neverLoggedIn": "Jamais connecté",
+      "lastLogin": "Dernière connexion",
+      "never": "Jamais",
+      "changeRole": "Changer le rôle",
+      "twoFactor": "Double authentification activée"
+    },
+    "membersList": {
+      "empty": "Aucun membre dans l’équipe pour le moment",
+      "title": "Membres",
+      "description": "Personnes ayant accès à cette instance Rustrak"
+    },
+    "removeMember": {
+      "title": "Supprimer « {email} » ?",
+      "description": "Cette action supprime définitivement l’utilisateur et son accès à tous les projets. Elle est irréversible."
+    },
+    "roles": {
+      "admin": "Propriétaire",
+      "member": "Membre"
+    },
+    "resetTwoFactor": {
+      "title": "Réinitialiser la double authentification de {email} ?",
+      "description": "Cette personne se connectera avec son seul mot de passe et pourra la réactiver. Ses sessions prennent fin.",
+      "confirm": "Réinitialiser la double authentification"
+    }
+  },
+  "projects": {
+    "platformRequired": "Choisissez une plateforme pour continuer",
+    "fields": {
+      "platform": "Plateforme",
+      "name": "Nom du projet",
+      "slug": "Slug",
+      "nameTooShort": "Le nom doit contenir au moins {min} caractères",
+      "nameTooLong": "Le nom doit contenir au plus {max} caractères",
+      "slugEmpty": "Le slug ne peut pas être vide",
+      "slugChars": "Utilisez des lettres minuscules, des chiffres et des tirets"
+    },
+    "create": "Créer un projet",
+    "creating": "Création...",
+    "noPlatformSelected": "Aucune plateforme sélectionnée",
+    "pickPlatform": "Choisissez une plateforme",
+    "dsnNext": "Vous obtiendrez ensuite votre DSN et l’extrait de configuration.",
+    "slug": {
+      "edit": "Modifier le slug",
+      "reset": "Rétablir le slug dérivé du nom",
+      "hintAuto": "Généré à partir du nom. Modifiez-le pour en choisir un autre.",
+      "hintManual": "À vous de choisir. Un slug déjà utilisé est refusé."
+    },
+    "save": "Enregistrer",
+    "toasts": {
+      "createFailed": "Échec de la création du projet",
+      "updateNameFailed": "Échec de la mise à jour du projet",
+      "updateSlugFailed": "Échec de la mise à jour du slug",
+      "updatePlatformFailed": "Échec de la mise à jour de la plateforme",
+      "deleteProjectFailed": "Échec de la suppression du projet",
+      "deleteFailed": "Échec de la suppression",
+      "nameUpdated": "Projet mis à jour",
+      "slugUpdated": "Slug mis à jour",
+      "platformUpdated": "Plateforme mise à jour",
+      "deleted": "{count, plural, =1 {Projet supprimé} other {# projets supprimés}}"
+    },
+    "projectDetails": "Détails du projet",
+    "nameTitle": "Nom",
+    "nameDescription": "Comment ce projet apparaît dans tout le tableau de bord.",
+    "namePlaceholder": "Nom du projet",
+    "slugDescription": "Identifiant court de ce projet. Votre DSN et les liens du tableau de bord utilisent l’identifiant numérique du projet ; le renommer ne cassera donc rien de ce qui envoie déjà des événements.",
+    "platformDescription": "Détectée à partir du premier événement reçu. Changez-la si la valeur détectée est incorrecte ou trop large.",
+    "dangerZone": {
+      "title": "Zone de danger",
+      "remove": "Supprimer le projet",
+      "removeDescription": "Supprime définitivement ce projet ainsi que tous ses problèmes et événements. C’est irréversible.",
+      "deleteTitle": "Supprimer « {name} » ?",
+      "deleteDescription": "Cette action supprimera définitivement ce projet et tous les problèmes et événements associés. Elle est irréversible.",
+      "cancel": "Annuler",
+      "confirm": "Supprimer"
+    },
+    "deleteDialog": {
+      "titleNamed": "Supprimer « {name} » ?",
+      "description": "Cette action supprimera définitivement {subject} ainsi que tous les problèmes et événements associés. Elle est irréversible.",
+      "cancel": "Annuler",
+      "confirm": "Supprimer",
+      "subject": "{count, plural, =1 {ce projet} other {# projets}}"
+    },
+    "selectedCount": "{count, plural, =1 {# sélectionné} other {# sélectionnés}}",
+    "empty": {
+      "title": "Aucun projet pour le moment",
+      "hint": "Créez votre premier projet pour commencer à suivre les erreurs",
+      "noAccessHint": "Contactez un propriétaire pour demander l’accès à un projet.",
+      "noMatches": "Aucun projet ne correspond à cette recherche"
+    },
+    "newProject": "Nouveau projet",
+    "delete": "Supprimer",
+    "actions": {
+      "delete": "Supprimer"
+    },
+    "columns": {
+      "project": "Projet",
+      "issues": "Problèmes",
+      "events24h": "Événements 24 h",
+      "total": "Total",
+      "issueActivity": "Activité des problèmes",
+      "created": "Création"
+    },
+    "events": "Événements",
+    "fatalCount": "{count} fatal",
+    "trendLabel": "{label}, dernières 24 heures",
+    "health": {
+      "critical": "Problèmes actifs, erreurs fatales ouvertes",
+      "rising": "Problèmes actifs, plus de nouveaux problèmes que sur la période précédente",
+      "quiet": "Problèmes actifs, situation stable"
+    },
+    "navigation": "Navigation",
+    "nav": {
+      "overview": "Vue d’ensemble",
+      "issues": "Problèmes",
+      "releases": "Versions",
+      "performance": "Performance",
+      "webVitals": "Web Vitals",
+      "agents": "Agents",
+      "logs": "Logs",
+      "metrics": "Métriques",
+      "settings": "Paramètres",
+      "crons": "Crons",
+      "uptime": "Disponibilité",
+      "feedback": "Retours utilisateurs",
+      "groupTriage": "Tri",
+      "groupMonitor": "Surveillance",
+      "alerts": "Alertes",
+      "docs": "Documentation",
+      "jumpTo": "Aller à",
+      "plugins": "Plugins"
+    },
+    "collapse": {
+      "expand": "Développer",
+      "collapse": "Réduire"
+    },
+    "switcher": {
+      "projects": "Projets",
+      "fallback": "Projet",
+      "all": "Tous les projets",
+      "new": "Nouveau projet",
+      "count": "{count, plural, one {# projet} other {# projets}}"
+    },
+    "clientKeys": {
+      "dsn": "DSN",
+      "dsnDescription": "Pointez n’importe quel SDK Sentry vers cette chaîne pour envoyer des événements à ce projet.",
+      "copyDsn": "Copier le DSN",
+      "install": "Installation",
+      "installDescription": "Ajoutez le SDK à votre projet.",
+      "copyInstallCommand": "Copier la commande d’installation",
+      "setup": "Configuration",
+      "exampleJs": "Exemple (JavaScript)",
+      "examplePlatform": "Exemple ({platform})",
+      "dsnFilled": "Votre DSN est déjà renseigné ci-dessous.",
+      "pointSdk": "Pointez le SDK de cette plateforme vers le DSN ci-dessus.",
+      "copied": "Copié",
+      "copy": "Copier",
+      "compatLead": "Ce serveur est compatible avec tous les SDK Sentry officiels. Consultez la",
+      "docsPlatform": "documentation {platform}",
+      "docsSentry": "documentation Sentry",
+      "compatFull": "pour la configuration complète, y compris les options absentes de cet exemple.",
+      "compatSteps": "pour les étapes de configuration de cette plateforme.",
+      "commandLabel": "commande",
+      "exampleLabel": "exemple"
+    },
+    "rateLimits": {
+      "title": "Limites d’événements",
+      "description": "Combien d’événements ce projet peut enregistrer. Au-delà d’une limite, la réponse est 429 et le SDK attend avant d’en envoyer d’autres.",
+      "perMinute": "Événements par minute",
+      "perHour": "Événements par heure",
+      "limitDescription": "Laissez vide pour utiliser la limite du serveur. Une valeur ici ne peut qu’être inférieure à celle du serveur, jamais supérieure.",
+      "save": "Enregistrer",
+      "saved": "Limite enregistrée",
+      "saveFailed": "Impossible d’enregistrer la limite",
+      "invalid": "Saisissez un nombre entier supérieur ou égal à 1, ou laissez vide.",
+      "dropped": "Écartés par la limite",
+      "droppedDescription": "Événements acceptés mais non enregistrés, car une limite était déjà atteinte.",
+      "tooHigh": "Saisissez une limite ne dépassant pas celle du serveur, {max, number}."
+    },
+    "card": {
+      "newIssues": "Nouveaux problèmes",
+      "openIssues": "Problèmes ouverts",
+      "stored": "Stockés",
+      "rising": "Problèmes en hausse",
+      "waiting": "En attente du premier événement",
+      "actions": "Actions pour {name}",
+      "lastDay": "Dernières 24 heures"
+    },
+    "summary": {
+      "withFatal": "{count, plural, one {# avec erreurs fatales} other {# avec erreurs fatales}}",
+      "events24h": "{count, plural, one {{display} événement en 24 h} other {{display} événements en 24 h}}"
+    },
+    "sidebar": {
+      "title": "Barre latérale",
+      "options": "Options de la barre latérale",
+      "sortBy": "Trier par",
+      "sort": {
+        "manual": "Manuel",
+        "name": "Nom",
+        "activity": "Activité"
+      },
+      "projects": "Projets",
+      "shown": "{shown} sur {total} affichés",
+      "show": "Afficher {name} dans la barre latérale",
+      "drag": "Déplacer {name}",
+      "saveFailed": "Impossible d'enregistrer la barre latérale"
+    },
+    "autoResolve": {
+      "title": "Résolution automatique",
+      "label": "Durée sans événements",
+      "description": "Résout les problèmes restés aussi longtemps sans événement. S'ils reviennent, ils sont rouverts comme régression.",
+      "off": "Désactivé",
+      "hours": "{count, plural, one {# heure} other {# heures}}",
+      "days": "{count, plural, one {# jour} other {# jours}}",
+      "saved": "Résolution automatique enregistrée",
+      "saveFailed": "Impossible d'enregistrer la résolution automatique"
+    },
+    "forward": {
+      "title": "Transférer vers Sentry",
+      "label": "DSN Sentry",
+      "description": "Le DSN du projet Sentry qui reçoit les événements. Laissez vide pour le retirer.",
+      "saved": "Les événements seront aussi envoyés à Sentry",
+      "savedPaused": "DSN enregistré. Le transfert reste désactivé jusqu'à ce que vous l'activiez.",
+      "removed": "Les événements ne sont plus envoyés à Sentry",
+      "saveFailed": "Échec de l'enregistrement du DSN Sentry",
+      "switch": "Transférer les événements",
+      "enabled": "Le transfert vers Sentry est activé",
+      "disabled": "Le transfert vers Sentry est désactivé. Le DSN est conservé.",
+      "switchDescription": "Envoie aussi à Sentry les événements reçus par ce projet, tant qu'il suit le rythme, pour essayer Rustrak sans le quitter. Le désactiver conserve le DSN."
+    }
+  },
+  "alerts": {
+    "common": {
+      "name": "Nom",
+      "fieldName": "Ce nom",
+      "cancel": "Annuler",
+      "delete": "Supprimer",
+      "saveChanges": "Enregistrer les modifications",
+      "test": "Tester"
+    },
+    "validation": {
+      "nameRequired": "Le nom est obligatoire",
+      "validHttpUrl": "Doit être une URL http/https valide",
+      "webhookUrlRequired": "L’URL du webhook est obligatoire",
+      "slackWebhookUrl": "Doit être une URL de webhook Slack valide (https://hooks.slack.com/...)",
+      "validUrl": "Veuillez saisir une URL valide",
+      "botTokenRequired": "Le token de bot est obligatoire",
+      "botTokenPrefix": "Le token de bot doit commencer par xoxb-",
+      "smtpHostRequired": "L’hôte SMTP est obligatoire",
+      "validEmail": "Veuillez saisir une adresse e-mail valide",
+      "templateRequired": "Le modèle est requis",
+      "headerNameRequired": "Le nom de l'en-tête est requis",
+      "headerNameInvalid": "Nom d'en-tête HTTP invalide : pas d'espaces ni de symboles comme : ou @",
+      "headerNameDuplicate": "Cet en-tête est déjà défini",
+      "cooldownMinutes": "Saisissez un nombre entier de minutes, 0 ou plus",
+      "minEvents": "Saisissez un nombre entier, 1 ou plus"
+    },
+    "routing": {
+      "slackChannelRequired": "Un canal Slack est requis pour « {name} »",
+      "recipientsRequired": "Des destinataires sont requis pour « {name} »",
+      "invalidRecipients": "Adresse e-mail invalide parmi les destinataires de « {name} »",
+      "webhookUrlRequired": "Une URL de webhook est requise pour « {name} » (définie dans les identifiants ou comme URL de remplacement)",
+      "invalidOverrideUrl": "L’URL de remplacement de « {name} » doit être en http/https",
+      "channelLabel": "Canal",
+      "channelHint": "Nom du canal (ex. <code>#alerts</code>) ou ID du canal (ex. <code>C1234567890</code>)",
+      "channelPlaceholder": "#alerts ou C1234567890",
+      "recipientsLabel": "Destinataires",
+      "recipientsHint": "Adresses e-mail séparées par des virgules",
+      "recipientsPlaceholder": "alerts@example.com, team@example.com",
+      "overrideUrlLabel": "URL de remplacement",
+      "overrideUrlHint": "Remplace l’URL configurée dans les identifiants",
+      "overrideUrlPlaceholder": "https://svc.io/hook",
+      "optional": "(facultatif)"
+    },
+    "channelCard": {
+      "botToken": "token de bot",
+      "disabledHint": "Activez-la dans Intégrations pour notifier par ce canal."
+    },
+    "ruleDialog": {
+      "titleNew": "Nouvelle règle d’alerte",
+      "titleEdit": "Modifier la règle d’alerte",
+      "descNew": "Définissez quand déclencher une alerte et où l’envoyer.",
+      "descEdit": "Mettez à jour quand et où cette règle envoie des notifications.",
+      "name": "Nom de la règle",
+      "namePlaceholder": "ex. Notifier l’équipe des nouveaux problèmes",
+      "trigger": "Déclencheur",
+      "sendTo": "Envoyer à",
+      "create": "Créer la règle",
+      "saveChanges": "Enregistrer les modifications",
+      "selectAtLeastOne": "Sélectionnez au moins une intégration",
+      "enable": "Activer la règle",
+      "enableDescription": "Commencer à envoyer des alertes dès l’enregistrement",
+      "cooldown": "Délai minimum entre deux alertes",
+      "decreaseCooldown": "Réduire le délai de {count} minutes",
+      "increaseCooldown": "Augmenter le délai de {count} minutes",
+      "minutesUnit": "min",
+      "noCooldownLimit": "Aucune limite — une alerte se déclenche à chaque fois",
+      "cooldownLimit": "{count, plural, =1 {Au plus une alerte par minute} other {Au plus une alerte toutes les # minutes}}",
+      "fieldAlertType": "Ce type d’alerte",
+      "saveFailed": "Échec de l’enregistrement de la règle",
+      "updated": "Règle d’alerte mise à jour",
+      "created": "Règle d’alerte créée",
+      "filters": "Filtres"
+    },
+    "integrationDialog": {
+      "name": "Nom",
+      "enabled": "Activée",
+      "enabledDescription": "Recevoir des alertes sur cette intégration"
+    },
+    "webhook": {
+      "titleNew": "Configurer le webhook",
+      "titleEdit": "Modifier le webhook",
+      "description": "Envoie des charges utiles JSON vers des endpoints d’API externes. Indiquez l’URL cible ici (valeur globale par défaut) ou par règle d’alerte comme URL de remplacement.",
+      "namePlaceholder": "ex. Alertes de production",
+      "urlLabel": "URL par défaut (facultatif)",
+      "urlPlaceholder": "https://example.com/webhook",
+      "urlDescription": "Laissez vide pour exiger une URL de remplacement par règle d’alerte.",
+      "secretLabel": "Secret (facultatif)",
+      "secretPlaceholder": "Secret de signature HMAC",
+      "secretDescription": "Sert à signer les charges utiles avec HMAC-SHA256",
+      "create": "Créer le webhook",
+      "fieldUrl": "Cette URL",
+      "fieldSecret": "Ce secret",
+      "saveFailed": "Échec de l’enregistrement du webhook",
+      "updated": "Webhook mis à jour",
+      "created": "Webhook créé"
+    },
+    "customWebhook": {
+      "titleNew": "Configurer le webhook personnalisé",
+      "titleEdit": "Modifier le webhook personnalisé",
+      "description": "Envoyez les alertes avec un corps de message que vous écrivez.",
+      "namePlaceholder": "P. ex., Passerelle vers le chat d'astreinte",
+      "urlLabel": "URL du webhook",
+      "urlPlaceholder": "https://example.com/hooks/incoming",
+      "urlDescription": "Facultatif. Une règle d'alerte peut fournir la sienne.",
+      "templateLabel": "Corps du message",
+      "templateDescription": "Écrivez le JSON attendu par votre endpoint. Les champs sont échappés pour vous, où que vous les placiez.",
+      "format": "Formater",
+      "secretLabel": "Secret de signature",
+      "secretDescription": "Facultatif. Signe la requête en HMAC-SHA256.",
+      "create": "Créer le webhook personnalisé",
+      "fieldTemplate": "Ce modèle",
+      "saveFailed": "Échec de l'enregistrement du webhook personnalisé",
+      "updated": "Webhook personnalisé mis à jour",
+      "created": "Webhook personnalisé créé",
+      "variables": {
+        "issue": {
+          "title": "Le titre de l'erreur",
+          "short_id": "Id lisible du problème",
+          "level": "error, warning, info… ou absent",
+          "event_count": "Nombre d'occurrences",
+          "id": "Id interne du problème",
+          "first_seen": "Première occurrence",
+          "last_seen": "Dernière occurrence"
+        },
+        "issue_url": "Lien vers le problème dans Rustrak",
+        "project": {
+          "name": "Nom du projet",
+          "slug": "Slug du projet",
+          "id": "Id interne du projet"
+        },
+        "alert_type": "Ce qui a déclenché l'alerte",
+        "alert_id": "Id de cet envoi",
+        "triggered_at": "Quand l'alerte a été déclenchée",
+        "actor": "L'expéditeur, toujours Rustrak"
+      },
+      "help": "Ouvrir la documentation",
+      "startFrom": "Partir de",
+      "insertField": "Insérer un champ",
+      "preview": "Aperçu",
+      "previewSample": "alerte d'exemple",
+      "previewIdle": "Écrivez un corps pour voir son rendu.",
+      "previewRendering": "Rendu en cours",
+      "previewOk": "JSON valide",
+      "previewError": "Ne serait pas envoyé",
+      "previewUnavailable": "Aperçu indisponible pour le moment.",
+      "unknownField": "Ce n'est pas un champ de l'alerte",
+      "presetApplied": "Parti de {name}",
+      "undo": "Annuler",
+      "groups": {
+        "issue": "Issue",
+        "project": "Projet",
+        "alert": "Alerte"
+      },
+      "presets": {
+        "minimal": "Une ligne de texte et un lien",
+        "slack": "Webhooks entrants Slack, Mattermost ou Rocket.Chat",
+        "mattermost": "Une carte Mattermost : titre, lien et couleur",
+        "discord": "Un webhook de salon Discord",
+        "teams": "Une Adaptive Card pour un flux Teams",
+        "wecom": "Bot de groupe WeCom, texte brut",
+        "wecomMarkdown": "Bot de groupe WeCom, markdown",
+        "dingtalk": "Bot de groupe DingTalk, texte brut",
+        "feishu": "Bot de groupe Feishu ou Lark, texte brut",
+        "structured": "Champs typés pour votre propre API"
+      },
+      "insertFieldHint": "Cliquez dans le corps là où le champ doit aller"
+    },
+    "headers": {
+      "label": "En-têtes (facultatif)",
+      "nameLabel": "Nom de l'en-tête",
+      "valueLabel": "Valeur de l'en-tête",
+      "namePlaceholder": "Authorization",
+      "valuePlaceholder": "Bearer …",
+      "add": "Ajouter un en-tête",
+      "remove": "Supprimer l'en-tête",
+      "description": "Envoyés avec chaque requête, par ex. la clé d'API demandée par votre endpoint."
+    },
+    "slack": {
+      "titleNew": "Ajouter l’intégration Slack",
+      "titleEdit": "Modifier l’intégration Slack",
+      "description": "Stockez ici vos identifiants Slack. Choisissez le canal cible lors de la création d’une règle d’alerte.",
+      "namePlaceholder": "ex. Alertes d’équipe",
+      "methodLabel": "Méthode de connexion",
+      "incomingWebhook": "Webhook entrant",
+      "botTokenTab": "Token de bot",
+      "webhookUrlLabel": "URL du webhook",
+      "webhookUrlPlaceholder": "https://hooks.slack.com/services/...",
+      "webhookUrlDescription": "Créez un webhook entrant dans les réglages de votre application Slack.",
+      "tokenLabelSuffix": "(laisser vide pour conserver l’existant)",
+      "tokenPlaceholder": "xoxb-...",
+      "tokenDescription": "Token de bot OAuth commençant par xoxb-, issu de votre application Slack.",
+      "sendTestTitle": "Envoyer un test",
+      "testChannelPlaceholder": "#alerts",
+      "testChannelHint": "Saisissez le canal Slack où le message de test sera envoyé.",
+      "testWebhookHint": "Envoie un message de test vers le webhook configuré.",
+      "addIntegration": "Ajouter l’intégration",
+      "fieldWebhookUrl": "Cette URL de webhook",
+      "fieldToken": "Ce token de bot",
+      "saveFailed": "Échec de l’enregistrement de l’intégration Slack",
+      "updated": "Intégration Slack mise à jour",
+      "created": "Intégration Slack créée"
+    },
+    "email": {
+      "titleNew": "Configurer l’e-mail (SMTP)",
+      "titleEdit": "Modifier l’intégration e-mail",
+      "description": "Stockez ici vos identifiants SMTP. Précisez les destinataires lors de la création d’une règle d’alerte.",
+      "namePlaceholder": "ex. Alertes par e-mail",
+      "hostLabel": "Hôte SMTP",
+      "hostPlaceholder": "smtp.example.com",
+      "portLabel": "Port",
+      "portPlaceholder": "587",
+      "usernameLabel": "Nom d’utilisateur (facultatif)",
+      "usernamePlaceholder": "utilisateur",
+      "passwordLabel": "Mot de passe (facultatif)",
+      "passwordPlaceholder": "••••••••",
+      "fromLabel": "Adresse d’expédition",
+      "fromPlaceholder": "alerts@rustrak.local",
+      "sendTestTitle": "Envoyer un test",
+      "testRecipientsAria": "Destinataires du test",
+      "testRecipientsPlaceholder": "test@example.com",
+      "testHintExisting": "Séparez les adresses par des virgules. Le test utilise les réglages SMTP enregistrés en dernier, pas les modifications non enregistrées ci-dessus.",
+      "testHintNew": "Enregistrez d’abord cette intégration pour envoyer un e-mail de test.",
+      "create": "Créer l’intégration e-mail",
+      "fieldHost": "Cet hôte SMTP",
+      "fieldPort": "Ce port SMTP",
+      "fieldUsername": "Ce nom d’utilisateur SMTP",
+      "fieldPassword": "Ce mot de passe SMTP",
+      "fieldFrom": "Cette adresse d’expédition",
+      "saveFailed": "Échec de l’enregistrement de l’intégration e-mail",
+      "updated": "Intégration e-mail mise à jour",
+      "created": "Intégration e-mail créée"
+    },
+    "integrations": {
+      "title": "Notifications d’alerte",
+      "description": "Envoyez des alertes vers des services externes quand de nouveaux problèmes sont détectés.",
+      "configuredCount": "{count} configurée(s)",
+      "notConfigured": "Non configurée",
+      "connected": "Connectée",
+      "disabled": "Désactivée",
+      "configure": "Configurer",
+      "manage": "Gérer",
+      "configureAria": "Configurer {name}",
+      "testFailed": "Échec de l’envoi du test",
+      "testSent": "Notification de test envoyée",
+      "testAnswered": "L'endpoint a répondu",
+      "testFailedResult": "Test échoué",
+      "deleteFailed": "Échec de la suppression de l’intégration",
+      "deleted": "Intégration supprimée",
+      "deleteTitle": "Supprimer l’intégration",
+      "deleteDescription": "Voulez-vous vraiment supprimer « {name} » ? Cette action est irréversible et arrêtera toutes les alertes qui utilisent cette intégration."
+    },
+    "manage": {
+      "configuredCount": "{count, plural, =1 {# intégration configurée} other {# intégrations configurées}}",
+      "edit": "Modifier",
+      "deleteAria": "Supprimer {name}",
+      "close": "Fermer",
+      "addProvider": "Ajouter {name}",
+      "more": "Plus d’actions pour {name}"
+    },
+    "providers": {
+      "slack": {
+        "description": "Envoie des alertes vers des canaux Slack via webhook ou token de bot."
+      },
+      "email": {
+        "description": "Envoie des alertes par e-mail SMTP à n’importe quel destinataire."
+      },
+      "webhook": {
+        "description": "Envoie des charges utiles JSON vers n’importe quel endpoint HTTP."
+      },
+      "customWebhook": {
+        "description": "POST un corps que vous écrivez, dans la forme attendue par l'endpoint."
+      }
+    },
+    "page": {
+      "general": "Général",
+      "connection": "Connexion",
+      "server": "Serveur",
+      "authentication": "Authentification",
+      "authenticationDescription": "Seulement si votre serveur SMTP demande une connexion.",
+      "nameDescription": "Son nom lorsqu’une règle d’alerte choisit où envoyer.",
+      "methodDescription": "Un webhook publie dans un canal fixe. Un jeton de bot peut publier dans tout canal où se trouve le bot.",
+      "portDescription": "Généralement 587 pour STARTTLS, 465 pour TLS.",
+      "fromDescription": "L’expéditeur des alertes.",
+      "testTitle": "Envoyer un test",
+      "testDescription": "Envoie une alerte d’exemple avec les paramètres enregistrés, pas les modifications non enregistrées.",
+      "dangerTitle": "Zone de danger",
+      "deleteTitle": "Supprimer cette intégration",
+      "deleteDescription": "Les règles d’alerte qui l’utilisent cesseront d’envoyer ici.",
+      "unsaved": "Modifications non enregistrées",
+      "back": "Toutes les intégrations {name}"
+    },
+    "types": {
+      "new_issue": {
+        "name": "Nouveau problème",
+        "description": "Une erreur que Rustrak n’a jamais vue apparaît."
+      },
+      "regression": {
+        "name": "Régression",
+        "description": "Un problème résolu revient."
+      },
+      "new_feedback": {
+        "name": "Nouveau retour",
+        "description": "Un utilisateur envoie un retour depuis votre app."
+      },
+      "metric_monitor": {
+        "name": "Seuil de métrique",
+        "description": "Une métrique franchit un seuil sur une fenêtre. Ouvre une issue."
+      }
+    },
+    "sentence": {
+      "when": {
+        "new_issue": "Quand <strong>un nouveau problème</strong> apparaît",
+        "regression": "Quand <strong>un problème résolu revient</strong>",
+        "new_feedback": "Quand <strong>un utilisateur envoie un retour</strong>"
+      },
+      "inEnvironments": " dans <strong>{envs}</strong>",
+      "atLevel": ", de niveau <strong>{level}</strong> ou plus",
+      "afterEvents": ", une fois à <strong>{count} événements</strong>",
+      "notify": ", prévenir <strong>{channels}</strong>",
+      "notifyNobody": ", <strong>ne prévenir personne pour l’instant</strong>",
+      "atMostOnce": {
+        "minute": ", au plus une fois toutes les <strong>{count, plural, one {minute} other {# minutes}}</strong>.",
+        "hour": ", au plus une fois toutes les <strong>{count, plural, one {heure} other {# heures}}</strong>.",
+        "day": ", au plus une fois tous les <strong>{count, plural, one {jour} other {# jours}}</strong>."
+      },
+      "everyTime": ", à chaque fois.",
+      "ofType": ", uniquement pour les <strong>{type}</strong>",
+      "notOfType": ", sauf les <strong>{type}</strong>",
+      "issueTypes": {
+        "error": "erreurs",
+        "uptime_domain_failure": "pannes de disponibilité"
+      }
+    },
+    "editor": {
+      "when": "Quand",
+      "environments": "Environnements",
+      "allEnvironments": "Tous",
+      "level": "Niveau",
+      "anyLevel": "Tout niveau",
+      "levelOrHigher": "{level} ou plus",
+      "minEvents": "Après ce nombre d’événements",
+      "minEventsHint": "Attendre qu’un nouveau problème se produise ce nombre de fois, pour ignorer les erreurs isolées.",
+      "notify": "Prévenir",
+      "notifyHint": "Les canaux sont partagés par tous les projets ; <link>gérer les canaux</link>.",
+      "noChannels": "Aucun canal pour l’instant. Ajoutez-en un dans Paramètres → Intégrations.",
+      "frequency": "Au plus",
+      "frequencyHint": "À quelle fréquence cette alerte peut notifier, pour qu’une rafale d’erreurs n’envoie qu’une alerte.",
+      "every": {
+        "minute": "{count, plural, one {Une fois par minute} other {Toutes les # minutes}}",
+        "hour": "{count, plural, one {Une fois par heure} other {Toutes les # heures}}",
+        "day": "{count, plural, one {Une fois par jour} other {Tous les # jours}}"
+      },
+      "everyTime": "À chaque fois",
+      "customMinutes": "Personnalisé, en minutes",
+      "test": "Envoyer un test",
+      "testSent": "Test envoyé à {channel}",
+      "testFailed": "Le test vers {channel} a échoué",
+      "create": "Créer l’alerte",
+      "name": "Nom",
+      "namePlaceholder": "ex. Nouveaux problèmes en production par email",
+      "environmentsHint": "Où cela doit se produire.",
+      "summary": "Résumé",
+      "newEnvironment": "Nouvel environnement",
+      "addEnvironment": "Ajouter",
+      "steps": {
+        "when": {
+          "title": "Quand",
+          "hint": "Ce qui déclenche l'alerte."
+        },
+        "if": {
+          "title": "Seulement si",
+          "hint": "Seuls les événements qui remplissent tous les filtres déclenchent l'alerte."
+        },
+        "then": {
+          "title": "Alors prévenir",
+          "hint": "Les canaux sont partagés par tous les projets."
+        }
+      },
+      "filters": {
+        "none": "Aucun filtre : tout événement compte.",
+        "add": "Ajouter un filtre",
+        "remove": "Retirer le filtre {filter}",
+        "operator": "Comparaison de {filter}",
+        "fields": {
+          "environment": "Environnement",
+          "level": "Niveau",
+          "issueType": "Type de problème",
+          "events": "Nombre d'événements"
+        },
+        "hints": {
+          "environment": "Seulement dans ces environnements",
+          "level": "Seulement à partir de ce niveau",
+          "issueType": "Erreurs ou pannes de disponibilité",
+          "events": "Attendre que le problème se répète"
+        },
+        "ops": {
+          "oneOf": "est l'un de",
+          "atLeast": "est au moins",
+          "reaches": "atteint",
+          "is": "est",
+          "isNot": "n'est pas"
+        },
+        "eventsUnit": "événements",
+        "issueTypes": {
+          "error": "Erreur",
+          "uptime_domain_failure": "Panne de disponibilité"
+        }
+      }
+    },
+    "list": {
+      "paused": "En pause",
+      "lastTriggered": "Dernier déclenchement {when}",
+      "neverTriggered": "Pas encore déclenchée",
+      "enabled": "Activer ou mettre en pause {name}",
+      "resumed": "Alerte reprise",
+      "pausedToast": "Alerte en pause"
+    },
+    "overview": {
+      "metaTitle": "Alertes | Rustrak",
+      "ruleMetaTitle": "{name} | Alertes | Rustrak",
+      "title": "Alertes",
+      "loadFailed": "Impossible de charger les alertes",
+      "activeCount": "{count, plural, =0 {Aucune alerte active} one {# alerte active} other {# alertes actives}}",
+      "channels": "{count, plural, =0 {Canaux} one {# canal} other {# canaux}}",
+      "noChannelsTitle": "Ajoutez d’abord un canal",
+      "noChannelsDescription": "Les alertes passent par des canaux : email, Slack ou un webhook. <link>Ajoutez-en un dans Paramètres → Intégrations</link>, puis choisissez-le ici.",
+      "active": "Active",
+      "delete": "Supprimer",
+      "deleted": "Alerte supprimée",
+      "deleteFailed": "Impossible de supprimer l’alerte",
+      "deleteTitle": "Supprimer {name} ?",
+      "deleteDescription": "Plus rien ne sera envoyé pour elle. Son historique d’envois est conservé.",
+      "new": "Nouvelle alerte",
+      "newSummary": "Ce qu’elle détecte, qui elle prévient, à quelle fréquence.",
+      "newMetaTitle": "Nouvelle alerte | Rustrak",
+      "edit": "Modifier",
+      "editTitle": "Modifier {name}",
+      "editMetaTitle": "Modifier {name} | Alertes | Rustrak",
+      "emptyTitle": "Aucune alerte pour l’instant",
+      "emptyDescription": "Choisissez de quoi vous voulez être prévenu pour commencer. Vous pouvez avoir autant d’alertes que vous voulez : par exemple les nouveaux problèmes de production par email et tous les nouveaux problèmes sur Slack.",
+      "noRules": "Aucune règle d'alerte pour le moment.",
+      "failedCount": "{count, plural, one {# envoi en échec} other {# envois en échec}}",
+      "tabRules": "Alertes",
+      "tabDeliveries": "Envois",
+      "tabMonitors": "Moniteurs de métriques"
+    },
+    "history": {
+      "title": "Envois",
+      "last14": "14 derniers jours",
+      "chart": "Envois par jour",
+      "empty": "Rien d’envoyé pour l’instant.",
+      "openIssue": "Ouvrir le problème",
+      "status": {
+        "sent": "Envoyée",
+        "failed": "Échec",
+        "pending": "En attente",
+        "skipped": "Ignorée"
+      },
+      "lastTriggered": "Dernier déclenchement",
+      "chartHint": "Envois par jour : envoyés, ignorés par la fréquence maximale et en échec",
+      "ruleHint": "Chaque envoi de cette alerte, avec la raison quand il a échoué ou a été ignoré",
+      "columns": {
+        "status": "Statut",
+        "alert": "Alerte",
+        "channel": "Canal",
+        "detail": "Problème et raison",
+        "when": "Quand"
+      },
+      "deletedAlert": "Alerte supprimée"
+    },
+    "starters": {
+      "new_issue": "Être prévenu des nouveaux problèmes",
+      "regression": "Être prévenu des régressions",
+      "new_feedback": "Être prévenu des retours utilisateurs",
+      "metric_monitor": "Quand une métrique franchit un seuil"
+    },
+    "table": {
+      "alert": "Alerte",
+      "when": "Quand",
+      "conditions": "Seulement si",
+      "notifies": "Prévient",
+      "frequency": "Au plus",
+      "lastSent": "Dernier déclenchement",
+      "active": "Active",
+      "afterEvents": "après {count} événements"
+    },
+    "detail": {
+      "created": "Créée",
+      "setup": "Configuration",
+      "channelFailing": "En échec"
+    }
+  },
+  "events": {
+    "breadcrumbs": {
+      "defaultCategory": "défaut",
+      "empty": "Aucun breadcrumb disponible",
+      "viewMore": "Afficher {count} de plus"
+    },
+    "clipboardValueHint": "Sélectionnez la valeur et copiez-la manuellement, ou accédez à Rustrak en HTTPS.",
+    "clipboardJsonHint": "Sélectionnez le JSON et copiez-le manuellement, ou accédez à Rustrak en HTTPS.",
+    "context": {
+      "empty": "Aucune donnée de contexte disponible",
+      "user": "Utilisateur",
+      "id": "ID",
+      "email": "E-mail",
+      "ipAddress": "Adresse IP",
+      "packages": "Paquets"
+    },
+    "details": {
+      "yes": "Oui",
+      "no": "Non",
+      "keyInformation": "Informations clés",
+      "eventId": "ID de l’événement",
+      "issueId": "ID du problème",
+      "transaction": "Transaction",
+      "timestamp": "Horodatage",
+      "ingestedAt": "Ingéré le",
+      "level": "Niveau",
+      "handled": "Géré",
+      "mechanism": "Mécanisme",
+      "logEntry": "Entrée de journal",
+      "message": "Message",
+      "formatted": "Formaté",
+      "params": "Paramètres",
+      "deployment": "Déploiement",
+      "platform": "Plateforme",
+      "environment": "Environnement",
+      "release": "Version",
+      "serverName": "Nom du serveur",
+      "sdk": "SDK",
+      "name": "Nom",
+      "version": "Version",
+      "request": "Requête",
+      "method": "Méthode",
+      "url": "URL",
+      "queryString": "Chaîne de requête",
+      "headers": "En-têtes",
+      "extraData": "Données supplémentaires"
+    },
+    "highlights": {
+      "handled": "géré",
+      "level": "niveau",
+      "transaction": "transaction",
+      "url": "url",
+      "environment": "environnement",
+      "release": "version",
+      "dist": "dist",
+      "runtime": "runtime",
+      "traceId": "id de trace"
+    },
+    "navigation": {
+      "previousEvent": "Événement précédent",
+      "nextEvent": "Événement suivant",
+      "position": "{current} sur {total}",
+      "first": "Premier",
+      "latest": "Dernier"
+    },
+    "tags": {
+      "emptyTitle": "Aucun tag trouvé pour cet événement",
+      "emptyHint": "Les tags sont des métadonnées attachées aux événements par les SDK Sentry",
+      "deployment": "Déploiement",
+      "runtime": "Runtime",
+      "device": "Appareil / Navigateur",
+      "user": "Utilisateur",
+      "other": "Autres tags",
+      "attachedCount": "{count, plural, =1 {# tag attaché à cet événement} other {# tags attachés à cet événement}}"
+    },
+    "rawJson": {
+      "copied": "Copié",
+      "copyJson": "Copier le JSON"
+    },
+    "stackTrace": {
+      "empty": "Aucune pile d’appels disponible",
+      "emptyForThread": "Aucune pile d’appels disponible pour ce thread",
+      "variables": "Variables"
+    },
+    "copy": {
+      "plainText": "Texte brut",
+      "json": "JSON"
+    },
+    "threads": {
+      "threadLabel": "Thread #{id}",
+      "crashedSuffix": " (planté)",
+      "thread": "Thread",
+      "crashed": "Planté",
+      "current": "Actuel",
+      "main": "Principal"
+    },
+    "openInGitHub": "Ouvrir dans GitHub"
+  },
+  "releases": {
+    "columns": {
+      "release": "Version",
+      "adoption": "Adoption",
+      "crashFreeSessions": "Sans plantage",
+      "crashFreeUsers": "Utilisateurs OK",
+      "sessions": "Sessions",
+      "newIssues": "Nouveaux",
+      "events": "Événements",
+      "lastEvent": "Dernier événement"
+    },
+    "count": "{count, plural, one {# version} other {# versions}}",
+    "released": "Publiée",
+    "unreleased": "Non publiée",
+    "emptyWindow": "Aucune version",
+    "empty": {
+      "title": "Aucune version pour l’instant",
+      "description": "Envoyez un <code>release</code> avec vos événements ou sessions, ou créez-en un depuis la CI avec sentry-cli, pour voir chaque version ici."
+    },
+    "detail": {
+      "copy": "Copier la version",
+      "copied": "Version copiée",
+      "created": "Créée {when}",
+      "releasedOn": "Publiée le {when}",
+      "crashFreeSessions": "Sessions sans plantage",
+      "crashFreeUsers": "Utilisateurs sans plantage",
+      "adoption": "Adoption",
+      "adoptionHint": "de toutes les sessions de la période",
+      "sessions": "Sessions",
+      "crashedSessions": "{count} plantées",
+      "newIssues": "Nouveaux tickets",
+      "newIssuesHint": "Vus pour la première fois dans cette version",
+      "events": "Événements",
+      "lastEvent": "Dernier {when}",
+      "projectAverage": "Projet {rate}",
+      "noSessions": "Aucune session",
+      "noSessionsHint": "Activez la santé des versions dans le SDK pour voir combien de sessions plantent.",
+      "sessionsPanel": "Sessions",
+      "sessionsPanelHint": "Sessions saines et plantées sur la période",
+      "healthy": "Saines",
+      "crashed": "Plantées",
+      "noNewIssues": "Aucun nouveau ticket dans cette version",
+      "viewInIssues": "Voir ses tickets",
+      "environments": "Environnements",
+      "sessionsCount": "{count} sessions",
+      "details": "Détails",
+      "version": "Version",
+      "package": "Paquet",
+      "commit": "Commit",
+      "createdAt": "Créée",
+      "releasedAt": "Publiée",
+      "notReleased": "Pas encore",
+      "firstEvent": "Premier événement",
+      "lastEventAt": "Dernier événement"
+    },
+    "search": "Rechercher des versions…",
+    "environment": "Environnement"
+  },
+  "transactions": {
+    "measurements": {
+      "lcp": "LCP",
+      "fcp": "FCP",
+      "fid": "FID",
+      "inp": "INP",
+      "ttfb": "TTFB",
+      "cls": "CLS"
+    },
+    "p95": {
+      "barTitle": "{name} — {count, plural, =1 {# événement} other {# événements}}",
+      "empty": "Aucune donnée de transaction pour le moment",
+      "failing": "{rate} en échec"
+    }
+  },
+  "agents": {
+    "columns": {
+      "agents": "Agents",
+      "duration": "Durée",
+      "tokens": "Tokens",
+      "tools": "Outils",
+      "started": "Démarré",
+      "llmCalls": "LLM",
+      "errors": "Erreurs"
+    },
+    "unnamedAgent": "(agent sans nom)",
+    "charts": {
+      "noData": "Aucune donnée pour le moment",
+      "durationTooltip": "moy. {avg} · p95 {p95}",
+      "runs": "Exécutions d’agent",
+      "runsHint": "Exécutions lancées par intervalle",
+      "duration": "Durée",
+      "durationHint": "Durée moyenne et p95 des exécutions d’agent et des appels au modèle",
+      "avg": "Moyenne",
+      "runsOk": "Exécutions",
+      "runsFailed": "En échec"
+    },
+    "empty": {
+      "noSpans": "Cette trace n’a aucun span."
+    },
+    "spanDetail": {
+      "agentName": "Agent",
+      "model": "Modèle",
+      "toolName": "Outil",
+      "reasoningEffort": "Effort de raisonnement",
+      "conversationId": "Conversation",
+      "tokens": "Tokens",
+      "inputTokens": "Entrée",
+      "cachedTokens": "Entrée en cache",
+      "outputTokens": "Sortie",
+      "totalTokens": "Total",
+      "availableTools": "Outils disponibles",
+      "input": "Entrée",
+      "systemInstructions": "Instructions système",
+      "output": "Sortie",
+      "responseObject": "Objet de réponse",
+      "requestedToolCalls": "Appels d’outils demandés",
+      "allAttributes": "Tous les attributs",
+      "tokenMismatch": "Ces nombres ne correspondent pas au total annoncé — le SDK les rapporte peut-être de façon incohérente."
+    },
+    "summary": {
+      "agentRuns": "Exécutions d’agent",
+      "llmCalls": "Appels LLM",
+      "toolCalls": "Appels d’outil",
+      "totalTokens": "Tokens",
+      "avgDuration": "Durée moy.",
+      "p95Duration": "Durée p95",
+      "errors": "Erreurs",
+      "avg": "moy. {duration}",
+      "errorRate": "{rate} des spans IA"
+    },
+    "filters": {
+      "allTime": "Tout l’historique",
+      "allEnvironments": "Tous les environnements",
+      "agent": "Agent",
+      "model": "Modèle",
+      "tool": "Outil",
+      "status": "Statut",
+      "failing": "En échec",
+      "search": "Filtrer par agent:, model:, tool: ou status:",
+      "environment": "Environnement",
+      "noEnvironments": "Aucun environnement pour l’instant",
+      "allTimeShort": "Tout",
+      "periods": {
+        "1h": "Dernière heure",
+        "24h": "Dernières 24 heures",
+        "7d": "7 derniers jours",
+        "30d": "30 derniers jours"
+      }
+    },
+    "modelsTable": {
+      "empty": "Aucun appel de modèle dans cette fenêtre.",
+      "model": "Modèle",
+      "requests": "Requêtes",
+      "errors": "Erreurs",
+      "avg": "Moy.",
+      "p95": "P95",
+      "input": "Entrée",
+      "cached": "Cache",
+      "output": "Sortie",
+      "reasoning": "Raisonnement",
+      "title": "Modèles",
+      "hint": "Appels, échecs, tokens et latence par modèle ; une ligne ouvre ses traces"
+    },
+    "toolsTable": {
+      "empty": "Aucun appel d’outil dans cette fenêtre.",
+      "tool": "Outil",
+      "calls": "Appels",
+      "errors": "Erreurs",
+      "avg": "Moy.",
+      "p95": "P95",
+      "title": "Outils",
+      "hint": "Appels, échecs et latence par outil ; une ligne ouvre ses traces"
+    },
+    "tabs": {
+      "overview": "Vue d’ensemble",
+      "traces": "Traces",
+      "conversations": "Conversations"
+    },
+    "runsCount": "{count, plural, one {# exécution d’agent} other {# exécutions d’agent}}",
+    "errorsCount": "{count, plural, one {# span en échec} other {# spans en échec}}",
+    "spanCount": "{count, plural, one {# span} other {# spans}}",
+    "table": {
+      "most": "Le plus grand d’abord",
+      "least": "Le plus petit d’abord",
+      "newest": "Les plus récentes d’abord",
+      "oldest": "Les plus anciennes d’abord",
+      "empty": "Aucune trace ne correspond à ces filtres"
+    },
+    "trace": {
+      "models": "Modèles",
+      "waterfallOf": "Spans de la trace {traceId}",
+      "conversation": "Conversation"
+    },
+    "graph": {
+      "viewLabel": "Comment afficher la trace",
+      "waterfall": "Cascade",
+      "graph": "Agents",
+      "empty": "Aucun agent n’a tourné dans cette trace.",
+      "handoff": "{count, plural, one {passage de relais} other {# passages de relais}}",
+      "then": "puis",
+      "runs": "{count, plural, one {# exécution} other {# exécutions}}",
+      "models": "Modèles",
+      "tools": "Outils"
+    },
+    "conversations": {
+      "title": "Conversations",
+      "metaTitle": "{conversation} | Conversations | Rustrak",
+      "empty": "Aucune conversation sur cette période. Envoyez gen_ai.conversation.id sur les spans de vos agents pour regrouper leurs tours.",
+      "pageOf": "Page {page} sur {total}",
+      "newer": "Conversations plus récentes",
+      "older": "Conversations plus anciennes",
+      "unnamed": "(agent sans nom)",
+      "turns": "{count, plural, one {# tour} other {# tours}}",
+      "calls": "{count, plural, one {# appel LLM} other {# appels LLM}}",
+      "tools": "{count, plural, one {# appel d’outil} other {# appels d’outils}}",
+      "tokens": "{count} tokens",
+      "errors": "{count, plural, one {# échec} other {# échecs}}",
+      "turn": "Tour {number}",
+      "openTrace": "Ouvrir la trace",
+      "user": "Utilisateur",
+      "assistant": "Assistant",
+      "noAnswer": "Le tour a échoué avant de répondre.",
+      "turnsLabel": "Tours",
+      "tokensLabel": "Tokens",
+      "errorsLabel": "Erreurs",
+      "started": "Début"
+    }
+  },
+  "tokens": {
+    "create": {
+      "trigger": "Nouveau jeton",
+      "createdTitle": "Jeton créé",
+      "createdDescription": "Copiez votre jeton maintenant. Il ne sera plus affiché.",
+      "copyTokenLabel": "Copier le nouveau jeton",
+      "copyAgainHint": "Une fois cette fenêtre fermée, le jeton ne pourra plus être récupéré.",
+      "done": "Terminé",
+      "title": "Créer un jeton API",
+      "description": "Créez un nouveau jeton pour un accès programmatique à l’API.",
+      "descriptionLabel": "Description (facultatif)",
+      "descriptionPlaceholder": "ex. Pipeline CI/CD",
+      "descriptionTooLong": "La description doit contenir au plus {max} caractères",
+      "cancel": "Annuler",
+      "creating": "Création...",
+      "submit": "Créer le jeton",
+      "allPermissions": "Toutes mes permissions",
+      "permissionsHint": "Limitées aux permissions qui vous sont attribuées.",
+      "projectsHint": "L’accès ne dépasse jamais celui de votre compte.",
+      "expiresLabel": "Date d’expiration (facultatif)",
+      "expiresHint": "Si ce champ reste vide, le jeton n’expire pas.",
+      "customPermissions": "Permissions personnalisées",
+      "permissionsLabel": "Permissions",
+      "projectsLabel": "Projets",
+      "allProjects": "Tous les projets autorisés",
+      "allProjectsHint": "Tous les projets auxquels vous avez accès, maintenant ou à l’avenir.",
+      "expiresInPast": "Choisissez aujourd’hui ou une date ultérieure."
+    },
+    "copyTokenLabel": "Copier le jeton {label}",
+    "deleteTokenLabel": "Supprimer le jeton {label}",
+    "never": "Jamais",
+    "neverUsed": "Jamais utilisé",
+    "createdOn": "Créé le {date}",
+    "usedOn": "Utilisé {time}",
+    "columns": {
+      "token": "Jeton",
+      "description": "Description",
+      "created": "Création",
+      "lastUsed": "Dernière utilisation"
+    },
+    "actionsLabel": "Actions",
+    "toasts": {
+      "createFailed": "Échec de la création du jeton",
+      "created": "Jeton créé",
+      "createdHint": "Pensez à copier votre jeton maintenant.",
+      "deleted": "Jeton supprimé",
+      "deleteFailed": "Échec de la suppression du jeton",
+      "getFailed": "Échec de la récupération du jeton",
+      "copied": "Jeton copié dans le presse-papiers",
+      "copyTitle": "Copier le jeton"
+    },
+    "empty": {
+      "title": "Aucun jeton API pour le moment",
+      "createFirst": "Créez votre premier jeton"
+    },
+    "list": {
+      "title": "Vos jetons",
+      "description": "Les jetons servent à authentifier les requêtes API"
+    },
+    "deleteDialog": {
+      "title": "Supprimer le jeton ?",
+      "description": "Cette action supprimera définitivement ce jeton. Les services qui l’utilisent perdront immédiatement l’accès. Elle est irréversible.",
+      "cancel": "Annuler",
+      "confirm": "Supprimer",
+      "cascade": "{count, plural, one {Il révoque aussi le jeton créé à partir de lui.} other {Il révoque aussi les # jetons créés à partir de lui, directement ou par d’autres.}}"
+    },
+    "scope": {
+      "allPermissions": "Toutes les permissions du compte",
+      "permissions": "{count, plural, one {# permission} other {# permissions}}",
+      "allProjects": "tous les projets autorisés",
+      "projects": "{count, plural, one {# projet} other {# projets}}",
+      "noExpiry": "sans expiration",
+      "expired": "expiré",
+      "expires": "expire le {date}",
+      "createdBy": "Créé par {label}"
+    }
+  },
+  "storage": {
+    "action": "Configurer la rétention",
+    "cancel": "Annuler",
+    "kind": {
+      "events": "Erreurs",
+      "transactions": "Transactions",
+      "logs": "Logs",
+      "metrics": "Métriques",
+      "uptime": "Vérifications de disponibilité",
+      "crons": "Check-ins cron",
+      "sourceMaps": "Source maps"
+    },
+    "overview": {
+      "title": "Espace utilisé",
+      "rows": "{count, plural, =1 {# ligne} other {{rows} lignes}}",
+      "files": "{count, plural, =1 {# fichier} other {# fichiers}}",
+      "cleaning": "Nettoyage en cours : {parts}",
+      "starting": "démarrage…",
+      "off": "Rien n’est supprimé : toutes les données sont conservées toujours. Configurez la rétention pour libérer de l’espace automatiquement.",
+      "next": "Prochain nettoyage {when} · libérera ≈ {size}",
+      "scheduling": "Planification du prochain nettoyage…",
+      "compacting": "Compactage de la base de données…"
+    },
+    "status": {
+      "lastRunFailed": "Le dernier nettoyage ({when}) a échoué : {error}"
+    },
+    "age": {
+      "title": "Ancienneté des données",
+      "description": "Depuis quand chaque octet est arrivé. La partie hachurée part au prochain nettoyage.",
+      "age": "Ancienneté",
+      "bucket0": "< 7 jours",
+      "bucket1": "7–14 jours",
+      "bucket2": "14–30 jours",
+      "bucket3": "30–90 jours",
+      "bucket4": "90–180 jours",
+      "bucket5": "180 jours – 1 an",
+      "bucket6": "> 1 an",
+      "empty": "Pas encore de données.",
+      "goes": "Supprimé au prochain nettoyage"
+    },
+    "projects": {
+      "title": "Projets",
+      "search": "Rechercher des projets",
+      "project": "Projet",
+      "size": "Taille",
+      "retention": "Rétention",
+      "empty": "Aucun projet pour l’instant.",
+      "noMatch": "Aucun projet ne correspond.",
+      "own": "Propre",
+      "general": "Générale",
+      "change": "Modifier la rétention de {project}"
+    },
+    "keep": {
+      "forever": "Pour toujours",
+      "days": "{count, plural, =1 {# jour} other {# jours}}"
+    },
+    "dialog": {
+      "title": "Rétention",
+      "description": "Combien de temps chaque type de données est conservé dans tous les projets. Ce qui est plus ancien est supprimé à chaque nettoyage.",
+      "runs": "Le nettoyage s’exécute",
+      "frequency": "Fréquence",
+      "weekday": "Jour",
+      "hour": "Heure",
+      "at": "à",
+      "customProjects": "{count, plural, =1 {# projet a sa propre rétention ; modifiez-la depuis sa ligne.} other {# projets ont leur propre rétention ; modifiez-la depuis leur ligne.}}",
+      "counting": "Comptage de ce qui serait supprimé…",
+      "impact": "Le prochain nettoyage supprimera {parts} (≈ {size}).",
+      "noImpact": "Rien n’est encore assez ancien pour être supprimé.",
+      "save": "Enregistrer",
+      "saveAndClean": "Enregistrer et nettoyer maintenant",
+      "saved": "Rétention enregistrée",
+      "saveFailed": "Impossible d’enregistrer la rétention",
+      "alreadyRunning": "Un nettoyage est déjà en cours.",
+      "confirmTitle": "Supprimer ≈ {size} maintenant ?",
+      "confirmDescription": "Supprime définitivement {parts}, ainsi que les source maps qu’aucun envoi n’utilise. S’exécute en arrière-plan et est irréversible.",
+      "confirmAction": "Supprimer ≈ {size}",
+      "kindColumn": "Données",
+      "keepColumn": "Conservées pendant",
+      "foreverHint": "Ce qui dépasse cette durée est supprimé à chaque nettoyage. « Pour toujours » ne supprime jamais ce type.",
+      "countFailed": "Impossible de compter ce qui serait supprimé.",
+      "retry": "Réessayer"
+    },
+    "projectDialog": {
+      "title": "Rétention de {project}",
+      "description": "Utilisez la rétention générale, ou conservez les données de ce projet pendant d’autres durées.",
+      "general": "Utiliser la rétention générale",
+      "own": "Sa propre rétention",
+      "ownHint": "D’autres durées pour ce projet uniquement"
+    },
+    "schedule": {
+      "daily": "Chaque jour",
+      "weekly": "Chaque semaine"
+    },
+    "toasts": {
+      "cleanupFailed": "Le nettoyage a échoué",
+      "removed": "{parts} supprimés",
+      "nothingRemoved": "Rien à supprimer",
+      "gcFailed": "Impossible de supprimer les source maps inutilisées",
+      "compacting": "Compactage de la base de données… {elapsed}",
+      "compacted": "Base de données compactée",
+      "compactionFailed": "Le compactage a échoué",
+      "compactedFreed": "{size} rendus au disque"
+    },
+    "unit": {
+      "errors": "{count, plural, =1 {# erreur} other {# erreurs}}",
+      "transactions": "{count, plural, =1 {# transaction} other {# transactions}}",
+      "spans": "{count, plural, =1 {# span} other {# spans}}",
+      "logs": "{count, plural, =1 {# log} other {# logs}}",
+      "metrics": "{count, plural, =1 {# métrique} other {# métriques}}",
+      "uptimeChecks": "{count, plural, =1 {# vérification de disponibilité} other {# vérifications de disponibilité}}",
+      "cronCheckIns": "{count, plural, =1 {# check-in cron} other {# check-ins cron}}",
+      "emptyIssues": "{count, plural, =1 {# issue vide} other {# issues vides}}",
+      "sourceMaps": "{count, plural, =1 {# source map inutilisée} other {# source maps inutilisées}}",
+      "pluginRows": "{count, plural, =1 {# ligne de plugin} other {# lignes de plugins}}"
+    },
+    "deleteAction": "Supprimer des données",
+    "kindHint": {
+      "events": "Événements d’erreur, et les issues qui n’en ont plus",
+      "transactions": "Traces de performance avec leurs spans",
+      "logs": "Lignes de log structurées",
+      "metrics": "Compteurs, jauges et distributions",
+      "uptime": "Requêtes vers vos URL surveillées",
+      "crons": "Exécutions signalées par vos tâches planifiées"
+    },
+    "delete": {
+      "title": "Supprimer des données maintenant",
+      "description": "Supprime définitivement les données choisies, sans attendre le nettoyage. S’exécute en arrière-plan et est irréversible.",
+      "what": "Quoi supprimer",
+      "olderThan": "Plus anciennes que",
+      "in": "Dans",
+      "allProjects": "Tous les projets",
+      "pickOne": "Choisissez au moins un type de données.",
+      "impact": "Supprime {parts} (≈ {size}).",
+      "nothing": "Rien ne correspond : il n’y a rien à supprimer.",
+      "action": "Supprimer ≈ {size}",
+      "actionIdle": "Supprimer",
+      "sourceMaps": "Source maps inutilisées",
+      "sourceMapsHint": "Fichiers qu’aucun envoi ne référence plus ; ceux qui sont référencés ne sont jamais touchés",
+      "plugin": "Historique de {plugin}"
+    },
+    "compaction": {
+      "title": "Cette base de données a été créée par une version antérieure de Rustrak",
+      "description": "Les bases des versions antérieures ne rendent jamais au disque l'espace des données supprimées : ce que la rétention supprime est réutilisé, mais le fichier ne rétrécit jamais. La compacter une fois règle le problème pour de bon ; celles créées par cette version n'en ont pas besoin. {size} seraient libérés maintenant.",
+      "action": "Compacter la base de données",
+      "dialogTitle": "Compacter la base de données ?",
+      "dialogDescription": "Rustrak réécrit le fichier une fois, comme le sont déjà les bases créées par cette version, et libère {size}. Ensuite, chaque nettoyage rend son espace au disque et cet avis disparaît.",
+      "disk": "Nécessite {required} libres sur le disque · {free} disponibles",
+      "diskUnknown": "Nécessite {required} libres sur le disque",
+      "pause": "Pendant l'opération, la base n'accepte aucune écriture : les erreurs sont conservées et traitées ensuite, mais les logs, traces et sessions reçus entre-temps sont perdus.",
+      "duration": "Compter quelques secondes par Go de données. Lancez-la à un moment calme.",
+      "confirm": "Compacter"
+    },
+    "compactionPostgres": {
+      "title": "Rendre au disque l’espace des données supprimées",
+      "description": "PostgreSQL réutilise l’espace que la rétention libère dans ses tables, mais ne le rend presque jamais au disque : la base reste à {size} après un nettoyage. Le compactage réécrit chaque table pour le rendre.",
+      "action": "Compacter les tables",
+      "dialogTitle": "Compacter les tables ?",
+      "dialogDescription": "Rustrak réécrit avec VACUUM FULL chaque table dont la rétention supprime des lignes, de la plus petite à la plus grande, et rend au disque l’espace de leurs lignes supprimées.",
+      "tableSize": "{table} · {indexes} d’index",
+      "disk": "Nécessite environ {required} libres sur le disque du serveur PostgreSQL pendant l’opération, la taille de la plus grande table, et à peu près autant pour le WAL s’il est sur le même disque. Rustrak ne voit pas ce disque : vérifiez-le avant.",
+      "lock": "Chaque table est verrouillée pendant sa réécriture, quelques secondes par Go conservé. Les erreurs restent acceptées et sont enregistrées une fois leur table terminée. Les transactions, spans et logs envoyés pendant la réécriture de leur table sont refusés et perdus (les SDK cessent de les envoyer pendant 10 secondes), et les pages qui affichent cette table renvoient une erreur jusqu’à ce qu’elle soit terminée.",
+      "duration": "La plus grande table prend le plus de temps. Lancez-le à un moment calme, ou utilisez pg_repack, qui ne verrouille chaque table que brièvement, au début et à la fin."
+    },
+    "plugins": {
+      "title": "Plugins",
+      "description": "Les données propres à chaque plugin. Son historique, les tables avec created_at, est effacé par le même nettoyage que celui de Rustrak.",
+      "none": "Aucun plugin installé",
+      "size": "{used} sur {quota}",
+      "history": "{rows} lignes d’historique dans {tables}",
+      "noHistory": "Rien de ce qu’il garde n’expire",
+      "historyHint": "Son historique : {tables}",
+      "loadFailed": "Impossible de lire le stockage des plugins"
+    }
+  },
+  "errors": {
+    "notFound": {
+      "meta": {
+        "title": "Introuvable | Rustrak"
+      },
+      "brandStatement": "Rien ici",
+      "brandDescription": "Rien n’a échoué en chemin vers cette page. Le serveur a répondu normalement et n’avait simplement rien à cette adresse.",
+      "headline": "Page introuvable",
+      "description": "Cette adresse ne correspond à aucune page de cette instance Rustrak.",
+      "guidance": "Si vous avez suivi un lien depuis Rustrak, le projet, le problème ou l’événement visé a peut-être été supprimé depuis."
+    },
+    "goToProjects": "Aller aux projets",
+    "errorId": "ID d’erreur : {id}",
+    "tryAgain": "Réessayer",
+    "global": {
+      "headline": "Une erreur est survenue",
+      "description": "Cette page n’a pas pu être affichée. La panne vient du tableau de bord, pas de vos données, qui restent intactes.",
+      "guidance": "Si cela se reproduit après un rechargement, l’ID d’erreur ci-dessous identifie cette panne précise dans les journaux."
+    },
+    "main": {
+      "headline": "Cette page n’a pas pu être chargée",
+      "description": "La panne s’est produite pendant l’affichage, pas dans vos données. Tout le reste du tableau de bord reste accessible depuis l’en-tête ci-dessus."
+    }
+  },
+  "auth": {
+    "meta": {
+      "title": "Connexion | Rustrak"
+    },
+    "form": {
+      "title": "Connexion",
+      "subtitle": "Saisissez vos identifiants pour accéder à la plateforme.",
+      "emailLabel": "Adresse e-mail",
+      "emailPlaceholder": "nom@entreprise.com",
+      "passwordLabel": "Mot de passe",
+      "passwordPlaceholder": "Saisissez votre mot de passe",
+      "hidePassword": "Masquer le mot de passe",
+      "showPassword": "Afficher le mot de passe",
+      "signingIn": "Connexion...",
+      "login": "Se connecter",
+      "continueWithSso": "Continuer avec {provider}",
+      "ssoRedirecting": "Redirection...",
+      "ssoFailure": "L’authentification unique a échoué. Veuillez réessayer.",
+      "or": "ou",
+      "passwordLoginDisabled": "La connexion par mot de passe est désactivée. Utilisez {provider} pour continuer.",
+      "usePassword": "Se connecter avec un mot de passe",
+      "passwordLoginDisallowed": "La connexion par mot de passe est désactivée pour ce compte. Utilisez l’authentification unique.",
+      "invalidCredentials": "E-mail ou mot de passe incorrect",
+      "failureNetwork": "Impossible de joindre le serveur. Vérifiez votre connexion et réessayez.",
+      "failureRateLimited": "Trop de tentatives de connexion. Attendez environ {duration} avant de réessayer.",
+      "failureRateLimitedGeneric": "Trop de tentatives de connexion. Attendez quelques minutes avant de réessayer.",
+      "failureUnexpected": "Une erreur inattendue s’est produite. Veuillez réessayer.",
+      "emailInvalid": "Veuillez saisir une adresse e-mail valide",
+      "passwordRequired": "Le mot de passe est obligatoire",
+      "waitSeconds": "{count, plural, =1 {# seconde} other {# secondes}}",
+      "waitMinutes": "{count, plural, =1 {# minute} other {# minutes}}",
+      "waitHours": "{count, plural, =1 {# heure} other {# heures}}"
+    },
+    "link": {
+      "metaTitle": "Associer votre compte | Rustrak",
+      "title": "Associer votre compte",
+      "description": "Vous avez déjà un compte Rustrak avec {email}. Saisissez son mot de passe une fois pour l'associer à {provider}. Ensuite, {provider} suffira pour vous connecter.",
+      "emailLabel": "Compte",
+      "passwordLabel": "Mot de passe",
+      "passwordPlaceholder": "Votre mot de passe Rustrak",
+      "passwordRequired": "Saisissez votre mot de passe",
+      "submit": "Associer et se connecter",
+      "submitting": "Association...",
+      "invalidPassword": "Ce mot de passe est incorrect",
+      "alreadyLinked": "Ce compte {provider} est déjà associé à un autre compte Rustrak.",
+      "failure": "Impossible d'associer le compte. Réessayez.",
+      "cancel": "Utiliser un autre compte",
+      "expiredTitle": "Rien à associer",
+      "expiredDescription": "Cette demande a expiré ou a déjà été traitée. Reconnectez-vous pour recommencer.",
+      "backToLogin": "Retour à la connexion"
+    },
+    "footer": {
+      "docs": "Documentation"
+    },
+    "panel": {
+      "title": "Surveillance des erreurs auto-hébergée.",
+      "subtitle": "Compatible avec les SDK Sentry. Votre infrastructure, vos données."
+    },
+    "twoFactor": {
+      "title": "Authentification à deux facteurs",
+      "subtitle": "Saisissez le code à six chiffres de votre application d’authentification.",
+      "codeLabel": "Code d’authentification",
+      "codeRequired": "Saisissez le code de votre application.",
+      "invalidCode": "Ce code n’a pas fonctionné. Si plus de cinq minutes se sont écoulées, revenez en arrière et reconnectez-vous.",
+      "recoveryHint": "Appareil perdu ? Saisissez plutôt l’un de vos codes de récupération.",
+      "verify": "Vérifier",
+      "verifying": "Vérification…",
+      "back": "Retour"
+    }
+  },
+  "invite": {
+    "meta": {
+      "title": "Accepter l’invitation | Rustrak"
+    },
+    "form": {
+      "title": "Accepter l’invitation",
+      "subtitle": "Définissez un mot de passe pour terminer la création de votre compte.",
+      "emailLabel": "E-mail",
+      "passwordLabel": "Mot de passe",
+      "passwordPlaceholder": "Choisissez un mot de passe",
+      "confirmLabel": "Confirmer le mot de passe",
+      "confirmPlaceholder": "Ressaisissez votre mot de passe",
+      "creating": "Création du compte...",
+      "accept": "Accepter et continuer",
+      "passwordRequired": "Le mot de passe est obligatoire",
+      "confirmRequired": "Veuillez confirmer votre mot de passe",
+      "passwordsMismatch": "Les mots de passe ne correspondent pas",
+      "createdTitle": "Compte créé",
+      "createdUseSso": "La connexion par mot de passe est désactivée sur cette instance. Connectez-vous avec l’authentification unique, en utilisant l’adresse e-mail à laquelle cette invitation a été envoyée.",
+      "goToLogin": "Aller à la connexion"
+    },
+    "unavailable": {
+      "brandStatement": "Les liens expirent",
+      "brandDescription": "Les invitations sont à usage unique et limitées dans le temps ; un lien cesse de fonctionner une fois accepté ou arrivé à expiration. Rien n’a échoué en chemin.",
+      "headline": "Invitation indisponible",
+      "description": "Ce lien d’invitation est invalide, a expiré ou a déjà été utilisé.",
+      "guidance": "Demandez à un administrateur de vous en envoyer un nouveau. Si vous l’avez déjà accepté, connectez-vous plutôt.",
+      "goToLogin": "Aller à la connexion"
+    }
+  },
+  "projectPages": {
+    "projectTitle": "{project} | Rustrak",
+    "projectsList": {
+      "meta": {
+        "title": "Projets | Rustrak"
+      },
+      "title": "Projets",
+      "subtitle": "Gérez vos projets de suivi d’erreurs",
+      "newProject": "Nouveau projet",
+      "search": "Rechercher des projets",
+      "sort": {
+        "newest": "Plus récents",
+        "recent": "Activité récente",
+        "oldest": "Plus anciens",
+        "name": "Nom"
+      },
+      "layout": {
+        "label": "Affichage",
+        "cards": "Cartes",
+        "list": "Liste"
+      },
+      "filters": {
+        "type": "Type",
+        "status": "Statut",
+        "active": "Actif",
+        "inactive": "Inactif"
+      }
+    },
+    "newProject": {
+      "meta": {
+        "title": "Nouveau projet | Rustrak"
+      },
+      "backToProjects": "Retour aux projets",
+      "title": "Créer un nouveau projet",
+      "subtitle": "Choisissez la plateforme à surveiller. Vous obtiendrez le DSN et un extrait de configuration juste après."
+    },
+    "overview": {
+      "errorVolume": "Erreurs dans le temps",
+      "newIssues": "Nouveaux problèmes",
+      "openIssues": "{count} ouverts",
+      "crashFreeSessions": "Sessions sans plantage",
+      "sessionHealth": "Santé des sessions",
+      "sessionHealthSubtitle": "Sessions sans crash sur la période",
+      "latency": "Latence",
+      "latencySubtitle": "Transactions les plus lentes par p95, tout historique confondu",
+      "noIssuesYet": "Aucun problème pour le moment",
+      "allEnvironments": "Tous les environnements",
+      "compare": "Comparer",
+      "storedEvents": "{count} événements stockés",
+      "kpisFailed": "Impossible de charger les chiffres clés",
+      "errors": "Erreurs",
+      "crashes": "Sessions plantées",
+      "sessionsCount": "{count} sessions",
+      "noSessions": "Pas encore de sessions",
+      "noSessionsHint": "La santé des releases apparaît dès que votre SDK envoie des sessions (auto session tracking).",
+      "crashFreeUsers": "Utilisateurs sans crash",
+      "activeReleases": "{count, plural, =1 {# release} other {# releases}}",
+      "eventsInWindow": "{count} événements sur la période",
+      "thisPeriod": "Cette période",
+      "previousPeriod": "Période précédente",
+      "levelError": "Erreur",
+      "levelWarning": "Avertissement",
+      "levelInfo": "Info",
+      "issues": "Issues ouvertes",
+      "issuesDescription": "À regarder en premier, depuis le début",
+      "issuesRecent": "Récentes",
+      "issuesNew": "Nouvelles",
+      "issuesFrequent": "Plus d’événements",
+      "viewAllIssues": "Voir toutes les issues",
+      "issueTrend": "Événements dans le temps",
+      "sessions": "Sessions",
+      "errored": "En erreur",
+      "crashed": "Plantées",
+      "allReleases": "Toutes les releases",
+      "noEnvironments": "Pas encore d’environnements",
+      "noReleases": "Pas encore de releases",
+      "periods": {
+        "1h": "Dernière heure",
+        "6h": "6 dernières heures",
+        "24h": "Dernières 24 heures",
+        "7d": "7 derniers jours",
+        "14d": "14 derniers jours",
+        "30d": "30 derniers jours",
+        "90d": "90 derniers jours",
+        "all": "Tout l’historique",
+        "allShort": "Tout"
+      },
+      "environment": "Environnement",
+      "release": "Release"
+    },
+    "issues": {
+      "title": "Problèmes",
+      "subtitle": "Erreurs de {project}, regroupées par cause"
+    },
+    "logs": {
+      "meta": {
+        "title": "Logs | {project} | Rustrak"
+      },
+      "title": "Logs",
+      "emptyTitle": "Aucun journal pour le moment",
+      "emptyDescription": "Envoyez des journaux structurés depuis votre SDK (ex. <code>Sentry.logger.info(...)</code>) pour commencer à les collecter ici."
+    },
+    "metrics": {
+      "meta": {
+        "title": "Métriques | {project} | Rustrak"
+      },
+      "title": "Métriques",
+      "emptyTitle": "Aucune métrique pour l’instant",
+      "emptyDescription": "Envoyez des compteurs, jauges et distributions depuis votre SDK (par ex. <code>Sentry.metrics.count(\"jobs.processed\", 1)</code>) pour les voir ici."
+    },
+    "performance": {
+      "meta": {
+        "title": "Performance | {project} | Rustrak"
+      },
+      "title": "Performance"
+    },
+    "transaction": {
+      "meta": {
+        "title": "{name} | Performance | Rustrak",
+        "fallbackTitle": "Transaction | Rustrak"
+      }
+    },
+    "summary": {
+      "meta": {
+        "title": "{name} | Performance | Rustrak",
+        "fallbackName": "Transaction"
+      }
+    },
+    "releases": {
+      "meta": {
+        "title": "Versions | {project} | Rustrak"
+      },
+      "title": "Versions"
+    },
+    "releaseDetail": {
+      "meta": {
+        "title": "{release} | {project} | Rustrak"
+      }
+    },
+    "agents": {
+      "meta": {
+        "title": "Agents | {project} | Rustrak"
+      },
+      "title": "Agents",
+      "loadFailed": "Impossible de charger l’activité des agents",
+      "emptyTitle": "Aucune activité d’agent pour le moment",
+      "emptyDescription": "Instrumentez votre agent IA avec un SDK Sentry utilisant les conventions sémantiques OpenTelemetry GenAI pour commencer à capturer les exécutions d’agents."
+    },
+    "trace": {
+      "meta": {
+        "title": "{traceId} | Agents | Rustrak"
+      },
+      "loadFailed": "Impossible de charger la trace",
+      "unnamed": "(agent sans nom)",
+      "spans": "Spans",
+      "selectSpan": "Sélectionnez un span pour voir son prompt, sa réponse et ses attributs.",
+      "spanUnavailable": "Ce span n’est plus disponible."
+    },
+    "event": {
+      "meta": {
+        "noEvents": "Aucun événement | {issue} | Rustrak"
+      },
+      "lastSeen": "Dernière apparition",
+      "firstSeen": "Première apparition",
+      "inRelease": "dans la version <rel>{release}</rel>",
+      "events": "Événements",
+      "users": "Utilisateurs",
+      "eventsTotal": "Événements (total)",
+      "noEventData": "Aucune donnée d’événement",
+      "tags": "Tags",
+      "noTags": "Aucun tag",
+      "inThisIssue": "dans ce problème",
+      "idLabel": "ID :",
+      "jumpTo": "Aller à :",
+      "details": "Détails",
+      "sectionHighlights": "Points saillants",
+      "sectionStackTrace": "Pile d’appels",
+      "sectionBreadcrumbs": "Breadcrumbs",
+      "sectionContext": "Contexte",
+      "sectionDetails": "Détails de l’événement",
+      "sectionRawJson": "JSON brut",
+      "sectionTags": "Tags",
+      "formatPlainText": "Texte brut",
+      "formatJson": "JSON",
+      "noEventsYet": "Aucun événement pour le moment",
+      "noEventsDescription": "Ce problème a été créé mais aucun événement n’a encore été enregistré. Les événements apparaîtront ici dès que votre application en enverra.",
+      "sectionFeedback": "Retour",
+      "sectionUserFeedback": "Retours utilisateurs",
+      "feedback": {
+        "from": "De",
+        "anonymous": "Anonyme",
+        "email": "E-mail",
+        "page": "Page",
+        "viewError": "Voir l'erreur concernée",
+        "errorNotFound": "Cet événement d'erreur n'est pas encore arrivé ou a été supprimé.",
+        "showOlder": "Afficher les plus anciens ({count})",
+        "showOlderFailed": "Impossible de charger les retours plus anciens."
+      },
+      "sectionAttachments": "Pièces jointes",
+      "attachmentDownload": "Télécharger",
+      "attachmentsFailed": "Impossible de charger les pièces jointes",
+      "userFeedbackFailed": "Impossible de charger les retours des utilisateurs"
+    },
+    "feedback": {
+      "title": "Retours utilisateurs",
+      "subtitle": "Ce que les utilisateurs de {project} vous ont dit",
+      "mailbox": {
+        "inbox": "Boîte de réception",
+        "resolved": "Résolus",
+        "spam": "Spam"
+      },
+      "empty": {
+        "title": "Aucun retour ici",
+        "description": "Les retours envoyés avec le widget de retour du SDK ou captureFeedback apparaissent ici"
+      },
+      "anonymous": "Anonyme",
+      "count": "{count, plural, one {# retour} other {# retours}}",
+      "pageOf": "Page {page} sur {total}",
+      "previousPage": "Page précédente",
+      "nextPage": "Page suivante",
+      "attachments": "{count, plural, one {# pièce jointe} other {# pièces jointes}}",
+      "linkedError": "Erreur liée",
+      "noLinkedError": "Envoyé sans erreur",
+      "viewError": "Voir l'erreur concernée",
+      "page": "Page",
+      "received": "Reçu",
+      "openIssue": "Ouvrir comme ticket",
+      "back": "Retour à la liste"
+    },
+    "spanCount": "{count, plural, =1 {# span} other {# spans}}",
+    "metricDetail": {
+      "meta": {
+        "title": "{name} | Métriques | Rustrak"
+      }
+    }
+  },
+  "settings": {
+    "nav": {
+      "groupProject": "Projet",
+      "groupSdkSetup": "Configuration du SDK",
+      "general": "Général",
+      "alerts": "Alertes",
+      "members": "Membres",
+      "clientKeys": "SDK",
+      "apiTokens": "Jetons API",
+      "integrations": "Intégrations",
+      "mcp": "Assistants IA",
+      "team": "Membres",
+      "storage": "Stockage",
+      "account": "Compte",
+      "appearance": "Apparence",
+      "about": "À propos",
+      "openProjectSettingsMenu": "Ouvrir le menu des paramètres du projet",
+      "projectSettingsTitle": "Paramètres du projet",
+      "openSettingsMenu": "Ouvrir le menu des paramètres",
+      "settingsTitle": "Paramètres",
+      "github": "Dépôt",
+      "products": "Produits",
+      "groupAccount": "Compte",
+      "profile": "Profil",
+      "preferences": "Préférences",
+      "instance": "Instance",
+      "data": "Données",
+      "roles": "Rôles",
+      "plugins": "Plugins",
+      "groupAccess": "Accès",
+      "groupConnections": "Connexions",
+      "groupSystem": "Système",
+      "beta": "Beta"
+    },
+    "loadProjectFailed": "Impossible de charger le projet",
+    "loadProjectsFailed": "Impossible de charger les projets",
+    "notAuthorized": "Non autorisé",
+    "general": {
+      "meta": {
+        "title": "Paramètres généraux | Rustrak"
+      },
+      "title": "Paramètres généraux",
+      "subtitle": "Configurez votre projet et consultez les détails d’intégration."
+    },
+    "clientKeys": {
+      "meta": {
+        "title": "Clés client | Rustrak"
+      },
+      "title": "SDK",
+      "subtitle": "Connectez une application à ce projet."
+    },
+    "alerts": {
+      "meta": {
+        "title": "Paramètres d’alerte | Rustrak"
+      },
+      "loadFailed": "Impossible de charger les paramètres d’alerte"
+    },
+    "members": {
+      "meta": {
+        "title": "Membres du projet | Rustrak"
+      }
+    },
+    "tokens": {
+      "meta": {
+        "title": "Jetons API | Rustrak"
+      },
+      "title": "Jetons API",
+      "subtitle": "Gérez vos jetons API pour un accès programmatique",
+      "apiReference": "Référence API",
+      "apiReferenceDescription": "Documentation complète de tous les endpoints, de l’authentification et des exemples de requêtes"
+    },
+    "team": {
+      "meta": {
+        "title": "Équipe | Rustrak"
+      },
+      "title": "Membres",
+      "subtitle": "Gérez les membres de votre équipe et les invitations",
+      "notAuthorizedDescription": "Votre accès n’inclut pas l’équipe. Contactez un propriétaire pour le demander."
+    },
+    "integrations": {
+      "meta": {
+        "title": "Intégrations | Rustrak"
+      },
+      "title": "Intégrations",
+      "subtitle": "Connectez Rustrak à vos outils et services pour automatiser vos flux de travail et garder le contrôle des erreurs.",
+      "backToAlerts": "Retour aux alertes",
+      "backToProjects": "Retour aux projets",
+      "loadFailed": "Impossible de charger les intégrations",
+      "githubLoadFailed": "Impossible de charger la connexion GitHub"
+    },
+    "mcp": {
+      "meta": {
+        "title": "Assistants IA | Rustrak"
+      },
+      "title": "Assistants IA",
+      "subtitle": "Laissez Claude, ChatGPT ou Cursor lire et trier vos erreurs.",
+      "copy": "Copier",
+      "copied": "Copié",
+      "copyLabel": "Copier {label}",
+      "server": {
+        "title": "Serveur MCP",
+        "description": "Répond aux assistants IA sur le point de terminaison ci-dessous. Désactivé par défaut ; le désactiver coupe tous les assistants d'un coup.",
+        "adminOnly": "Votre accès ne permet pas d’activer ou de désactiver le serveur MCP.",
+        "on": "Actif",
+        "off": "Inactif",
+        "toggleLabel": "Activer ou désactiver le serveur MCP",
+        "endpoint": "URL du point de terminaison",
+        "offNotice": "Le serveur MCP est désactivé : aucun assistant ne peut se connecter tant qu'un administrateur ne l'active pas.",
+        "updateFailed": "Impossible de mettre à jour le serveur MCP"
+      },
+      "oauth": {
+        "title": "Se connecter avec votre compte",
+        "recommended": "Recommandé",
+        "description": "L'assistant ouvre Rustrak, vous vous connectez et l'approuvez. Aucun jeton à copier ni à renouveler.",
+        "clients": "Fonctionne avec claude.ai, ChatGPT, Claude Code, Cursor et VS Code.",
+        "step1": "Copiez l'URL du point de terminaison ci-dessus.",
+        "step2": "Ajoutez-la à votre assistant comme serveur MCP ou connecteur personnalisé.",
+        "step3": "Connectez-vous à Rustrak quand il le demande et approuvez l'accès.",
+        "note": "Il agit avec vos droits. Vous pouvez le déconnecter à tout moment dans Assistants connectés.",
+        "needsPublicUrl": "La connexion est désactivée : définissez DASHBOARD_URL ou PUBLIC_URL sur le serveur avec l'adresse par laquelle les assistants le joignent (p. ex. https://rustrak.example.com) et redémarrez-le. En attendant, utilisez un jeton d'API."
+      },
+      "token": {
+        "title": "Jeton d'API",
+        "description": "Placez un jeton dans la configuration du client. Pour les clients qui ne peuvent pas se connecter, les scripts et la CI.",
+        "clients": "Fonctionne avec tout client MCP capable d'envoyer un en-tête HTTP.",
+        "step1": "Créez un jeton dans",
+        "createToken": "Jetons d'API",
+        "step2": "Ajoutez la configuration ci-dessous à votre client.",
+        "step3": "Remplacez YOUR_TOKEN par le jeton créé (VS Code vous le demande et le garde chiffré).",
+        "note": "Il agit avec les droits du propriétaire du jeton. Révoquer le jeton le coupe."
+      },
+      "clients": {
+        "web": "claude.ai / ChatGPT",
+        "claudeCode": "Claude Code",
+        "json": "Cursor / autres",
+        "webSteps": "Dans claude.ai, ouvrez Settings → Connectors → Add custom connector ; dans ChatGPT, ajoutez un connecteur personnalisé. Collez l'URL du point de terminaison et enregistrez : vous êtes renvoyé ici pour vous connecter et approuver.",
+        "vscode": "VS Code"
+      },
+      "connected": {
+        "title": "Assistants connectés",
+        "description": "Les assistants que vous avez approuvés en vous connectant. En déconnecter un coupe son accès immédiatement.",
+        "empty": "Aucun assistant n'est encore connecté à votre compte.",
+        "columns": {
+          "name": "Assistant",
+          "client": "Publié par",
+          "since": "Connecté"
+        },
+        "revoke": "Déconnecter",
+        "revokeLabel": "Déconnecter {name}",
+        "revokeFailed": "Impossible de déconnecter l'assistant",
+        "revoked": "{name} déconnecté",
+        "loadFailed": "Impossible de charger vos assistants connectés"
+      },
+      "page": {
+        "offTitle": "Le serveur MCP est désactivé",
+        "offAdmin": "Activez-le pour connecter un assistant.",
+        "offMember": "Demandez à un administrateur de l’activer.",
+        "enable": "Activer",
+        "connect": "Connecter un assistant",
+        "webHint": "Ajoutez un connecteur personnalisé et collez l’URL ci-dessus. Vous vous connectez à Rustrak et approuvez.",
+        "tokenHint": "Ce serveur n’a ni DASHBOARD_URL ni PUBLIC_URL : les assistants se connectent avec un jeton d’API.",
+        "help": "Comment ça marche",
+        "helpTitle": "Deux façons de se connecter",
+        "helpIntro": "Les deux fonctionnent en même temps : utilisez celle que votre assistant prend en charge.",
+        "oauthName": "Connexion",
+        "tokenName": "Jeton d’API",
+        "oauth1": "claude.ai, ChatGPT, Claude Code, Cursor, VS Code",
+        "oauth2": "Vous vous connectez à Rustrak et approuvez",
+        "oauth3": "Rien à copier ni à renouveler",
+        "token1": "Scripts, CI, clients sans connexion",
+        "token2": "Vous collez un jeton dans le client",
+        "token3": "Révoquer le jeton le déconnecte",
+        "publicUrl": "La connexion nécessite DASHBOARD_URL ou PUBLIC_URL : l’adresse de ce serveur.",
+        "tokenSetup": "Configurer avec un jeton"
+      }
+    },
+    "storage": {
+      "meta": {
+        "title": "Stockage | Rustrak"
+      },
+      "title": "Stockage",
+      "subtitle": "Ce que Rustrak conserve et pendant combien de temps",
+      "notAuthorizedDescription": "Votre accès n’inclut pas le stockage. Contactez un propriétaire pour le demander.",
+      "loadFailed": "Impossible de lire le stockage"
+    },
+    "account": {
+      "meta": {
+        "title": "Compte | Rustrak"
+      },
+      "title": "Compte",
+      "subtitle": "Gérez les informations de votre compte",
+      "profile": "Profil",
+      "profileDescription": "Les informations de votre compte",
+      "email": "E-mail",
+      "role": "Rôle",
+      "administrator": "Administrateur",
+      "regional": "Langue et région",
+      "regionalDescription": "Comment Rustrak se lit pour vous, enregistré sur votre compte",
+      "password": {
+        "title": "Mot de passe",
+        "current": "Mot de passe actuel",
+        "new": "Nouveau mot de passe",
+        "confirm": "Confirmez le nouveau mot de passe",
+        "currentRequired": "Saisissez votre mot de passe actuel.",
+        "newRequired": "Saisissez un nouveau mot de passe.",
+        "mismatch": "Les mots de passe ne correspondent pas.",
+        "submit": "Modifier le mot de passe",
+        "submitting": "Modification…",
+        "changed": "Mot de passe modifié",
+        "change": "Modifier le mot de passe",
+        "dialogDescription": "Saisissez votre mot de passe actuel, puis le nouveau deux fois.",
+        "cancel": "Annuler",
+        "incorrect": "Le mot de passe actuel est incorrect."
+      },
+      "twoFactor": {
+        "title": "Authentification à deux facteurs",
+        "description": "Désactivée. Demande un code d’une application d’authentification à la connexion.",
+        "since": "Activée depuis le {date} · {count, plural, =1 {# code de récupération restant} other {# codes de récupération restants}}",
+        "enable": "Activer la double authentification",
+        "passwordDescription": "Confirmez votre mot de passe pour continuer.",
+        "continue": "Continuer",
+        "scanTitle": "Scannez le code QR",
+        "scanDescription": "Scannez-le avec une application d’authentification (1Password, Google Authenticator, Authy…), puis saisissez le code affiché.",
+        "qrLabel": "Code QR pour votre application d’authentification",
+        "manualEntry": "Impossible de scanner ? Saisissez cette clé :",
+        "copySecret": "Copier la clé",
+        "copied": "Copié",
+        "codeLabel": "Code de l’application",
+        "codeInvalid": "Saisissez les six chiffres de votre application.",
+        "codeIncorrect": "Ce code est incorrect. Essayez le code actuel.",
+        "verify": "Vérifier et activer",
+        "enabled": "L’authentification à deux facteurs est activée",
+        "recoveryCodesTitle": "Enregistrez vos codes de récupération",
+        "recoveryCodesDescription": "Chaque code vous connecte une fois si vous perdez votre appareil. Conservez-les en lieu sûr : ils ne seront plus affichés.",
+        "copy": "Copier",
+        "download": "Télécharger",
+        "done": "Terminé",
+        "regenerate": "Codes de récupération",
+        "regenerateDescription": "Vos codes de récupération actuels cesseront de fonctionner. Confirmez votre mot de passe pour continuer.",
+        "disable": "Désactiver",
+        "disableDescription": "Votre mot de passe suffira de nouveau pour vous connecter. Confirmez votre mot de passe pour continuer.",
+        "disabled": "L’authentification à deux facteurs est désactivée",
+        "loadFailed": "Impossible de charger l’état de la double authentification.",
+        "disableTitle": "Désactiver l’authentification à deux facteurs ?"
+      }
+    },
+    "appearance": {
+      "meta": {
+        "title": "Apparence | Rustrak"
+      },
+      "title": "Apparence",
+      "subtitle": "Personnalisez l’apparence de Rustrak sur votre appareil",
+      "theme": "Thème",
+      "themeDescription": "Choisissez votre thème de couleurs préféré"
+    },
+    "about": {
+      "meta": {
+        "title": "À propos | Rustrak"
+      },
+      "title": "À propos",
+      "subtitle": "Informations sur votre installation Rustrak",
+      "cardDescription": "Système de suivi d’erreurs léger",
+      "webviewVersion": "Version de WebView",
+      "serverVersion": "Version du serveur",
+      "notReported": "Non communiquée",
+      "couldNotRead": "Illisible",
+      "environment": "Environnement",
+      "serverVersionUnknown": "La version du serveur reste inconnue tant qu’il ne répond pas ; rien n’est affiché à sa place.",
+      "links": "Liens",
+      "githubRepository": "Dépôt GitHub",
+      "reportAnIssue": "Signaler un problème",
+      "sentryDocs": "Documentation des SDK Sentry"
+    },
+    "products": {
+      "title": "Produits",
+      "subtitle": "Ce que ce projet conserve, et l’ordre de sa barre latérale.",
+      "note": "Désactiver un produit le retire de la barre latérale et cesse de stocker ses données à leur arrivée : le SDK continue de les envoyer et Rustrak les ignore. Ce qui est déjà stocké est conservé et réapparaît si vous le réactivez.",
+      "alwaysOn": "Toujours actif",
+      "saved": "Enregistré",
+      "saveFailed": "Impossible d’enregistrer les produits",
+      "drag": "Glisser pour réordonner {name}",
+      "moveUp": "Monter {name}",
+      "moveDown": "Descendre {name}",
+      "items": {
+        "issues": "Erreurs et exceptions, regroupées en problèmes.",
+        "feedback": "Ce que les utilisateurs envoient via le widget de feedback.",
+        "releases": "Santé des versions, à partir des sessions.",
+        "performance": "Transactions et spans.",
+        "logs": "Logs structurés du SDK.",
+        "metrics": "Compteurs, jauges et distributions envoyés par le SDK.",
+        "crons": "Check-ins des tâches planifiées.",
+        "agents": "Traces d’agents IA : les spans gen_ai des données de performance."
+      }
+    },
+    "profile": {
+      "title": "Profil",
+      "subtitle": "Qui vous êtes sur cette instance, et comment vous vous connectez."
+    },
+    "preferences": {
+      "title": "Préférences",
+      "subtitle": "Comment Rustrak s’affiche pour vous : langue, fuseau horaire et thème.",
+      "display": "Affichage",
+      "theme": "Thème",
+      "themeDescription": "Clair, sombre, ou celui de votre système."
+    },
+    "instance": {
+      "title": "Instance",
+      "subtitle": "Ce que fait tourner ce Rustrak, et les limites qu’il applique.",
+      "version": "Version",
+      "limits": "Limites d’ingestion",
+      "limitsDescription": "Les limites du serveur par projet. Un projet ne peut en fixer que de plus basses, dans ses réglages Données.",
+      "unlimited": "Aucune limite"
+    },
+    "data": {
+      "title": "Données",
+      "subtitle": "Ce que ce projet conserve, et combien il en accepte."
+    },
+    "projectNotAuthorizedDescription": "Votre accès n’inclut pas cette section du projet. Contactez un propriétaire pour le demander.",
+    "workspaceNotAuthorizedDescription": "Votre accès n’inclut pas cette section. Contactez un propriétaire pour le demander.",
+    "plugins": {
+      "meta": {
+        "title": "Plugins | Rustrak"
+      },
+      "title": "Plugins",
+      "subtitle": "Faites de Rustrak votre outil. Installez ce qu'il vous faut en un clic.",
+      "install": "Installer depuis un fichier",
+      "installing": "Installation…",
+      "installed": "{name} {version} installé",
+      "installFailed": "Le plugin n’a pas pu être installé",
+      "configureFailed": "Le plugin n’a pas pu être mis à jour",
+      "empty": "Aucun plugin installé",
+      "emptyHint": "Installez-en un depuis un fichier .rtp pour ajouter des pages, des widgets et des fonctions à Rustrak.",
+      "active": "Actif",
+      "inactive": "Inactif",
+      "versionBy": "{version} · par {author}",
+      "failed": "Le plugin {plugin} n’a pas pu afficher cette partie.",
+      "pageMissing": "Cette page du plugin n’existe pas",
+      "listFailed": "Impossible de charger les plugins",
+      "pageMissingHint": "Le plugin n’est pas installé, pas actif dans ce projet, ou n’a pas de page ici.",
+      "detail": {
+        "projects": "Projets",
+        "projectsHint": "Activez-le dans chaque projet, puis ouvrez-en un pour le configurer : son installation et ses propres valeurs.",
+        "allProjects": "Tous les projets",
+        "allProjectsHint": "Tous les projets, y compris ceux créés plus tard.",
+        "runIn": "Exécuter dans {project}",
+        "configuration": "Configuration",
+        "nothingToConfigure": "Ce plugin n’a rien à configurer",
+        "access": "Accès",
+        "accessHint": "Ce que le plugin peut faire sur ce serveur.",
+        "database": "Sa propre base de données",
+        "permissions": "Permissions ajoutées",
+        "network": "Appelle",
+        "networkSetting": "les hôtes de {setting}",
+        "none": "Aucune",
+        "yes": "Oui",
+        "about": "À propos",
+        "danger": "Zone de danger",
+        "uninstall": "Désinstaller",
+        "uninstallPurge": "Désinstaller et supprimer les données",
+        "uninstallHint": "Le retirer conserve ses données pour une réinstallation, sauf si vous les supprimez aussi.",
+        "uninstallTitle": "Désinstaller {name} ?",
+        "keepConfirm": "Ses pages et routes s’arrêtent aussitôt. Ses données sont conservées et reviennent à la réinstallation.",
+        "purgeConfirm": "Ses pages, routes et toutes ses données sont supprimées. C’est irréversible.",
+        "cancel": "Annuler",
+        "uninstalled": "{name} désinstallé",
+        "uninstallFailed": "Le plugin n’a pas pu être désinstallé",
+        "runs": "Actif",
+        "off": "Désactivé",
+        "defaults": "Valeurs par défaut",
+        "defaultsHint": "Pour toute l'instance. Les réglages de chaque projet, ci-dessus, sont prioritaires.",
+        "project": "Projet",
+        "status": "Statut",
+        "active": "Actif",
+        "details": "Détails",
+        "version": "Version",
+        "author": "Auteur",
+        "source": "Origine",
+        "verified": "Vérifié",
+        "unverified": "Non vérifié",
+        "runsIn": "Actif dans",
+        "everyProject": "Tous les projets",
+        "someProjects": "{count} projets sur {total}",
+        "pages": "Pages",
+        "widgets": "Widgets",
+        "repository": "Dépôt",
+        "openSetup": "Installation et réglages"
+      },
+      "form": {
+        "save": "Enregistrer",
+        "saved": "Réglages enregistrés",
+        "saveFailed": "Les réglages n’ont pas pu être enregistrés",
+        "secretSet": "Défini. Tapez pour le remplacer",
+        "secretNotSet": "Non défini",
+        "missing": "Définissez {fields} pour que le plugin puisse fonctionner.",
+        "reset": "Réinitialiser",
+        "loadFailed": "Impossible de lire les réglages du plugin"
+      },
+      "verified": "✓ Vérifié par le registre",
+      "notVerified": "Non vérifié : importé à la main",
+      "registryUnavailable": "Le registre de plugins n’est pas disponible",
+      "update": "{from} → {to}",
+      "updateButton": "Mettre à jour",
+      "installButton": "Installer",
+      "setup": {
+        "title": "{plugin} dans {project}",
+        "where": "Dans ce projet",
+        "runs": "Actif ici",
+        "runsHint": "Ses pages, widgets et routes n'existent que dans les projets où il est actif.",
+        "everywhere": "Actif dans tous les projets : modifiez-le dans les réglages du plugin.",
+        "install": "Installation",
+        "installHint": "Ce dont ce projet a besoin pour que le plugin fonctionne.",
+        "settings": "Réglages du projet",
+        "settingsHint": "Les valeurs propres à ce projet : elles priment sur celles de l'instance.",
+        "offHint": "Activez-le dans ce projet pour le configurer."
+      },
+      "registryLoadFailed": "Impossible de lire le registre des plugins",
+      "search": "Rechercher des plugins",
+      "noMatch": "Aucun plugin ne correspond",
+      "notInstalled": "Non installé",
+      "updateAvailable": "Mise à jour disponible",
+      "readmeFailed": "Impossible de lire le README de ce plugin",
+      "openSettings": "Paramètres",
+      "filter": {
+        "label": "Afficher",
+        "all": "Tous",
+        "installed": "Installés",
+        "available": "Disponibles",
+        "updates": "Mises à jour"
+      },
+      "local": {
+        "title": "Installer un plugin depuis un fichier ?",
+        "description": "Un plugin installé depuis un fichier n'est pas vérifié : Rustrak ne peut pas savoir qui l'a créé ni s'il a été modifié. Son code serveur s'exécute isolé, mais n'installez que des plugins de confiance.",
+        "confirm": "Choisir un fichier"
+      }
+    }
+  },
+  "github": {
+    "section": {
+      "title": "Développement",
+      "description": "Dépôts, commits et outils de suivi, reliés à vos erreurs."
+    },
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "connection": {
+      "description": "Tickets, commits et propriétaires du code de vos dépôts",
+      "intro": "Rustrak crée une GitHub App privée pour ce serveur. GitHub vous demande de la confirmer, puis vous choisissez les dépôts qu'elle peut voir.",
+      "organizationLabel": "Où sont vos dépôts ? Laissez vide pour votre compte personnel, ou saisissez le nom de l'organisation. GitHub ne permet d'installer l'app que là.",
+      "organizationPlaceholder": "Organisation (facultatif)",
+      "connect": "Connecter GitHub",
+      "connectFailed": "Impossible de démarrer la configuration GitHub",
+      "app": "Application",
+      "accounts": "Installée sur",
+      "suspended": "suspendue",
+      "install": "Choisir les dépôts",
+      "webhooks": "Webhooks",
+      "lastWebhook": "Dernier reçu {when}",
+      "noWebhook": "Aucun reçu pour l'instant",
+      "unreachable": "GitHub ne peut pas joindre {url} : les fermetures, commentaires et commits n'arriveront pas. Configurez PUBLIC_URL avec une adresse joignable par GitHub.",
+      "disconnect": "Déconnecter GitHub",
+      "disconnectTitle": "Déconnecter GitHub ?",
+      "disconnectDescription": "Rustrak oublie l'application et le dépôt de chaque projet. Les tickets liés gardent leurs liens. Supprimez aussi l'application sur GitHub si vous n'en avez plus besoin.",
+      "disconnectFailed": "Impossible de déconnecter GitHub",
+      "notInstalled": "Non installé"
+    },
+    "repository": {
+      "metaTitle": "GitHub",
+      "subtitle": "Liez ce projet à un dépôt pour ouvrir son code depuis la stack trace, trouver le commit fautif et garder les tickets synchronisés.",
+      "unavailable": "GitHub n'est pas disponible pour ce projet",
+      "goToIntegrations": "Ouvrir les intégrations",
+      "section": "Dépôt",
+      "repository": "Dépôt",
+      "repositoryDescription": "Où se trouve le code de ce projet.",
+      "noRepositories": "Aucun dépôt partagé avec l'application",
+      "choose": "Choisissez un dépôt",
+      "openOnGitHub": "Ouvrir sur GitHub · {branch}",
+      "stackTraces": "Stack traces",
+      "mappings": "Correspondance des chemins",
+      "mappingsDescription": "Transforme un chemin de la stack trace en fichier du dépôt, par ex. /app/ → src/. Sans correspondance, Rustrak devine à partir du chemin.",
+      "stackRoot": "Chemin dans la stack trace",
+      "sourceRoot": "Chemin dans le dépôt",
+      "addMapping": "Ajouter",
+      "removeMapping": "Supprimer",
+      "issues": "Tickets",
+      "autoCreate": "Ouvrir des tickets GitHub automatiquement",
+      "autoCreateDescription": "Une nouvelle erreur ouvre un ticket GitHub, une fois par problème, si elle passe les filtres ci-dessous.",
+      "fixes": "Résoudre depuis les commits",
+      "fixesDescription": "Un commit sur la branche par défaut qui contient ceci résout le ticket.",
+      "codeowners": "Propriétaires du code",
+      "codeownersDescription": "Lus depuis le fichier CODEOWNERS du dépôt et affichés sur chaque ticket.",
+      "codeownersSync": "Synchroniser",
+      "codeownersStatus": "{count, plural, one {# règle} other {# règles}} · {when}",
+      "codeownersNever": "Pas encore synchronisé",
+      "codeownersFailed": "Impossible de synchroniser CODEOWNERS",
+      "danger": "Zone de danger",
+      "disconnect": "Déconnecter le dépôt",
+      "disconnectDescription": "Arrête de lier les tickets de ce projet à GitHub. Les liens existants restent.",
+      "saveFailed": "Impossible d'enregistrer le dépôt",
+      "autoCreateFilters": "Quelles erreurs",
+      "autoCreateFiltersDescription": "Sans filtres, chaque nouveau problème en ouvre un. « Événements minimum » attend que le problème se soit produit autant de fois."
+    },
+    "issue": {
+      "menu": "Actions GitHub",
+      "open": "Ouvert",
+      "closed": "Fermé",
+      "create": "Créer un ticket GitHub",
+      "link": "Lier un ticket existant…",
+      "unlink": "Délier #{number}",
+      "createFailed": "Impossible de créer le ticket GitHub",
+      "linkFailed": "Impossible de lier le ticket GitHub",
+      "unlinkFailed": "Impossible de délier le ticket GitHub",
+      "linkTitle": "Lier un ticket GitHub",
+      "linkDescription": "Collez l'URL d'un ticket GitHub, ou son numéro précédé de # (par exemple #42) s'il est dans le dépôt de ce projet.",
+      "linkSubmit": "Lier",
+      "createTitle": "Créer une issue GitHub",
+      "createDescription": "Part du dernier événement et des modèles GitHub. Modifiez ce que vous voulez avant de la créer.",
+      "titleField": "Titre",
+      "bodyField": "Description",
+      "labelsField": "Labels, séparés par des virgules",
+      "createSubmit": "Créer l'issue",
+      "assigneeField": "Assigné (nom d’utilisateur GitHub)"
+    },
+    "code": {
+      "connect": "Connecter ce projet à GitHub",
+      "title": "Code",
+      "suspect": "Commits suspects",
+      "owners": "Propriétaires"
+    },
+    "account": {
+      "title": "Nom d'utilisateur GitHub",
+      "description": "Vous assigner un ticket dans Rustrak vous assigne ses tickets GitHub liés, et inversement.",
+      "saved": "Nom d'utilisateur GitHub enregistré",
+      "saveFailed": "Impossible d'enregistrer votre nom d'utilisateur GitHub"
+    },
+    "setup": {
+      "title": "Configurer GitHub",
+      "createTitle": "Créer la GitHub App",
+      "createDescription": "GitHub vous montre l’app avant de la créer, et elle reste privée à votre compte ou organisation.",
+      "created": "Créée sous {slug}",
+      "organization": "Organisation",
+      "organizationHint": "Laissez vide pour votre compte personnel. L’app ne peut être installée que là où elle est créée.",
+      "installTitle": "Choisir les dépôts",
+      "installDescription": "Installez l’app et choisissez les dépôts que Rustrak peut lire.",
+      "linkTitle": "Lier chaque projet à son dépôt",
+      "linkDescription": "Dans les paramètres de chaque projet, sous GitHub.",
+      "featuresTitle": "Ce que ça apporte",
+      "active": "Active",
+      "you": "Vous",
+      "features": {
+        "code": "Code dans les stack traces",
+        "codeDescription": "Ouvrez la ligne en échec, au commit qui l’a exécutée.",
+        "commits": "Commits suspects",
+        "commitsDescription": "Le commit qui l’a le plus probablement cassé, sur l’issue.",
+        "issues": "Issues GitHub",
+        "issuesDescription": "Ouvrez ou liez des issues, et résolvez les erreurs depuis les commits.",
+        "owners": "Code owners",
+        "ownersDescription": "Qui possède le code en échec, d’après CODEOWNERS."
+      }
+    },
+    "template": {
+      "section": "Modèle d'issue GitHub",
+      "instanceDescription": "Ce par quoi commence chaque issue GitHub ouverte par Rustrak, dans tous les projets. Un projet peut ajouter le sien par-dessus.",
+      "projectDescription": "S'ajoute au modèle de l'instance : ces labels rejoignent les siens, et un préfixe ou un pied défini ici remplace le sien.",
+      "labels": "Labels",
+      "labelsDescription": "Séparés par des virgules. GitHub crée ceux qui n'existent pas encore.",
+      "titlePrefix": "Préfixe du titre",
+      "titlePrefixDescription": "Placé avant le titre de l'issue.",
+      "bodyFooter": "Pied de la description",
+      "bodyFooterDescription": "Markdown ajouté à la fin de la description, par exemple les personnes à mentionner.",
+      "saveFailed": "Impossible d'enregistrer le modèle"
+    }
+  },
+  "conditions": {
+    "minLevel": "Niveau",
+    "anyLevel": "Tous niveaux",
+    "levelOrAbove": "{level} ou plus",
+    "minEvents": "Événements minimum",
+    "environments": "Environnements",
+    "description": "Séparés par des virgules. Vide signifie tous."
+  },
+  "crons": {
+    "meta": {
+      "listTitle": "Crons | {project} | Rustrak",
+      "newTitle": "Nouveau moniteur | {project} | Rustrak",
+      "editTitle": "Modifier {monitor} | Crons | Rustrak",
+      "detailTitle": "{monitor} | Crons | Rustrak"
+    },
+    "title": "Crons",
+    "newMonitor": "Nouveau moniteur",
+    "loadMonitorFailed": "Impossible de charger ce moniteur",
+    "never": "Jamais",
+    "columns": {
+      "monitor": "Moniteur",
+      "schedule": "Planification",
+      "lastCheckIn": "Dernier check-in",
+      "nextCheckIn": "Prochain attendu"
+    },
+    "health": {
+      "failing": "En échec",
+      "ok": "Sain",
+      "waiting": "En attente du premier check-in",
+      "muted": "En sourdine"
+    },
+    "status": {
+      "ok": "OK",
+      "error": "Échec",
+      "in_progress": "En cours",
+      "missed": "Manqué",
+      "timeout": "Délai dépassé",
+      "unknown": "Inconnu"
+    },
+    "environmentStatus": {
+      "ok": "Sain",
+      "error": "Incident ouvert",
+      "active": "En attente d’une exécution réussie"
+    },
+    "timeline": {
+      "noRuns": "aucune exécution",
+      "avg": "moy. {duration}",
+      "now": "maintenant"
+    },
+    "empty": {
+      "title": "Surveillez vos tâches planifiées",
+      "description": "Rustrak vous prévient quand un cron ne s’exécute pas à l’heure, échoue ou dure plus que prévu. Ajoutez un check-in à votre tâche : son moniteur est créé à la première exécution.",
+      "upsertNote": "Cet exemple fait un check-in sur le moniteur my-job toutes les heures et le crée à la première exécution. Remplacez le slug et la planification par ceux de votre tâche.",
+      "orManual": "Vous préférez le configurer à la main ?",
+      "manual": "Créer un moniteur",
+      "steps": {
+        "checkIn": {
+          "title": "Ajoutez un check-in",
+          "description": "Collez l’extrait dans votre tâche. Votre DSN est déjà renseigné."
+        },
+        "run": {
+          "title": "Lancez la tâche",
+          "description": "Son moniteur est créé au premier check-in, avec la planification envoyée."
+        },
+        "alert": {
+          "title": "Soyez prévenu",
+          "description": "Rustrak vous prévient quand une exécution manque, échoue ou dure trop longtemps."
+        }
+      }
+    },
+    "setup": {
+      "copy": "Copier",
+      "copied": "Copié"
+    },
+    "guides": {
+      "curl": "cURL",
+      "cli": "Sentry CLI",
+      "python": "Python",
+      "node": "Node.js",
+      "laravel": "Laravel"
+    },
+    "detail": {
+      "environments": "Environnements",
+      "checkIns": "Check-ins",
+      "instrument": "Instrumentez votre tâche",
+      "noCheckIns": "Aucun check-in pour l’instant",
+      "waitingTitle": "En attente du premier check-in",
+      "waitingDescription": "Les exécutions manquées ne sont détectées qu’après un premier check-in de la tâche. Ajoutez l’un de ces extraits à votre tâche :",
+      "mutedBanner": "Ce moniteur est en sourdine : les échecs sont toujours enregistrés mais n’ouvrent aucun ticket et n’envoient aucune alerte.",
+      "config": "Configuration",
+      "schedule": "Planification",
+      "rawSchedule": "Expression",
+      "timezone": "Fuseau horaire",
+      "margin": "Délai de grâce",
+      "maxRuntime": "Durée maximale",
+      "failureThreshold": "Ouvrir un ticket après",
+      "recoveryThreshold": "Le résoudre après",
+      "slug": "Slug",
+      "lastCheckIn": "Dernier check-in",
+      "nextCheckIn": "Prochain attendu",
+      "minutes": "{count, plural, one {# minute} other {# minutes}}",
+      "failures": "{count, plural, one {# check-in en échec} other {# check-ins en échec d’affilée}}",
+      "successes": "{count, plural, one {# check-in réussi} other {# check-ins réussis d’affilée}}",
+      "took": "a pris {duration}",
+      "late": "En retard",
+      "successRate": "Taux de réussite",
+      "inWindow": "Des exécutions de cette période",
+      "avgDuration": "Durée moyenne",
+      "ofMax": "Durée max. {duration}",
+      "duration": "Durée",
+      "durationHint": "Durée moyenne des exécutions, par environnement",
+      "created": "Créé",
+      "timeline": "Chronologie",
+      "timelineHint": "Chaque trait est la pire exécution de son créneau, sur le même axe pour chaque environnement",
+      "checkInsHint": "Toutes les exécutions, de la plus récente à la plus ancienne",
+      "instrumentHint": "Faites un check-in depuis votre tâche avec l’un de ceux-ci"
+    },
+    "checkInColumns": {
+      "status": "Statut",
+      "environment": "Environnement",
+      "started": "Début",
+      "duration": "Durée",
+      "expected": "Attendu"
+    },
+    "actions": {
+      "edit": "Modifier",
+      "more": "Plus d’actions",
+      "mute": "Mettre en sourdine",
+      "unmute": "Réactiver",
+      "muted": "Moniteur mis en sourdine",
+      "unmuted": "Moniteur réactivé",
+      "updateFailed": "Impossible de mettre à jour le moniteur",
+      "delete": "Supprimer",
+      "deleteTitle": "Supprimer {monitor} ?",
+      "deleteDescription": "Ses check-ins sont supprimés avec lui ; les tickets qu’il a ouverts restent. Une tâche qui continue à faire des check-ins avec une planification le recrée.",
+      "cancel": "Annuler",
+      "confirmDelete": "Supprimer le moniteur",
+      "deleted": "Moniteur supprimé",
+      "deleteFailed": "Impossible de supprimer le moniteur"
+    },
+    "form": {
+      "newTitle": "Nouveau moniteur",
+      "newDescription": "Indiquez à Rustrak quand votre tâche doit s’exécuter, et quel retard ou quelle durée est de trop.",
+      "editTitle": "Modifier {monitor}",
+      "editDescription": "Une nouvelle planification s’applique dès le prochain check-in. Une tâche qui envoie son propre monitor_config écrase ce qu’elle envoie.",
+      "sectionMonitor": "Moniteur",
+      "sectionSchedule": "Planification",
+      "sectionTolerance": "Tolérance",
+      "name": "Nom",
+      "namePlaceholder": "Sauvegarde nocturne",
+      "slug": "Slug",
+      "slugPlaceholder": "sauvegarde-nocturne",
+      "slugHint": "Le slug avec lequel votre tâche fait ses check-ins. Tiré du nom s’il est vide.",
+      "slugLocked": "Les tâches font leurs check-ins avec ce slug, il ne peut donc pas changer.",
+      "timezone": "Fuseau horaire",
+      "timezonePlaceholder": "Rechercher un fuseau",
+      "timezoneNoResults": "Aucun fuseau correspondant",
+      "margin": "Délai de grâce",
+      "marginHint": "Le retard toléré pour un check-in avant que l’exécution soit considérée comme manquée.",
+      "maxRuntime": "Durée maximale",
+      "maxRuntimeHint": "Combien de temps une exécution peut rester en cours avant d’être considérée en dépassement.",
+      "failureThreshold": "Tolérance aux échecs",
+      "failureThresholdHint": "Check-ins en échec d’affilée avant l’ouverture d’un ticket.",
+      "recoveryThreshold": "Tolérance de rétablissement",
+      "recoveryThresholdHint": "Check-ins réussis d’affilée avant la résolution du ticket.",
+      "minutesSuffix": "minutes",
+      "checkInsSuffix": "check-ins",
+      "previewNote": "Heures en {timezone}. Chaque exécution est considérée comme manquée {margin, plural, one {# minute} other {# minutes}} après son heure.",
+      "cancel": "Annuler",
+      "create": "Créer le moniteur",
+      "save": "Enregistrer",
+      "created": "Moniteur créé",
+      "saved": "Moniteur enregistré",
+      "saveFailed": "Impossible d’enregistrer le moniteur"
+    },
+    "validation": {
+      "nameRequired": "Le nom est obligatoire",
+      "slugFormat": "Utilisez des minuscules, des chiffres, - et _",
+      "intervalMin": "Au moins 1",
+      "crontabInvalid": "Ce n’est pas un crontab valide à cinq champs",
+      "numberRange": "Entre {min} et {max}",
+      "tooLong": "{max} caractères au maximum",
+      "timezoneRequired": "Choisissez un fuseau horaire"
+    },
+    "noMatch": "Aucun moniteur ne correspond à cette recherche",
+    "late": "En retard",
+    "state": "État",
+    "search": "Rechercher des moniteurs, ou filtrer par state:",
+    "count": "{count, plural, one {# moniteur} other {# moniteurs}}",
+    "failingCount": "{count} en échec",
+    "pageOf": "Page {page} sur {total}",
+    "newer": "Check-ins plus récents",
+    "older": "Check-ins plus anciens",
+    "periods": {
+      "24h": "Dernières 24 heures",
+      "7d": "7 derniers jours",
+      "30d": "30 derniers jours"
+    },
+    "legend": {
+      "timeout": "Délai dépassé (plus de {count} min)",
+      "missed": "Manqué (aucun check-in en {count} min)"
+    }
+  },
+  "schedule": {
+    "type": "Type de planification",
+    "crontab": "Crontab",
+    "interval": "Intervalle",
+    "crontabHint": "Cinq champs : minute, heure, jour du mois, mois et jour de la semaine. Les alias comme @daily fonctionnent aussi.",
+    "every": "Tous les",
+    "unit": "Unité",
+    "intervalHint": "Compté à partir de chaque check-in.",
+    "units": {
+      "minute": "{count, plural, one {minute} other {minutes}}",
+      "hour": "{count, plural, one {heure} other {heures}}",
+      "day": "{count, plural, one {jour} other {jours}}",
+      "week": "{count, plural, one {semaine} other {semaines}}",
+      "month": "{count, plural, one {mois} other {mois}}",
+      "year": "{count, plural, one {an} other {ans}}"
+    },
+    "intervalText": {
+      "minute": "{count, plural, one {Toutes les minutes} other {Toutes les # minutes}}",
+      "hour": "{count, plural, one {Toutes les heures} other {Toutes les # heures}}",
+      "day": "{count, plural, one {Tous les jours} other {Tous les # jours}}",
+      "week": "{count, plural, one {Toutes les semaines} other {Toutes les # semaines}}",
+      "month": "{count, plural, one {Tous les mois} other {Tous les # mois}}",
+      "year": "{count, plural, one {Tous les ans} other {Tous les # ans}}"
+    },
+    "preview": {
+      "title": "Prochaines exécutions",
+      "empty": "Saisissez une planification valide pour voir quand elle s’exécute.",
+      "failed": "Impossible de charger l’aperçu.",
+      "invalid": "Cette planification ne peut pas s’exécuter. Vérifiez le crontab.",
+      "timesIn": "Heures en {timezone}."
+    }
+  },
+  "oauth": {
+    "meta": {
+      "title": "Autoriser l'accès | Rustrak"
+    },
+    "title": "{client} souhaite accéder à votre compte Rustrak",
+    "signedInAs": "Connecté en tant que {email}",
+    "canDo": "Si vous approuvez, il pourra :",
+    "canRead": "Lire les problèmes, événements, données de performance et logs de vos projets",
+    "canAct": "Agir dessus avec vos droits : résoudre, commenter et modifier ce que vous pouvez modifier",
+    "clientId": "Client",
+    "returnsTo": "Vous renvoie vers",
+    "warning": "N'approuvez que si vous avez lancé cette demande depuis cet assistant. Vous pouvez le déconnecter à tout moment dans Paramètres → Assistants IA (MCP).",
+    "approve": "Approuver",
+    "deny": "Refuser",
+    "decideFailed": "Impossible de terminer l'autorisation",
+    "failedTitle": "Cette demande ne peut pas aboutir",
+    "failedDescription": "L'assistant a envoyé une demande d'autorisation que Rustrak n'a pas pu vérifier, donc rien n'a été partagé. Relancez la connexion depuis l'assistant."
+  },
+  "performance": {
+    "count": "{count, plural, one {# endpoint} other {# endpoints}}",
+    "search": "Rechercher des endpoints…",
+    "environment": "Environnement",
+    "emptyWindow": "Aucun endpoint",
+    "empty": {
+      "title": "Aucune transaction pour l’instant",
+      "description": "Configurez <code>tracesSampleRate</code> dans votre SDK pour voir le temps de chaque endpoint."
+    },
+    "columns": {
+      "endpoint": "Endpoint",
+      "timeSpent": "Temps total",
+      "calls": "Appels",
+      "avg": "Moyenne",
+      "failures": "Échecs",
+      "lastSeen": "Vu"
+    },
+    "table": {
+      "most": "Le plus grand d’abord",
+      "least": "Le plus petit d’abord"
+    },
+    "detail": {
+      "figures": "Chiffres",
+      "noSamples": "Aucun échantillon sur cette période",
+      "latency": "Latence",
+      "latencyHint": "p50 et p95 sur la période",
+      "calls": "Appels",
+      "callsHint": "Combien de fois il a été appelé, et combien ont échoué",
+      "ok": "Réussis",
+      "failed": "Échoués",
+      "slowest": "Échantillons les plus lents",
+      "slowestHint": "Ouvrez-en un pour voir sa trace",
+      "callsFigure": "Appels",
+      "perMinute": "{rate} par minute",
+      "failures": "Échecs",
+      "timeSpent": "Temps total",
+      "totalTime": "{time} au total",
+      "p50": "p50 {time}",
+      "failedCalls": "{count} en échec",
+      "operation": "Opération",
+      "environment": "Environnement",
+      "allEnvironments": "Tous",
+      "average": "Moyenne",
+      "lastSeen": "Vu",
+      "details": "Détails",
+      "duration": "Durée",
+      "release": "Version",
+      "status": "Statut",
+      "when": "Quand",
+      "breakdown": {
+        "title": "Où passe le temps",
+        "hint": "Un appel moyen, selon ce que font ses spans",
+        "empty": "Aucun appel dans cette période",
+        "sampled": "Sur {count, plural, one {son dernier appel} other {ses # derniers appels}} de la période",
+        "parts": {
+          "db": "Base de données",
+          "http": "HTTP sortant",
+          "cache": "Cache",
+          "template": "Templates",
+          "app": "Code de l'application"
+        }
+      }
+    },
+    "transaction": {
+      "unnamed": "(sans nom)",
+      "idCopied": "Id de l’événement copié",
+      "copyId": "Copier l’id de l’événement",
+      "request": "Requête",
+      "tags": "Tags",
+      "user": "Utilisateur",
+      "trace": "Trace",
+      "spans": "{count, plural, one {# span} other {# spans}}",
+      "traceOf": "Trace de {name}",
+      "noSpans": "Cette transaction n’a envoyé aucun span",
+      "op": "Opération",
+      "description": "Description",
+      "duration": "Durée",
+      "selfTime": "Temps propre",
+      "start": "Début",
+      "status": "Statut",
+      "spanId": "Id du span",
+      "missingInstrumentation": "instrumentation manquante"
+    },
+    "overview": {
+      "title": "Vue d'ensemble",
+      "kind": "Transactions",
+      "kinds": {
+        "all": "Tout",
+        "web": "Web",
+        "jobs": "Tâches"
+      },
+      "callsPerMinute": "Appels par minute",
+      "failures": "Échecs",
+      "vsPrevious": "{change} par rapport à la période précédente",
+      "points": "{change} pts",
+      "noPrevious": "Rien à comparer pour l'instant",
+      "latencyHint": "p50 et p95 de tous les appels",
+      "callsHint": "Combien de fois ils ont tourné, et combien ont échoué",
+      "ranking": {
+        "all": "Endpoints et tâches",
+        "web": "Endpoints",
+        "jobs": "Tâches"
+      },
+      "topQueries": {
+        "title": "Requêtes par temps passé",
+        "hint": "Les requêtes de base de données de toutes les transactions, selon leur part du temps passé en base",
+        "viewAll": "Toutes les requêtes",
+        "empty": "Aucune requête de base de données sur cette période"
+      }
+    },
+    "tabs": {
+      "overview": "Vue d'ensemble",
+      "queries": "Requêtes"
+    },
+    "queries": {
+      "count": "{count, plural, one {# requête} other {# requêtes}}",
+      "title": "Requête",
+      "search": "Rechercher des requêtes…",
+      "environment": "Environnement",
+      "emptyWindow": "Aucune requête",
+      "columns": {
+        "query": "Requête",
+        "timeSpent": "Temps passé",
+        "runs": "Exécutions",
+        "avg": "Moyenne",
+        "max": "La plus lente",
+        "total": "Temps total"
+      },
+      "perMinute": "{rate} par minute",
+      "p95": "p95 {time}",
+      "endpoint": "Endpoint",
+      "noEndpoints": "Pas exécutée dans une transaction",
+      "standalone": "Envoyée seule",
+      "latencyHint": "p50 et p95 de chaque exécution",
+      "runsTitle": "Exécutions",
+      "runsHint": "Combien de fois elle a tourné, et combien de fois elle a échoué",
+      "endpointsTitle": "Où elle s'exécute",
+      "endpointsHint": "Les endpoints et tâches où elle s'exécute, le plus de temps d'abord",
+      "slowestHint": "Ouvrez-en une pour la voir dans sa trace"
+    }
+  },
+  "access": {
+    "meta": {
+      "title": "Rôles | Rustrak"
+    },
+    "title": "Rôles",
+    "subtitle": "Ensembles de permissions réutilisables pour attribuer le même accès à plusieurs membres.",
+    "notAuthorized": "Non autorisé",
+    "notAuthorizedDescription": "L’affichage des rôles nécessite la permission Rôles.",
+    "resource": "Ressource",
+    "actions": {
+      "read": "Voir",
+      "create": "Créer",
+      "update": "Modifier",
+      "delete": "Supprimer"
+    },
+    "wholeRow": "Toutes les actions sur {resource}",
+    "general": "Général",
+    "modules": {
+      "workspace": "Espace de travail",
+      "settings": "Paramètres",
+      "issues": "Problèmes",
+      "monitoring": "Supervision",
+      "releases": "Versions",
+      "alerts": "Alertes",
+      "project": "Projet"
+    },
+    "resources": {
+      "projects": "Projets",
+      "users": "Utilisateurs",
+      "invitations": "Invitations",
+      "roles": "Rôles",
+      "api-tokens": "Jetons d'API des autres utilisateurs",
+      "integrations": "Intégrations (Slack, webhooks, e-mail)",
+      "github-app": "Application GitHub",
+      "storage": "Stockage et rétention",
+      "mcp": "Assistants IA (MCP)",
+      "telemetry": "Télémétrie",
+      "issues": "Problèmes et événements",
+      "performance": "Performance et agents",
+      "logs": "Journaux",
+      "metrics": "Métriques",
+      "sessions": "Santé des versions",
+      "releases": "Versions",
+      "source-maps": "Source maps et fichiers de débogage",
+      "alert-rules": "Règles d'alerte",
+      "monitors": "Moniteurs cron",
+      "uptime": "Moniteurs de disponibilité",
+      "project": "Paramètres du projet",
+      "client-keys": "Clés SDK (DSN)",
+      "project-members": "Membres du projet",
+      "project-github": "Lien vers le dépôt"
+    },
+    "you": "(vous)",
+    "owner": "Propriétaire",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "users": {
+      "meta": "{email} · Membres",
+      "ownerNote": "Les propriétaires ont un accès illimité à tous les projets et réglages. Les rôles ne s’appliquent pas.",
+      "roleAria": "Rôle",
+      "readOnlySelf": "Vous ne pouvez pas modifier votre propre accès.",
+      "readOnlyPermission": "La modification de l’accès nécessite la permission de modification des utilisateurs.",
+      "saved": "Accès mis à jour",
+      "saveFailed": "Impossible de mettre à jour l’accès",
+      "accessTitle": "Accès",
+      "addAccess": "Ajouter un accès",
+      "removeAccess": "Retirer l’accès",
+      "customize": "Personnaliser",
+      "customRole": "Permissions personnalisées",
+      "customRoleHint": "Permissions propres à ce membre, à configurer ci-dessous.",
+      "noAccessHint": "Ce membre n'a encore aucun rôle ni aucune permission.",
+      "pickProject": "Sélectionnez au moins un projet.",
+      "customTitle": "Permissions personnalisées",
+      "sectionHint": "Définissez les permissions attribuées à ce membre et leur portée.",
+      "whatLabel": "Rôle",
+      "whereLabel": "Portée",
+      "everywhere": "Tout l’espace de travail",
+      "pickRole": "Sélectionnez un rôle",
+      "giveAccess": "Accorder l’accès",
+      "noAccessTitle": "Aucun accès attribué",
+      "ownerTitle": "Accès illimité"
+    },
+    "roles": {
+      "title": "Rôles",
+      "description": "Les rôles s’attribuent depuis la page de chaque membre.",
+      "new": "Nouveau rôle",
+      "newTitle": "Nouveau rôle",
+      "empty": "Aucun rôle défini",
+      "permissionCount": "{count, plural, one {# permission} other {# permissions}}",
+      "name": "Nom",
+      "descriptionLabel": "Description",
+      "copyFrom": "Copier les permissions de",
+      "fromScratch": "Aucun (commencer à vide)",
+      "create": "Créer le rôle",
+      "createFailed": "Impossible de créer le rôle",
+      "saved": "Rôle enregistré",
+      "saveFailed": "Impossible d’enregistrer le rôle",
+      "delete": "Supprimer le rôle",
+      "deleteTitle": "Supprimer {name} ?",
+      "deleteDescription": "Seuls les rôles sans attribution peuvent être supprimés.",
+      "deleted": "Rôle supprimé",
+      "deleteFailed": "Impossible de supprimer le rôle",
+      "assignedTo": "{count, plural, =0 {Non attribué} one {# attribution} other {# attributions}}",
+      "meta": "{name} | Rôles | Rustrak",
+      "descriptionPlaceholder": "Objet de ce rôle et accès qu’il confère.",
+      "descriptionHint": "Affiché partout où ce rôle est attribué.",
+      "allProjects": "Tous les projets",
+      "detailsTitle": "Détails",
+      "allProjectsHint": "Inclut les projets créés à l’avenir.",
+      "noProjects": "Aucun projet",
+      "noProjectsYet": "Aucun projet disponible.",
+      "projectCount": "{count, plural, one {# projet} other {# projets}}"
+    },
+    "resourceHelp": {
+      "projects": "Créer des projets. Nécessite au moins une permission de projet, étendue aux projets créés.",
+      "users": "Consulter les membres, gérer leur accès et les retirer. Seuls les propriétaires peuvent gérer d’autres propriétaires.",
+      "invitations": "Envoyer des invitations par lien ou e-mail, consulter celles en attente et les révoquer. Elles ne peuvent inclure que vos propres permissions.",
+      "roles": "Consulter, créer, modifier et supprimer des rôles. Ils ne peuvent inclure que vos propres permissions.",
+      "api-tokens": "Consulter et révoquer les jetons d’API d’autres membres. Chaque membre gère les siens sans cette permission.",
+      "integrations": "Slack, webhooks et envoi d’e-mails pour les alertes et les invitations.",
+      "github-app": "L’app GitHub qui relie stack traces et releases aux dépôts.",
+      "storage": "Utilisation du disque et rétention : configurer les durées de rétention, supprimer ou compacter les données historiques.",
+      "mcp": "Activer ou désactiver le serveur MCP qui donne aux assistants IA l’accès à Rustrak.",
+      "telemetry": "Consulter le rapport d’utilisation anonyme envoyé par Rustrak.",
+      "issues": "Erreurs et leurs événements : voir, résoudre, ignorer, assigner, fusionner et supprimer.",
+      "performance": "Transactions, spans, endpoints et traces d’agents IA.",
+      "logs": "Flux de journaux du projet.",
+      "metrics": "Métriques applicatives : compteurs, jauges et distributions.",
+      "sessions": "Santé des releases : sessions et utilisateurs sans crash.",
+      "releases": "Releases, leurs commits et déploiements.",
+      "source-maps": "Source maps et fichiers de débogage pour des stack traces lisibles.",
+      "alert-rules": "Règles qui envoient des notifications par Slack, webhook ou e-mail lorsque leurs conditions sont remplies.",
+      "monitors": "Moniteurs cron et leurs check-ins.",
+      "uptime": "Moniteurs de disponibilité et leurs vérifications. Créer et modifier permettent au serveur d'interroger toute URL saisie.",
+      "project": "Nom, plateforme, données et produits du projet. Supprimer retire définitivement le projet et ses données.",
+      "client-keys": "Clés du SDK (DSN) utilisées par les applications pour envoyer des événements. Modifier permet de les renouveler ou de les désactiver.",
+      "project-members": "Membres du projet et leurs rôles. Modifier permet d’attribuer et de retirer des rôles dans ce projet.",
+      "project-github": "Le dépôt GitHub lié à ce projet."
+    }
+  },
+  "workspaceIssues": {
+    "title": "Problèmes",
+    "subtitle": "Tous les projets",
+    "allProjects": "Tous les projets",
+    "errors": "Erreurs",
+    "feedback": "Retours",
+    "allProjectsHint": "Tous les projets auxquels vous avez accès"
+  },
+  "savedViews": {
+    "trigger": "Vues",
+    "empty": "Aucune vue enregistrée",
+    "shared": "Partagée avec le projet",
+    "personal": "Vous seul",
+    "unsaved": "Modifications non enregistrées",
+    "saveChanges": "Enregistrer les modifications de « {name} »",
+    "saveAsNew": "Enregistrer comme nouvelle vue",
+    "reset": "Annuler les modifications",
+    "setMyDefault": "Ouvrir cette page sur cette vue",
+    "unsetMyDefault": "Ne plus ouvrir sur cette vue",
+    "setProjectDefault": "En faire la vue par défaut du projet",
+    "unsetProjectDefault": "Ne plus être la vue par défaut du projet",
+    "delete": "Supprimer la vue",
+    "deleteTitle": "Supprimer « {name} » ?",
+    "deleteDescription": "Tous ceux avec qui elle est partagée la perdent aussi.",
+    "dialogHint": "Enregistre les filtres, la recherche et le tri affichés.",
+    "name": "Nom",
+    "namePlaceholder": "Erreurs fatales en production",
+    "nameRequired": "Donnez un nom à la vue",
+    "share": "Partager avec tout le projet",
+    "cancel": "Annuler",
+    "save": "Enregistrer la vue",
+    "saveFailed": "La vue n’a pas été enregistrée",
+    "defaultFailed": "La vue par défaut n’a pas changé",
+    "deleteFailed": "La vue n’a pas été supprimée",
+    "sharedWorkspace": "Partagée avec tout le monde",
+    "shareWorkspace": "Partager avec tout l’espace de travail",
+    "setWorkspaceDefault": "En faire la vue par défaut de tous",
+    "unsetWorkspaceDefault": "Ne plus être la vue par défaut de tous",
+    "loadFailed": "Impossible de charger les vues"
+  },
+  "mobile": {
+    "tabs": "Onglets",
+    "search": "Rechercher",
+    "more": "Plus",
+    "projects": "Projets",
+    "back": "Retour",
+    "switchProject": "Changer de projet, actuel : {name}",
+    "switchProjectHint": "Changer de projet",
+    "chooseProject": "Choisir un projet",
+    "workspace": "Espace de travail",
+    "allIssues": "Issues de tous les projets",
+    "install": "Installer l’app",
+    "installHint": "Ouvrez Rustrak depuis l’écran d’accueil, en plein écran",
+    "installIntro": "Safari installe les web apps depuis son menu de partage. Trois touches suffisent.",
+    "installStep1": "Touchez Partager <share></share> dans la barre de Safari",
+    "installStep2": "Choisissez Sur l’écran d’accueil",
+    "installStep3": "Touchez Ajouter"
+  },
+  "webVitals": {
+    "title": "Web Vitals",
+    "meta": {
+      "title": "Web Vitals · {project}",
+      "pageTitle": "Web Vitals · {page}",
+      "metricTitle": "{vital} · Web Vitals"
+    },
+    "pages": "{count, plural, =1 {# page} other {# pages}}",
+    "score": "Score de performance",
+    "bands": {
+      "good": "Bon",
+      "meh": "À améliorer",
+      "poor": "Mauvais"
+    },
+    "noData": "Aucune donnée",
+    "trend": "Évolution",
+    "trendHint": "La part des chargements bons, à améliorer et mauvais, période par période.",
+    "browser": "Navigateur",
+    "allBrowsers": "Tous les navigateurs",
+    "noBrowsers": "Aucun navigateur pour l’instant",
+    "columns": {
+      "page": "Page",
+      "opportunity": "Potentiel",
+      "score": "Score",
+      "pageloads": "Chargements"
+    },
+    "emptyWindow": "Aucun web vital sur cette période",
+    "pageloadsLink": "Chargements",
+    "empty": {
+      "title": "Aucun web vital pour l’instant",
+      "description": "Ajoutez <code>browserTracingIntegration()</code> au SDK navigateur pour mesurer le chargement de chaque page pour de vrais utilisateurs."
+    },
+    "pageSpeedLink": "PageSpeed Insights",
+    "ratings": {
+      "good": "Bon",
+      "meh": "À améliorer",
+      "poor": "Mauvais"
+    },
+    "assessment": {
+      "label": "Évaluation des Core Web Vitals",
+      "passed": "Réussie",
+      "failed": "Échouée",
+      "passedHint": "LCP, INP et CLS sont bons au 75e centile.",
+      "failedHint": "{count, plural, =1 {{vitals} n’est pas bon} other {{vitals} ne sont pas bons}} au 75e centile."
+    },
+    "devices": {
+      "device": "Appareil",
+      "all": "Tous les appareils",
+      "mobile": "Mobile",
+      "desktop": "Ordinateur",
+      "title": "Par appareil",
+      "hint": "Téléphones et ordinateurs racontent des histoires différentes.",
+      "unknown": "Inconnu"
+    },
+    "detail": {
+      "causes": "Ce qui le cause",
+      "causesHint": "Les éléments sur lesquels il a été mesuré, celui qui perd le plus de score en premier.",
+      "pages": "Où c’est le pire",
+      "pagesHint": "Les pages qui perdent le plus de score sur cet indicateur.",
+      "samples": "Pires mesures",
+      "samplesHint": "Chacune ouvre la trace de son chargement.",
+      "noTargets": "Le SDK n’a signalé aucun élément sur cette période.",
+      "noTargetsForVital": "FCP et TTFB ne viennent pas d’un élément : regardez la réponse du serveur et les ressources qui bloquent le rendu.",
+      "noPages": "Aucune page ne l’a sur cette période.",
+      "noSamples": "Aucune mesure sur cette période.",
+      "times": "{count, plural, =1 {# fois} other {# fois}}",
+      "device": {
+        "mobile": "mobile",
+        "desktop": "ordinateur"
+      },
+      "reading": "Comment le lire",
+      "readingHint": "Le 75e centile est celui qui compte pour les Core Web Vitals ; les autres montrent la dispersion.",
+      "measured": "{count, plural, =1 {# mesure} other {# mesures}} sur cette période.",
+      "howToFix": "Comment l’améliorer",
+      "howToFixHint": "Ce qui le corrige le plus souvent, d’après web.dev.",
+      "browsers": "Par navigateur",
+      "browsersHint": "Chaque navigateur a sa propre courbe de score."
+    },
+    "vitals": {
+      "lcp": "Largest Contentful Paint : quand la plus grande image ou le plus grand bloc de texte a fini de s’afficher. Souvent une image lourde, un serveur lent ou du CSS et du JavaScript bloquants.",
+      "inp": "Interaction to Next Paint : le temps de réponse de la page à un clic, un toucher ou une touche. Souvent de longues tâches JavaScript sur le thread principal.",
+      "cls": "Cumulative Layout Shift : combien le contenu a bougé pendant le chargement. Souvent des images sans dimensions, des publicités ou du contenu injecté tard.",
+      "fcp": "First Contentful Paint : quand le premier texte ou la première image est apparu. Dépend surtout du temps de réponse du serveur et des ressources bloquantes.",
+      "ttfb": "Time to First Byte : le temps mis par le serveur pour commencer à répondre. Souvent le backend, des redirections ou l’absence de cache."
+    },
+    "coreTitle": "Core Web Vitals",
+    "otherTitle": "Autres indicateurs",
+    "pagesTitle": "Pages",
+    "noDataFor": "Aucune mesure sur cette période.",
+    "scoreHint": "Score de performance : {band}. Il pondère tous les indicateurs, pas seulement les trois Core Web Vitals.",
+    "trendOf": "Évolution de {vital}",
+    "atP75": "au p75",
+    "analyse": "Analyser {vital}",
+    "allPages": "Toutes les pages",
+    "firstFix": {
+      "label": "Par où commencer",
+      "sentence": "{vital} sur <mono>{page}</mono> vaut <value></value> au 75e centile, la page qui coûte le plus au score.",
+      "cause": " Surtout causé par <mono>{cause}</mono>.",
+      "none": "Rien d’urgent : {count, plural, =1 {la page qui coûte le plus au score a} other {les # pages qui coûtent le plus au score ont}} tous leurs indicateurs bons."
+    },
+    "guide": {
+      "more": "Lire le guide complet sur web.dev",
+      "lcp": [
+        "Servez la plus grande image dans un format moderne (AVIF, WebP) et à sa taille d’affichage.",
+        "Préchargez-la ou donnez-lui fetchpriority=\"high\" ; ne la chargez jamais en différé.",
+        "Réduisez le temps de réponse du serveur et les redirections avant la page.",
+        "Intégrez le CSS critique et différez les scripts qui bloquent le rendu."
+      ],
+      "inp": [
+        "Découpez les longues tâches JavaScript en tâches plus courtes qui libèrent le thread principal.",
+        "Différez ou supprimez les scripts tiers qui s’exécutent pendant les interactions.",
+        "Faites moins dans les gestionnaires d’événements : mettez d’abord l’écran à jour.",
+        "Évitez les gros rendus et les mises en page forcées à chaque interaction."
+      ],
+      "cls": [
+        "Donnez une largeur et une hauteur, ou un aspect-ratio, aux images, vidéos et iframes.",
+        "Réservez la place des publicités, intégrations et bannières avant leur chargement.",
+        "N’insérez jamais de contenu au-dessus de ce qui est lu, sauf à la demande.",
+        "Chargez les polices avec font-display et une police de secours proche."
+      ],
+      "fcp": [
+        "Réduisez le temps de réponse du serveur (TTFB).",
+        "Intégrez le CSS critique et différez le reste.",
+        "Chargez le JavaScript non critique avec defer ou async.",
+        "Utilisez preconnect vers les origines des ressources critiques, comme les polices."
+      ],
+      "ttfb": [
+        "Mettez les réponses en cache sur un CDN proche des utilisateurs.",
+        "Évitez les chaînes de redirections avant la page.",
+        "Accélérez le travail du backend et les requêtes de base de données de la page.",
+        "Diffusez le HTML en streaming, ou servez-le en statique quand c’est possible."
+      ]
+    }
+  },
+  "uptime": {
+    "title": "Disponibilité",
+    "newMonitor": "Nouveau moniteur",
+    "count": "{count, plural, =1 {# moniteur} other {# moniteurs}}",
+    "downCount": "{count, plural, =1 {# en panne} other {# en panne}}",
+    "never": "Jamais",
+    "lastChecked": "Dernière vérification {when}",
+    "ms": "{ms} ms",
+    "checksCount": "{count, plural, =1 {# vérification} other {# vérifications}}",
+    "yes": "Oui",
+    "no": "Non",
+    "pageOf": "Page {page} sur {total}",
+    "newer": "Plus récentes",
+    "older": "Plus anciennes",
+    "meta": {
+      "listTitle": "Disponibilité · {project}",
+      "newTitle": "Nouveau moniteur de disponibilité · {project}",
+      "detailTitle": "{monitor} · Disponibilité",
+      "editTitle": "Modifier {monitor} · Disponibilité"
+    },
+    "empty": {
+      "title": "Sachez quand une URL ne répond plus",
+      "description": "Rustrak interroge une URL à intervalle régulier et ouvre un problème quand elle échoue plusieurs fois de suite. Ajoutez-en une avec Nouveau moniteur."
+    },
+    "status": {
+      "up": "Disponible",
+      "down": "En panne",
+      "pending": "En attente",
+      "disabled": "Désactivé"
+    },
+    "columns": {
+      "monitor": "Moniteur",
+      "status": "Statut",
+      "interval": "Intervalle",
+      "lastCheck": "Dernière vérification"
+    },
+    "checkColumns": {
+      "status": "Statut",
+      "time": "Heure",
+      "code": "HTTP",
+      "duration": "Durée",
+      "reason": "Raison"
+    },
+    "checkStatus": {
+      "success": "Disponible",
+      "failure": "Échec"
+    },
+    "intervals": {
+      "60": "Chaque minute",
+      "300": "Toutes les 5 min",
+      "600": "Toutes les 10 min",
+      "1200": "Toutes les 20 min",
+      "1800": "Toutes les 30 min",
+      "3600": "Chaque heure"
+    },
+    "detail": {
+      "checks": "Vérifications",
+      "checksHint": "Chaque requête, la plus récente en premier.",
+      "noChecks": "Aucune vérification pour l'instant. La première s'exécute dans la minute.",
+      "config": "Configuration"
+    },
+    "actions": {
+      "edit": "Modifier",
+      "enable": "Activer",
+      "disable": "Désactiver",
+      "enabled": "Moniteur activé",
+      "disabled": "Moniteur désactivé",
+      "updateFailed": "Impossible de mettre à jour le moniteur",
+      "more": "Plus d'actions",
+      "delete": "Supprimer",
+      "deleteTitle": "Supprimer {monitor} ?",
+      "deleteDescription": "Ses vérifications sont supprimées avec lui. Ses tickets restent.",
+      "confirmDelete": "Supprimer",
+      "cancel": "Annuler",
+      "deleted": "Moniteur supprimé",
+      "deleteFailed": "Impossible de supprimer le moniteur"
+    },
+    "form": {
+      "newTitle": "Nouveau moniteur de disponibilité",
+      "newDescription": "Une URL que le serveur interroge à intervalle régulier.",
+      "editTitle": "Modifier {monitor}",
+      "editDescription": "Les changements s'appliquent dès la prochaine vérification.",
+      "sectionMonitor": "Moniteur",
+      "sectionRequest": "Requête",
+      "sectionSchedule": "Fréquence et seuils",
+      "name": "Nom",
+      "namePlaceholder": "Santé de l'API",
+      "environment": "Environnement",
+      "url": "URL",
+      "method": "Méthode",
+      "headers": "En-têtes",
+      "headerName": "Nom",
+      "headerValue": "Valeur",
+      "addHeader": "Ajouter un en-tête",
+      "removeHeader": "Retirer l'en-tête",
+      "body": "Corps",
+      "bodyHint": "Envoyé tel quel avec chaque requête.",
+      "interval": "Intervalle",
+      "timeout": "Délai",
+      "timeoutHint": "Durée maximale d'une requête avant l'échec.",
+      "msSuffix": "ms",
+      "downtimeThreshold": "En panne après",
+      "downtimeThresholdHint": "Vérifications échouées d'affilée avant l'ouverture d'un ticket.",
+      "recoveryThreshold": "Disponible après",
+      "recoveryThresholdHint": "Vérifications réussies d'affilée avant la résolution du ticket.",
+      "checksSuffix": "vérifications",
+      "traceSampling": "Échantillonner les traces",
+      "traceSamplingHint": "Envoie l'en-tête sentry-trace comme échantillonné, pour que la requête apparaisse comme trace.",
+      "cancel": "Annuler",
+      "create": "Créer le moniteur",
+      "save": "Enregistrer",
+      "created": "Moniteur créé",
+      "saved": "Moniteur enregistré",
+      "saveFailed": "Impossible d'enregistrer le moniteur",
+      "assertion": "Assertion",
+      "assertionHint": "Ce que la réponse doit vérifier, en JSON au format de Sentry. Vide, une réponse 2xx suffit.",
+      "format": "Formater"
+    },
+    "validation": {
+      "nameRequired": "Saisissez un nom.",
+      "tooLong": "{max} caractères au maximum.",
+      "numberRange": "Saisissez un nombre entier de {min} à {max}.",
+      "urlInvalid": "Saisissez une URL http ou https.",
+      "headerName": "Chaque en-tête doit avoir un nom.",
+      "environmentRequired": "Saisissez un environnement.",
+      "assertionJson": "Saisissez un objet JSON."
+    }
+  }
+}

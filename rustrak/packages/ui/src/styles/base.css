@@ -1,0 +1,135 @@
+/*
+ * Base styles. Only what cannot live inside a component: the type family, the
+ * canvas colour, how figures align, and the cursor. Everything else is each
+ * component's own business.
+ */
+
+@layer base {
+  /* `:where` keeps specificity at zero, so an application can override any of
+     these without a fight. */
+  :where(html) {
+    background-color: var(--surface-canvas);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    /* Inter's optical-size axis: the Display cut for titles, the Text cut for
+       everything at reading size, chosen by the browser from the font size. */
+    font-optical-sizing: auto;
+    /* `cv11` is Inter's single-storey a: rounder and quieter in a dense row. */
+    font-feature-settings: "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* The parts of the page no component draws still belong to the design. */
+    scrollbar-color: var(--border-strong) transparent;
+    scrollbar-width: thin;
+    caret-color: var(--fg-brand);
+  }
+
+  ::selection {
+    background-color: var(--ring-subtle);
+    color: var(--fg);
+  }
+
+  /*
+   * Figures line up in a column, always.
+   *
+   * Counts, durations, percentages and byte sizes are read down a list far
+   * more often than they are read one at a time: 12.431 over 3.902 over 986
+   * only tells you which is bigger if the digits sit above each other.
+   */
+  :where(
+    input[type="number"],
+    input[inputmode="decimal"],
+    time,
+    [data-numeric]
+  ) {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /*
+   * Cursor.
+   *
+   * Tailwind 4 dropped `cursor: pointer` from buttons to match the browser. On
+   * a desktop that makes sense -- a native button already looks pressable
+   * because of its relief. In a flat, dense web application it does not: the
+   * hand is the signal that separates "this does something" from "this is a
+   * label", and removing it makes you click around to find out.
+   *
+   * It goes by role and not by tag, because Base UI draws the checkbox, the
+   * radio and the switch as a `<span>` carrying its role, not as an `<input>`.
+   */
+  :where(
+    button,
+    summary,
+    [role="button"],
+    [role="checkbox"],
+    [role="radio"],
+    [role="switch"],
+    [role="tab"],
+    [role="option"],
+    [role="menuitem"],
+    [role="combobox"],
+    [role="link"]
+  ):not(:disabled, [disabled], [aria-disabled="true"], [data-disabled]) {
+    cursor: pointer;
+    /* On touch, kills the double-tap zoom and Safari's grey flash. */
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Disabled is not "nothing happens": it is "not here, and for a reason". */
+  :where(
+    button,
+    [role="button"],
+    [role="checkbox"],
+    [role="radio"],
+    [role="switch"],
+    [role="combobox"],
+    input,
+    textarea,
+    select
+  ):is(:disabled, [disabled], [aria-disabled="true"], [data-disabled]) {
+    cursor: not-allowed;
+  }
+
+  /*
+   * A phone is a document that never bounces as a whole: the shell is
+   * exactly the screen and only its content scrolls, so the rubber band and
+   * Chrome's pull-to-refresh on the page itself are the browser showing
+   * through. Scroll areas inside keep their own overscroll.
+   */
+  :where(html, body) {
+    overscroll-behavior: none;
+  }
+
+  /* Whoever asked for less motion did not ask only about decoration: they
+     meant scrolling and transitions too. */
+  @media (prefers-reduced-motion: reduce) {
+    :where(*) {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/*
+ * What is typed into is 16 px on a phone.
+ *
+ * Below that iOS Safari zooms the whole page in on focus and leaves it zoomed
+ * after the keyboard closes. 16 px is the threshold, and it beats the 13-14 px
+ * the fields carry on a desktop only here.
+ *
+ * Unlayered on purpose: the fields set their size with a utility, and a rule
+ * in `@layer base` loses to every utility whatever its specificity.
+ */
+@media (width < 48rem) {
+  :where(
+    input:not([type="checkbox"], [type="radio"], [type="range"]),
+    textarea,
+    select,
+    [contenteditable="true"]
+  ) {
+    font-size: max(1rem, 1em);
+  }
+}

@@ -1,0 +1,26 @@
+import { defineConfig } from '@rustrak/plugin';
+
+export default defineConfig({
+  name: 'Hello',
+  rustrak: '>=0.33.0',
+  icon: 'star',
+  network: { allowedHosts: ['127.0.0.1', { setting: 'apiHosts' }] },
+  permissions: {
+    stats: { scope: 'project', actions: ['read'] },
+    hits: { scope: 'project', actions: ['read', 'delete'] },
+  },
+  settings: {
+    greeting: { type: 'text', default: 'Hello' },
+    token: { type: 'secret' },
+    maxPathLength: {
+      type: 'number',
+      scope: 'project',
+      integer: true,
+      default: 200,
+      min: 10,
+      max: 2000,
+    },
+    digestSchedule: { type: 'text', default: '0 9 * * *' },
+    apiHosts: { type: 'text' },
+  },
+});

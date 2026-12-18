@@ -1,0 +1,72 @@
+{
+  "name": "@rustrak/client",
+  "version": "0.38.0",
+  "description": "Type-safe TypeScript client for the Rustrak self-hosted error tracking API",
+  "homepage": "https://rustrak.dev/sdks/client",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rustrak/rustrak.git",
+    "directory": "packages/client"
+  },
+  "bugs": {
+    "url": "https://github.com/rustrak/rustrak/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "generate": "openapi-ts && node scripts/generate.ts",
+    "generate:check": "export RUSTRAK_CLIENT_OUT=node_modules/.cache/generated-check && openapi-ts && node scripts/generate.ts --check && diff -r $RUSTRAK_CLIENT_OUT src/generated",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "check-types": "tsc --noEmit",
+    "lint": "biome check .",
+    "format:check": "biome format .",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "rustrak",
+    "error-tracking",
+    "sentry",
+    "self-hosted",
+    "api-client",
+    "typescript",
+    "sdk",
+    "monitoring",
+    "observability"
+  ],
+  "author": "AbianS",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@hey-api/openapi-ts": "0.99.0",
+    "@types/node": "26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
+    "msw": "3.0.8",
+    "tsdown": "0.23.7",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

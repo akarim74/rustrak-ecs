@@ -1,0 +1,95 @@
+import { Canvas, Controls, Meta, Unstyled } from '@storybook/addon-docs/blocks';
+import {
+  Cover,
+  DocPage,
+  Guarantee,
+  Guarantees,
+  P,
+  Place,
+  Rule,
+  Section,
+  UsedIn,
+} from '../../docs/blocks';
+import * as AppShellStories from './app-shell.stories';
+
+<Meta of={AppShellStories} />
+
+<Unstyled>
+<DocPage>
+
+<Cover
+  eyebrow="Shell"
+  title="AppShell"
+  lede="The application frame: the sidebar on the canvas, and beside it the sheet the pages sit on."
+  note="The sheet is inset by 8 px, rounded and one step lighter. That inset is the whole hierarchy: the edge is the application, the sheet is the page."
+/>
+
+<Section
+  n="01"
+  title="The navigation does not scroll away"
+  intro="An error tracker is a place you spend the day jumping between a list and a record. Having the navigation scroll away while you read down a thousand events means scrolling back up to leave."
+>
+
+<Canvas of={AppShellStories.IssueListScreen} sourceState="none" />
+
+<Rule>
+  h-dvh and not h-screen: on a phone the browser chrome appears and disappears
+  as you scroll, and with vh the last row of a list sits permanently underneath
+  it.
+</Rule>
+
+</Section>
+
+<Section
+  n="02"
+  title="A record inside the same frame"
+  intro="The sidebar does not move between a list and the record opened from it. The topbar carries the trail back and the paging between records."
+>
+
+<Canvas of={AppShellStories.IssueDetailScreen} sourceState="none" />
+
+</Section>
+
+<Section
+  n="03"
+  title="The sidebar collapses to a rail"
+  intro="244 px, or a 64 px rail, with ⌘B or the toggle beside the mark between them. The rail keeps the routes as icons, hands their names to tooltips, and turns group labels into hairlines."
+>
+
+<Canvas of={AppShellStories.CollapsedSidebar} sourceState="none" />
+
+<P>Which is why the shell brings the tooltip provider with it: without a shared delay, running down a rail of seven icons means waiting the full delay seven times.</P>
+
+</Section>
+
+<Section n="04" title="What the sidebar holds">
+
+<Rule>
+  Everything that does not change when you change page: the mark, the
+  project, search, the routes, settings and the account. What scopes a page --
+  an environment, a period -- goes in that page's topbar, never here.
+</Rule>
+
+<P>The routes are grouped (Triage, Monitor) under quiet labels; only they scroll.</P>
+
+</Section>
+
+<Section n="05" title="What it guarantees">
+
+<Guarantees>
+  <Guarantee story="OnlyTheContentScrolls">Only the content scrolls, and the scrolling region is focusable — a scroll box with nothing focusable inside cannot be paged with a keyboard at all.</Guarantee>
+  <Guarantee story="TheActiveRouteIsAnnounced">The active route carries <code>aria-current</code> and gains colour, not only a background.</Guarantee>
+  <Guarantee story="TheShortcutCollapsesIt">⌘B collapses and restores the sidebar, and the choice survives the page.</Guarantee>
+  <Guarantee story="TheRailDropsTheGroupAction">A group's <code>action</code> sits by its label, and leaves with the label on the rail.</Guarantee>
+</Guarantees>
+
+</Section>
+
+<Section n="06" title="Props">
+
+<Controls />
+
+</Section>
+
+</DocPage>
+</Unstyled>

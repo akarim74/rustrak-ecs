@@ -1,0 +1,61 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Testing
+coverage
+
+# Turbo
+.turbo
+
+# Vercel
+.vercel
+
+# Build Outputs
+.next/
+.astro/
+out/
+build
+dist
+*.tsbuildinfo
+
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.DS_Store
+*.pem
+
+# Reddit API credentials for the release-announce skill
+.announce.config.toml
+
+# Generated release card images
+release-cards/
+
+# Python
+__pycache__/
+*.pyc
+
+
+# Storybook static builds
+storybook-static/
+/.idea
+
+# Copied from apps/server at docs build time
+apps/docs/public/openapi.json
+
+# OpenShowcase editable recordings; the exported .openshowcase lives in apps/docs/public/demos
+*.osrec

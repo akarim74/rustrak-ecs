@@ -1,0 +1,221 @@
+@import "tailwindcss";
+/* The design system's tokens and base styles: the only colour, type, radius
+   and motion vocabulary the dashboard speaks. Tailwind's own namespaces stay
+   open (the closing reset in `@rustrak/ui/styles.css` is not imported), so a
+   layout utility like `gap-4` still compiles. */
+@import "@rustrak/ui/tokens.css";
+@import "@rustrak/ui/base.css";
+
+/* Tailwind only emits what it sees. The design system's classes are read from
+   its source, not its bundle: the source is what the dev server watches, so a
+   change there regenerates the CSS without a rebuild. */
+@source "../../../packages/ui/src";
+@source "../../../packages/plugin/src/ui";
+
+@custom-variant dark (&:is(.dark *));
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-canvas text-fg;
+  }
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/*
+ * The login's entrance. Every animation ends where the static page already is,
+ * so `motion-safe:` alone is the reduced-motion story: without it nothing moves.
+ */
+@theme {
+  --animate-login-fade: login-fade 1.2s var(--ease-entrance) both;
+  --animate-login-rise: login-rise 0.7s var(--ease-entrance) both;
+
+  @keyframes login-fade {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes login-rise {
+    from {
+      opacity: 0;
+      translate: 0 6px;
+      filter: blur(4px);
+    }
+  }
+
+  @keyframes login-orbit {
+    to {
+      rotate: 360deg;
+    }
+  }
+}
+
+/* Inline, so it reads the duration each ring sets for itself. */
+@theme inline {
+  --animate-login-orbit: login-orbit var(--orbit-duration) linear infinite;
+}
+
+/* The login panel's edges falling away. In the dark theme they reach the
+   frame's tone; on white that is a pale veil that washes out the logos, so there
+   it is a tighter, greyer edge. */
+.login-vignette {
+  box-shadow: inset 0 0 180px 70px var(--surface-canvas);
+}
+[data-theme="light"] .login-vignette {
+  box-shadow: inset 0 0 110px 10px var(--surface-active);
+}
+
+/* The login form's own blocks -- heading, SSO, the fields, the button --
+   arrive one after another, a beat apart. The form itself does not move; its
+   children do, so a block is never animated twice. */
+@media (prefers-reduced-motion: no-preference) {
+  .login-stagger > div > :not(form),
+  .login-stagger form > * {
+    animation: var(--animate-login-rise);
+    animation-delay: 250ms;
+  }
+  .login-stagger > div > :nth-child(2):not(form) {
+    animation-delay: 320ms;
+  }
+  .login-stagger > div > :nth-child(3):not(form) {
+    animation-delay: 390ms;
+  }
+  .login-stagger form > :nth-child(1) {
+    animation-delay: 340ms;
+  }
+  .login-stagger form > :nth-child(2) {
+    animation-delay: 410ms;
+  }
+  .login-stagger form > :nth-child(n + 3) {
+    animation-delay: 480ms;
+  }
+}
+
+/*
+ * Page transitions on a phone (`router.tsx` picks the type).
+ *
+ * Only the content moves: the top bar and the tab bar are the frame, and a
+ * frame that slid with every page would look like the whole app was being
+ * replaced. So the content area is its own transition group (`page`), and the
+ * root, which holds everything else, does not animate at all.
+ *
+ * The timing is the system's: `slow` (240 ms) on the entrance curve for a
+ * slide, the same step the sidebar slides at; `fast` for the cross-fade, which
+ * is a change of place, not a journey.
+ */
+@media (width < 48rem) {
+  [data-page-transition] {
+    view-transition-name: page;
+  }
+  /* The top bar's heading cross-fades from one page's to the next's ("‹
+     Issues" in, the project out), while the bar itself stays put. */
+  [data-heading-transition] {
+    view-transition-name: heading;
+  }
+}
+
+::view-transition-group(heading),
+::view-transition-old(heading),
+::view-transition-new(heading) {
+  animation-duration: var(--transition-duration-moderate);
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+}
+
+html:active-view-transition-type(slide-forward) {
+  &::view-transition-old(page) {
+    animation: page-out-start var(--transition-duration-slow)
+      var(--ease-standard) both;
+  }
+  &::view-transition-new(page) {
+    animation: page-in-end var(--transition-duration-slow) var(--ease-entrance)
+      both;
+  }
+}
+
+html:active-view-transition-type(slide-back) {
+  /* Going back the page you leave is the one on top, sliding off the edge to
+     uncover the one underneath. */
+  &::view-transition-old(page) {
+    z-index: 1;
+    animation: page-out-end var(--transition-duration-slow) var(--ease-standard)
+      both;
+  }
+  &::view-transition-new(page) {
+    animation: page-in-start var(--transition-duration-slow)
+      var(--ease-entrance) both;
+  }
+}
+
+html:active-view-transition-type(fade) {
+  &::view-transition-old(page) {
+    animation: page-fade-out var(--transition-duration-fast) var(--ease-exit)
+      both;
+  }
+  &::view-transition-new(page) {
+    animation: page-fade-in var(--transition-duration-fast) var(--ease-entrance)
+      both;
+  }
+}
+
+/* The page left behind drifts a third of the way and dims, as iOS does; the
+   one arriving covers it from the edge. */
+@keyframes page-in-end {
+  from {
+    transform: translateX(100%);
+  }
+}
+@keyframes page-out-start {
+  to {
+    transform: translateX(-30%);
+    opacity: 0.4;
+  }
+}
+@keyframes page-in-start {
+  from {
+    transform: translateX(-30%);
+    opacity: 0.4;
+  }
+}
+@keyframes page-out-end {
+  to {
+    transform: translateX(100%);
+  }
+}
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes page-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+/* Where a toast sits: its usual 24 px from the bottom, and on a phone above
+   the tab bar and the home indicator, so it never covers the navigation. */
+:root {
+  --toast-bottom: 24px;
+}
+@media (width < 48rem) {
+  :root {
+    --toast-bottom: calc(
+      var(--spacing-tab-bar) +
+      var(--spacing-safe-bottom) +
+      12px
+    );
+  }
+}

@@ -1,0 +1,517 @@
+//! `rustrak-plugin.toml`: what a plugin declares about itself.
+//!
+//! Parsing refuses anything the host could not honour (a misspelled field, a
+//! route without a leading slash, a requirement on a permission the plugin
+//! never declares) before a byte of the plugin runs.
+
+use std::collections::HashSet;
+
+use semver::{Version, VersionReq};
+use serde::{Deserialize, Serialize};
+
+pub use crate::models::rbac::{is_slug, Action, Scope};
+
+#[derive(Debug, thiserror::Error)]
+#[error("{0}")]
+pub struct ManifestError(String);
+
+fn fail<T>(msg: impl Into<String>) -> Result<T, ManifestError> {
+    Err(ManifestError(msg.into()))
+}
+
+#[derive(Debug, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Manifest {
+    pub plugin: PluginInfo,
+    #[serde(default)]
+    pub capabilities: Capabilities,
+    /// Not in the TOML: read from the code ([`Manifest::read_code`]).
+    #[serde(skip)]
+    pub routes: Vec<Route>,
+    /// Not in the TOML: read from the code, like its routes.
+    #[serde(skip)]
+    pub tasks: Vec<Task>,
+    /// Not in the TOML: read from the code, like its routes.
+    #[serde(skip)]
+    pub jobs: Vec<JobSpec>,
+    #[serde(default)]
+    pub permissions: Vec<PermissionSpec>,
+    /// What the admin can change; Rustrak draws the form.
+    #[serde(default)]
+    pub settings: Vec<super::settings::SettingSpec>,
+    #[serde(default)]
+    pub ui: Option<Ui>,
+}
+
+#[derive(Debug, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct PluginInfo {
+    pub id: String,
+    pub name: String,
+    pub version: Version,
+    pub description: Option<String>,
+    /// The Rustrak versions this plugin runs on.
+    pub rustrak: VersionReq,
+    /// The `rustrak:plugin` world it implements.
+    pub world: Version,
+    pub repository: Option<String>,
+    pub author: Option<String>,
+    /// A `@rustrak/ui` icon name, for its card in Settings › Plugins.
+    pub icon: Option<String>,
+}
+
+#[derive(Debug, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Capabilities {
+    /// Not in the TOML: whether the code imports its database.
+    #[serde(skip)]
+    pub sql: bool,
+    #[serde(default = "default_storage_mb")]
+    pub storage_mb: u32,
+    /// The hosts `ctx.fetch` may call: `api.github.com`, `*.example.com`
+    /// (its subdomains) or `*` (any). None: no network at all.
+    #[serde(default)]
+    pub allowed_hosts: Vec<String>,
+    /// Instance text settings where the admin adds hosts to those, read at
+    /// every request.
+    #[serde(default)]
+    pub host_settings: Vec<String>,
+}
+
+impl Capabilities {
+    /// Whether it may call any host at all, now or once the admin sets one.
+    pub fn network(&self) -> bool {
+        !self.allowed_hosts.is_empty() || !self.host_settings.is_empty()
+    }
+}
+
+impl Default for Capabilities {
+    fn default() -> Self {
+        Self {
+            sql: false,
+            storage_mb: default_storage_mb(),
+            allowed_hosts: Vec::new(),
+            host_settings: Vec::new(),
+        }
+    }
+}
+
+/// A host pattern a plugin may declare: `*`, or a host name or IPv4
+/// address, optionally `*.` first for its subdomains. No scheme, port or
+/// path: every port and both http and https are allowed.
+fn is_host_pattern(pattern: &str) -> bool {
+    if pattern == "*" {
+        return true;
+    }
+    let host = pattern.strip_prefix("*.").unwrap_or(pattern);
+    !host.is_empty()
+        && host.split('.').all(|label| {
+            !label.is_empty() && label.chars().all(|c| c.is_ascii_alphanumeric() || c == '-')
+        })
+}
+
+/// The hosts in a setting: separated by commas, spaces or lines.
+pub fn parse_hosts(value: &str) -> Result<Vec<String>, String> {
+    value
+        .split(|c: char| c == ',' || c.is_whitespace())
+        .filter(|h| !h.is_empty())
+        .map(|h| {
+            if is_host_pattern(h) {
+                Ok(h.to_string())
+            } else {
+                Err(format!(
+                    "{h} is not a host, *.domain or *: no scheme, port or path"
+                ))
+            }
+        })
+        .collect()
+}
+
+/// Whether `host` is one `patterns` allow, case-insensitively.
+pub fn host_allowed(patterns: &[String], host: &str) -> bool {
+    let host = host.to_ascii_lowercase();
+    patterns.iter().any(|p| {
+        let p = p.to_ascii_lowercase();
+        match p.strip_prefix("*.") {
+            _ if p == "*" => true,
+            Some(domain) => host
+                .strip_suffix(domain)
+                .is_some_and(|sub| sub.len() > 1 && sub.ends_with('.')),
+            None => host == p,
+        }
+    })
+}
+
+fn default_storage_mb() -> u32 {
+    512
+}
+
+/// The largest quota a plugin may declare: 1 TiB, well inside SQLite's page
+/// ceiling, so the declared number is the limit.
+const MAX_STORAGE_MB: u32 = 1 << 20;
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(rename_all = "UPPERCASE")]
+pub enum Method {
+    Get,
+    Post,
+    Put,
+    Patch,
+    Delete,
+}
+
+impl Method {
+    pub fn as_str(self) -> &'static str {
+        match self {
+            Method::Get => "GET",
+            Method::Post => "POST",
+            Method::Put => "PUT",
+            Method::Patch => "PATCH",
+            Method::Delete => "DELETE",
+        }
+    }
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "lowercase")]
+pub enum Auth {
+    /// Anyone; a project is found by its public key.
+    Public,
+    /// A signed-in user or an API token.
+    User,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Route {
+    pub method: Method,
+    pub path: String,
+    pub auth: Auth,
+    pub scope: Scope,
+    /// One of the plugin's own permissions, `resource:action`.
+    pub requires: Option<String>,
+}
+
+/// A scheduled task: the function the SDK's `#[task]` names, and when it
+/// runs, a five-field crontab read in UTC: written in the code, or the value
+/// of one of the plugin's instance text settings, which the admin changes.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Task {
+    pub name: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub cron: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub setting: Option<String>,
+}
+
+/// A crontab as a schedule; empty is none, a task turned off.
+pub fn crontab(cron: &str) -> Option<crate::models::schedule::Schedule> {
+    (!cron.trim().is_empty()).then(|| crate::models::schedule::Schedule::Crontab {
+        value: cron.to_string(),
+    })
+}
+
+/// Why `cron` cannot be a task's schedule, if it cannot. Empty can: off.
+pub fn check_crontab(cron: &str) -> Result<(), String> {
+    crontab(cron).map_or(Ok(()), |s| s.validate())
+}
+
+/// A background job: the function the SDK's `#[job]` names.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct JobSpec {
+    pub name: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+pub struct PermissionSpec {
+    pub resource: String,
+    pub scope: Scope,
+    pub actions: Vec<Action>,
+}
+
+/// Places in the dashboard's own pages a plugin's widgets draw into.
+pub const ZONES: &[&str] = &[
+    "issue.details.after",
+    "project.overview.after",
+    // In the plugin's own settings, under each project it runs in.
+    "plugin.setup",
+];
+
+/// What the plugin adds to the dashboard; generated from its `ui/` folder.
+#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Ui {
+    #[serde(default)]
+    pub pages: Vec<UiPage>,
+    #[serde(default)]
+    pub widgets: Vec<UiWidget>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+pub struct UiPage {
+    /// Under the plugin's own URL: "" is its first page, "funnels/:funnelId" a deeper one.
+    pub path: String,
+    pub scope: Scope,
+    /// Shown in the sidebar of its scope.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub sidebar: Option<Sidebar>,
+    /// One of the plugin's permissions, `resource:action`: the page, and its
+    /// place in the sidebar, are only for whoever holds it.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub requires: Option<String>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+pub struct Sidebar {
+    /// A key of the plugin's messages.
+    pub label: String,
+    /// A `@rustrak/ui` icon name.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub icon: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub rank: Option<i32>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+pub struct UiWidget {
+    pub zone: String,
+}
+
+impl Ui {
+    pub fn is_empty(&self) -> bool {
+        self.pages.is_empty() && self.widgets.is_empty()
+    }
+}
+
+/// A page's path segment: lowercase words, or `:name` for a parameter.
+fn is_segment(seg: &str) -> bool {
+    match seg.strip_prefix(':') {
+        Some(name) => {
+            name.chars().next().is_some_and(|c| c.is_ascii_alphabetic())
+                && name.chars().all(|c| c.is_ascii_alphanumeric())
+        }
+        None => {
+            !seg.is_empty()
+                && seg
+                    .chars()
+                    .all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == '-')
+        }
+    }
+}
+
+impl Manifest {
+    pub fn parse(text: &str) -> Result<Self, ManifestError> {
+        let manifest: Manifest = toml::from_str(text).map_err(|e| ManifestError(e.to_string()))?;
+        manifest.validate()?;
+        Ok(manifest)
+    }
+
+    /// Whether this host's version is in the plugin's `rustrak` range.
+    pub fn supports_host(&self, host: &Version) -> Result<(), ManifestError> {
+        if self.plugin.rustrak.matches(host) {
+            return Ok(());
+        }
+        fail(format!(
+            "{} {} needs Rustrak {}, this is {host}",
+            self.plugin.id, self.plugin.version, self.plugin.rustrak
+        ))
+    }
+
+    /// Takes what the code declares, checking its routes against the rest.
+    pub fn read_code(&mut self, code: super::inspect::Code) -> Result<(), ManifestError> {
+        let mut routes = HashSet::new();
+        for route in &code.routes {
+            let key = format!("{} {}", route.method.as_str(), route.path);
+            if !route.path.starts_with('/') || route.path.contains(['{', '}', '?', '#']) {
+                return fail(format!(
+                    "route {key}: a path starts with / and has no placeholders"
+                ));
+            }
+            if !routes.insert(key.clone()) {
+                return fail(format!("route {key} is declared twice"));
+            }
+            if let Some(req) = &route.requires {
+                if route.auth == Auth::Public {
+                    return fail(format!(
+                        "route {key}: a public route has nobody signed in, so it cannot require {req}"
+                    ));
+                }
+                self.check_requirement(req)
+                    .map_err(|e| ManifestError(format!("route {key}: {e}")))?;
+            }
+        }
+        let mut tasks = HashSet::new();
+        for task in &code.tasks {
+            if !tasks.insert(task.name.as_str()) {
+                return fail(format!("task {} is declared twice", task.name));
+            }
+            self.check_task(task)
+                .map_err(|e| ManifestError(format!("task {}: {e}", task.name)))?;
+        }
+        let mut jobs = HashSet::new();
+        for job in &code.jobs {
+            if !jobs.insert(job.name.as_str()) {
+                return fail(format!("job {} is declared twice", job.name));
+            }
+        }
+        self.routes = code.routes;
+        self.tasks = code.tasks;
+        self.jobs = code.jobs;
+        self.capabilities.sql = code.sql;
+        Ok(())
+    }
+
+    fn validate(&self) -> Result<(), ManifestError> {
+        let p = &self.plugin;
+        if !is_slug(&p.id) {
+            return fail(format!(
+                "plugin.id {:?} must be 2 to 32 lowercase letters, digits or dashes, starting with a letter",
+                p.id
+            ));
+        }
+        // 0 is no limit at all to SQLite (`max_page_count = 0` only reads it).
+        if !(1..=MAX_STORAGE_MB).contains(&self.capabilities.storage_mb) {
+            return fail(format!(
+                "capabilities.storage_mb {} must be 1 to {MAX_STORAGE_MB}",
+                self.capabilities.storage_mb
+            ));
+        }
+        if let Some(bad) = self
+            .capabilities
+            .allowed_hosts
+            .iter()
+            .find(|h| !is_host_pattern(h))
+        {
+            return fail(format!(
+                "capabilities.allowed_hosts {bad:?} must be a host, *.domain or *: no scheme, port or path"
+            ));
+        }
+        for key in &self.capabilities.host_settings {
+            let spec = self.settings.iter().find(|s| &s.key == key);
+            let holds = spec.is_some_and(|s| {
+                s.scope == super::settings::Scope::Instance
+                    && s.kind == super::settings::SettingType::Text
+            });
+            if !holds {
+                return fail(format!(
+                    "capabilities.host_settings {key} must be an instance text setting"
+                ));
+            }
+            if let Some(Err(why)) = spec
+                .and_then(|s| s.default.as_ref()?.as_str())
+                .map(parse_hosts)
+            {
+                return fail(format!("capabilities.host_settings {key}: {why}"));
+            }
+        }
+        if !super::WORLDS.contains(&p.world.to_string().as_str()) {
+            return fail(format!(
+                "plugin.world {} is not implemented here (supported: {})",
+                p.world,
+                super::WORLDS.join(", ")
+            ));
+        }
+
+        super::settings::validate(&self.settings).or_else(|e| fail(format!("settings: {e}")))?;
+
+        let mut resources = HashSet::new();
+        for perm in &self.permissions {
+            if !is_slug(&perm.resource) {
+                return fail(format!(
+                    "permissions.resource {:?} is not a slug",
+                    perm.resource
+                ));
+            }
+            if perm.actions.is_empty() {
+                return fail(format!("permissions {:?} lists no actions", perm.resource));
+            }
+            if !resources.insert(perm.resource.as_str()) {
+                return fail(format!("permissions {:?} is declared twice", perm.resource));
+            }
+        }
+
+        if let Some(ui) = &self.ui {
+            if let Some(w) = ui
+                .widgets
+                .iter()
+                .find(|w| !ZONES.contains(&w.zone.as_str()))
+            {
+                return fail(format!(
+                    "ui.widgets zone {:?} is not one of {}",
+                    w.zone,
+                    ZONES.join(", ")
+                ));
+            }
+            let mut pages = HashSet::new();
+            for page in &ui.pages {
+                let ok = page.path.is_empty() || page.path.split('/').all(is_segment);
+                if !ok || !pages.insert((page.path.as_str(), page.scope)) {
+                    return fail(format!("ui.pages {:?}: a unique lowercase path", page.path));
+                }
+                if let Some(req) = &page.requires {
+                    self.check_requirement(req)?;
+                }
+            }
+        }
+
+        Ok(())
+    }
+
+    /// A crontab that parses, or an instance text setting to hold one.
+    fn check_task(&self, task: &Task) -> Result<(), String> {
+        use super::settings::{Scope as Level, SettingType};
+        match (&task.cron, &task.setting) {
+            (Some(cron), None) if cron.trim().is_empty() => Err("its crontab is empty".into()),
+            (Some(cron), None) => check_crontab(cron),
+            (None, Some(key)) => {
+                let spec = self
+                    .settings
+                    .iter()
+                    .find(|s| &s.key == key)
+                    .ok_or_else(|| format!("setting {key} is not among the plugin's settings"))?;
+                if spec.scope != Level::Instance || spec.kind != SettingType::Text {
+                    return Err(format!(
+                        "setting {key} must be an instance text setting to hold its crontab"
+                    ));
+                }
+                match spec.default.as_ref().and_then(|d| d.as_str()) {
+                    Some(cron) => check_crontab(cron).map_err(|e| format!("setting {key}: {e}")),
+                    None => Ok(()),
+                }
+            }
+            _ => Err("needs a crontab or a setting, not both".into()),
+        }
+    }
+
+    /// The settings that hold a task's crontab.
+    pub fn crontab_settings(&self) -> impl Iterator<Item = &str> {
+        self.tasks.iter().filter_map(|t| t.setting.as_deref())
+    }
+
+    /// `resource:action` must name one of this plugin's permissions.
+    fn check_requirement(&self, req: &str) -> Result<(), ManifestError> {
+        let declared = req.split_once(':').is_some_and(|(resource, action)| {
+            self.permissions.iter().any(|p| {
+                p.resource == resource
+                    && Action::parse(action).is_some_and(|a| p.actions.contains(&a))
+            })
+        });
+        if declared {
+            Ok(())
+        } else {
+            fail(format!(
+                "requires {req} is not among the plugin's [[permissions]]"
+            ))
+        }
+    }
+}
