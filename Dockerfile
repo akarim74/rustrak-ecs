@@ -10,9 +10,21 @@ RUN corepack enable
 
 WORKDIR /rustrak
 
-COPY . .
+COPY rustrak/package.json rustrak/pnpm-lock.yaml rustrak/pnpm-workspace.yaml ./
+
+COPY rustrak/apps/dashboard/package.json apps/dashboard/
+COPY rustrak/apps/server/package.json apps/server/
+
+COPY rustrak/packages/client/package.json packages/client/
+COPY rustrak/packages/plugin/package.json packages/plugin/
+COPY rustrak/packages/ui/package.json packages/ui/
+
+COPY rustrak/apps/server/tests/fixtures/hello-plugin/package.json apps/server/tests/fixtures/hello-plugin/
+
 
 RUN pnpm install --frozen-lockfile
+
+COPY rustrak/ .
 
 RUN pnpm --filter "@rustrak/dashboard..." build
 
@@ -25,7 +37,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         build-essential \
     && rm -rf /var/lib/apt/lists/*
 
-COPY . /rustrak
+COPY rustrak/ .
 
 COPY --from=builder /rustrak/apps/dashboard/dist /rustrak/apps/server/static
 
