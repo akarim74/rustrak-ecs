@@ -9,28 +9,11 @@ Containerisation and planned AWS deployment of Rustrak, an open-source error tra
 ## Overview
 
 - **Application:** Rust backend and React dashboard.
-- **Containerisation:** Custom multi-stage Dockerfile with Cargo Chef and pnpm.
-- **Runtime:** Minimal Distroless image running as a non-root user.
-- **Local deployment:** Docker Compose.
-- **Database:** SQLite with persistent Docker storage.
 - **Planned deployment:** AWS ECS, Terraform, HTTPS and GitHub Actions.
 
 ---
 
 ## Architecture
-
-### Local Deployment
-
-```mermaid
-flowchart LR
-    Client["Browser / HTTP client"] -->|"localhost:8080"| App
-    subgraph Docker["Docker host"]
-        subgraph Network["Compose default network"]
-            App["Rustrak container<br/>Rust API + React dashboard<br/>Distroless non-root"]
-        end
-        App <-->|"/data"| Volume[("Named volume<br/>SQLite + application data")]
-    end
-```
 
 ### Components
 
