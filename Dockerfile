@@ -28,8 +28,9 @@ COPY rustrak/ .
 
 RUN pnpm --filter "@rustrak/dashboard..." build
 
-## Rust Backend Build Stage
-FROM rust:1.98-slim-bookworm AS backend-builder
+## Cargo Chef Base Stage
+# Shared build environment for the planner and backend builder
+FROM lukemathwalker/cargo-chef:0.1.78-rust-1.98-slim-bookworm AS chef
 
 WORKDIR /rustrak
 
@@ -37,26 +38,44 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         build-essential \
     && rm -rf /var/lib/apt/lists/*
 
+## Rust Dependency Planning Stage
+FROM chef AS planner
+
 COPY rustrak/ .
 
-COPY --from=builder /rustrak/apps/dashboard/dist /rustrak/apps/server/static
+WORKDIR /rustrak/apps/server
+
+RUN cargo chef prepare --recipe-path recipe.json
+
+## Rust Backend Build Stage
+FROM chef AS backend-builder
+
+WORKDIR /rustrak/apps/server
 
 ARG FEATURES=sqlite
 
-RUN --mount=type=cache,target=/usr/local/cargo/registry \
-    --mount=type=cache,target=/usr/local/cargo/git \
-    --mount=type=cache,target=/rustrak/apps/server/target \
-    cargo build --manifest-path apps/server/Cargo.toml \
-        --release --locked --no-default-features --features ${FEATURES} \
-    && mkdir -p /app \
-    && cp apps/server/target/release/rustrak /app/rustrak
+COPY --from=planner /rustrak/apps/server/recipe.json .
+
+COPY rustrak/rust-toolchain.toml /rustrak/rust-toolchain.toml
+
+COPY rustrak/apps/server/.cargo/ .cargo/
+
+RUN cargo chef cook --release --locked --no-default-features \
+    --features ${FEATURES} --recipe-path recipe.json
+
+COPY rustrak/apps/server/ .
+
+COPY --from=builder /rustrak/apps/dashboard/dist static/
+
+RUN cargo build --release --locked --no-default-features \
+    --features ${FEATURES}
 
 RUN mkdir -p /data && chown 65532:65532 /data
 
 ## Runtime Stage
 FROM gcr.io/distroless/cc-debian12:nonroot
 
-COPY --from=backend-builder /app/rustrak /app/rustrak
+COPY --from=backend-builder /rustrak/apps/server/target/release/rustrak /app/rustrak
 
 COPY --from=backend-builder --chown=65532:65532 /rustrak/apps/server/static /app/static
 
