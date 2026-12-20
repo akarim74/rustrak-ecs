@@ -8,12 +8,22 @@ Containerisation and AWS deployment project for Rustrak, an open-source error tr
 
 ## Overview
 
-- **Containerisation:** Docker multi-stage build with Cargo Chef and pnpm.
-- **Runtime:** Distroless non-root image.
-- **Local deployment:** Docker Compose.
-- **Database:** SQLite with persistent storage.
+- **Application:** Rust backend and React dashboard.
+- **Planned deployment:** AWS ECS, Terraform, HTTPS and GitHub Actions.
 
-AWS infrastructure, Terraform and CI/CD will be added in subsequent deployment phases.
+---
+
+## Architecture
+
+### Components
+
+- **Frontend:** Node.js 24 Alpine builds the React dashboard.
+- **Backend:** Rust 1.98 and Cargo Chef compile dependencies and the release binary.
+- **Runtime:** Distroless Debian 12, with UID/GID 65532.
+- **Storage:** Named volume mounted at `/data`.
+- **Networking:** Compose default network with port 8080 published to the host.
+
+The Rust server serves both the API and dashboard, removing the need for a separate NGINX container.
 
 ---
 
@@ -209,4 +219,4 @@ The named volume is retained.
 
 Abdikarim Regal — [GitHub](https://github.com/akarim74)
 
-This project focuses on deployment and infrastructure for the existing open-source Rustrak application. See the retained upstream licence files for licensing terms.
+This project focuses on containerisation and infrastructure for the existing Rustrak application. Refer to the upstream source licence files for applicable licensing terms.
